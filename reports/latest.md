@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-11-29T03:08:25.310Z
-- 분석 기간: 2025-11-29 ~ 2026-11-29 (최근 12개월)
-- 최근 구간: 2026-08-29 ~ 2026-11-29 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 762건 (전체 수집 VOC 11197건 중)
+- 생성 시각: 2026-11-30T03:37:03.628Z
+- 분석 기간: 2025-11-30 ~ 2026-11-30 (최근 12개월)
+- 최근 구간: 2026-08-30 ~ 2026-11-30 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 762건 (전체 수집 VOC 11242건 중)
 
 ## Top 10 Pain Points
 
@@ -22,10 +22,10 @@
 
 - 순위: 2
 - 카테고리: Multi-brand Integration
-- 발생 빈도: 111건 (최근 3개월 56건 / 이전 9개월 55건)
-- 증가율: +205%
-- 대표 VOC: "Frustration ...very early adapter. Upgraded to new hubs as they came out. My house has about 80 devices, mostly light switches and bulbs, using wifi, zwave, zigbee, matter. But its always been a frustration for me that c…" — smartthings_community, 2026-11-28 ([원문](https://community.smartthings.com/t/frustration/314019/1))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +205% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 111건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 112건 (최근 3개월 57건 / 이전 9개월 55건)
+- 증가율: +211%
+- 대표 VOC: "this is junk app. it requires you to buy a hub. it is useless without it. SHAME ON YOU, SAMSUNG. Update: app tells me to buy a hub, a Samsung refrigerator made after 2025 to control two smart lights (Matter compatible). …" — play, 2026-11-28 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +211% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 112건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.
 - 개선 아이디어: Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.
 
@@ -55,10 +55,10 @@
 
 - 순위: 5
 - 카테고리: Device Onboarding
-- 발생 빈도: 63건 (최근 3개월 36건 / 이전 9개월 27건)
-- 증가율: +300%
+- 발생 빈도: 62건 (최근 3개월 35건 / 이전 9개월 27건)
+- 증가율: +289%
 - 대표 VOC: "Updated, removed all my devices, and I can't add them back..." — play, 2026-11-25 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +300% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +289% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 62건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.
 - 개선 아이디어: 온보딩 단계별 진행률과 실패 시 구체적 원인(예: "라우터 2.4GHz 대역 확인 필요")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.
 
@@ -135,11 +135,11 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 274건 vs 이전 6개월 36건 (+241%)
+- **Connectivity & Reliability**: 최근 6개월 273건 vs 이전 6개월 37건 (+241%)
 - **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+170%)
-- **Multi-brand Integration**: 최근 6개월 93건 vs 이전 6개월 18건 (+205%)
+- **Multi-brand Integration**: 최근 6개월 93건 vs 이전 6개월 19건 (+211%)
 - **Automation & Routine**: 최근 6개월 58건 vs 이전 6개월 14건 (+200%)
-- **Device Onboarding**: 최근 6개월 52건 vs 이전 6개월 11건 (+300%)
+- **Device Onboarding**: 최근 6개월 52건 vs 이전 6개월 10건 (+289%)
 - **UX/UI**: 최근 6개월 45건 vs 이전 6개월 4건 (+519%)
 - **Security & Privacy**: 최근 6개월 36건 vs 이전 6개월 1건 (+609%)
 - **AI / Voice**: 최근 6개월 9건 vs 이전 6개월 0건 (+500%)
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 165건(+241%), 12개월 누적 310건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 109건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 165건(+241%), 12개월 누적 310건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 57건)보다 108건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
