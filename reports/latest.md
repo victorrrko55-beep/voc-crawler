@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-01T11:02:25.427Z
-- 분석 기간: 2025-12-01 ~ 2026-12-01 (최근 12개월)
-- 최근 구간: 2026-09-01 ~ 2026-12-01 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 766건 (전체 수집 VOC 11290건 중)
+- 생성 시각: 2026-12-02T17:41:45.229Z
+- 분석 기간: 2025-12-02 ~ 2026-12-02 (최근 12개월)
+- 최근 구간: 2026-09-02 ~ 2026-12-02 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 767건 (전체 수집 VOC 11363건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 313건 (최근 3개월 164건 / 이전 9개월 149건)
-- 증가율: +230%
-- 대표 VOC: "Issues with my ST ...on..nothing…wait for 10 seconds and click again and then it just works normal. Some motion sensors worked correct the whole day untill they just went offline. One came online again after motion was d…" — smartthings_community, 2026-11-30 ([원문](https://community.smartthings.com/t/issues-with-my-st/313910/7))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +230% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 313건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 314건 (최근 3개월 165건 / 이전 9개월 149건)
+- 증가율: +232%
+- 대표 VOC: "crystal uhd tv keeps dropping off hub of connected devices. frustrating having to reload one device almost monthly!" — play, 2026-12-01 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +232% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 314건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -22,10 +22,10 @@
 
 - 순위: 2
 - 카테고리: Multi-brand Integration
-- 발생 빈도: 112건 (최근 3개월 56건 / 이전 9개월 56건)
-- 증가율: +200%
+- 발생 빈도: 112건 (최근 3개월 53건 / 이전 9개월 59건)
+- 증가율: +169%
 - 대표 VOC: "this is junk app. it requires you to buy a hub. it is useless without it. SHAME ON YOU, SAMSUNG. Update: app tells me to buy a hub, a Samsung refrigerator made after 2025 to control two smart lights (Matter compatible). …" — play, 2026-11-28 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +200% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 112건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +169% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 112건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.
 - 개선 아이디어: Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.
 
@@ -33,10 +33,10 @@
 
 - 순위: 3
 - 카테고리: Performance
-- 발생 빈도: 95건 (최근 3개월 45건 / 이전 9개월 50건)
-- 증가율: +170%
+- 발생 빈도: 95건 (최근 3개월 44건 / 이전 9개월 51건)
+- 증가율: +159%
 - 대표 VOC: "Really poor... Setting up the TV via the app is slow, breaks often and then says "Something went wrong"... Yeah, with the dumb app the moron Samsung didnt learn for the past 20 years... Look at LG: 3 clicks and all is se…" — play, 2026-11-27 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +170% 증가하며, 'Performance' 관련 부정 VOC가 총 95건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +159% 증가하며, 'Performance' 관련 부정 VOC가 총 95건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.
 - 개선 아이디어: 초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함.
 
@@ -55,10 +55,10 @@
 
 - 순위: 5
 - 카테고리: Device Onboarding
-- 발생 빈도: 62건 (최근 3개월 35건 / 이전 9개월 27건)
-- 증가율: +289%
+- 발생 빈도: 62건 (최근 3개월 34건 / 이전 9개월 28건)
+- 증가율: +264%
 - 대표 VOC: "Updated, removed all my devices, and I can't add them back..." — play, 2026-11-25 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +289% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 62건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +264% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 62건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.
 - 개선 아이디어: 온보딩 단계별 진행률과 실패 시 구체적 원인(예: "라우터 2.4GHz 대역 확인 필요")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.
 
@@ -77,10 +77,10 @@
 
 - 순위: 7
 - 카테고리: Security & Privacy
-- 발생 빈도: 37건 (최근 3개월 26건 / 이전 9개월 11건)
-- 증가율: +609%
+- 발생 빈도: 37건 (최근 3개월 24건 / 이전 9개월 13건)
+- 증가율: +454%
 - 대표 VOC: "WAY TOO MANY PRIVACY ISSUES" — play, 2026-11-27 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +609% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 37건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +454% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 37건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.
 - 개선 아이디어: 권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개.
 
@@ -135,13 +135,13 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 276건 vs 이전 6개월 37건 (+230%)
-- **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+170%)
-- **Multi-brand Integration**: 최근 6개월 93건 vs 이전 6개월 19건 (+200%)
-- **Device Onboarding**: 최근 6개월 52건 vs 이전 6개월 10건 (+289%)
+- **Connectivity & Reliability**: 최근 6개월 275건 vs 이전 6개월 39건 (+232%)
+- **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+159%)
+- **Multi-brand Integration**: 최근 6개월 93건 vs 이전 6개월 19건 (+169%)
+- **Device Onboarding**: 최근 6개월 52건 vs 이전 6개월 10건 (+264%)
 - **Automation & Routine**: 최근 6개월 57건 vs 이전 6개월 15건 (+184%)
 - **UX/UI**: 최근 6개월 46건 vs 이전 6개월 4건 (+538%)
-- **Security & Privacy**: 최근 6개월 35건 vs 이전 6개월 2건 (+609%)
+- **Security & Privacy**: 최근 6개월 35건 vs 이전 6개월 2건 (+454%)
 - **AI / Voice**: 최근 6개월 9건 vs 이전 6개월 0건 (+500%)
 
 ## 감소 이슈
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 164건(+230%), 12개월 누적 313건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 108건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 165건(+232%), 12개월 누적 314건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 53건)보다 112건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -183,16 +183,16 @@ Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼과 비교하며 S
 증가율 기준 상위 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다:
 
 1. **Energy Management** (+950%) — SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.
-2. **Security & Privacy** (+609%) — 권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.
-3. **UX/UI** (+538%) — 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
+2. **UX/UI** (+538%) — 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
+3. **AI / Voice** (+500%) — AI/음성 기능이 특정 지역·기기에서만 제공되어 기대와 실제 지원 범위 간 괴리가 크고, Bixby 등 음성 인식 정확도가 낮아 명령 실패가 반복됨.
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 766건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 164건(+230%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 767건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 165건(+232%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
-- 차기 릴리즈에서는 Energy Management, Security & Privacy, UX/UI 항목을 우선 검토 대상으로 제안한다.
+- 차기 릴리즈에서는 Energy Management, UX/UI, AI / Voice 항목을 우선 검토 대상으로 제안한다.
 
 ## Sources
 
