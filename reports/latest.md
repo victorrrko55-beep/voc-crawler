@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-02T17:41:45.229Z
-- 분석 기간: 2025-12-02 ~ 2026-12-02 (최근 12개월)
-- 최근 구간: 2026-09-02 ~ 2026-12-02 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 767건 (전체 수집 VOC 11363건 중)
+- 생성 시각: 2026-12-03T21:40:12.536Z
+- 분석 기간: 2025-12-03 ~ 2026-12-03 (최근 12개월)
+- 최근 구간: 2026-09-03 ~ 2026-12-03 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 768건 (전체 수집 VOC 11426건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 314건 (최근 3개월 165건 / 이전 9개월 149건)
-- 증가율: +232%
-- 대표 VOC: "crystal uhd tv keeps dropping off hub of connected devices. frustrating having to reload one device almost monthly!" — play, 2026-12-01 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +232% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 314건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 315건 (최근 3개월 166건 / 이전 9개월 149건)
+- 증가율: +234%
+- 대표 VOC: "constantly disconnecting, very annoying" — play, 2026-12-02 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +234% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 315건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -33,10 +33,10 @@
 
 - 순위: 3
 - 카테고리: Performance
-- 발생 빈도: 95건 (최근 3개월 44건 / 이전 9개월 51건)
-- 증가율: +159%
+- 발생 빈도: 95건 (최근 3개월 43건 / 이전 9개월 52건)
+- 증가율: +148%
 - 대표 VOC: "Really poor... Setting up the TV via the app is slow, breaks often and then says "Something went wrong"... Yeah, with the dumb app the moron Samsung didnt learn for the past 20 years... Look at LG: 3 clicks and all is se…" — play, 2026-11-27 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +159% 증가하며, 'Performance' 관련 부정 VOC가 총 95건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +148% 증가하며, 'Performance' 관련 부정 VOC가 총 95건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.
 - 개선 아이디어: 초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함.
 
@@ -135,8 +135,8 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 275건 vs 이전 6개월 39건 (+232%)
-- **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+159%)
+- **Connectivity & Reliability**: 최근 6개월 276건 vs 이전 6개월 39건 (+234%)
+- **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+148%)
 - **Multi-brand Integration**: 최근 6개월 93건 vs 이전 6개월 19건 (+169%)
 - **Device Onboarding**: 최근 6개월 52건 vs 이전 6개월 10건 (+264%)
 - **Automation & Routine**: 최근 6개월 57건 vs 이전 6개월 15건 (+184%)
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 165건(+232%), 12개월 누적 314건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 53건)보다 112건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 166건(+234%), 12개월 누적 315건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 53건)보다 113건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -188,7 +188,7 @@ Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼과 비교하며 S
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 767건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 165건(+232%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 768건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 166건(+234%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
