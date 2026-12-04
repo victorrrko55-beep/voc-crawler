@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-03T21:40:12.536Z
-- 분석 기간: 2025-12-03 ~ 2026-12-03 (최근 12개월)
-- 최근 구간: 2026-09-03 ~ 2026-12-03 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 768건 (전체 수집 VOC 11426건 중)
+- 생성 시각: 2026-12-04T11:09:30.749Z
+- 분석 기간: 2025-12-04 ~ 2026-12-04 (최근 12개월)
+- 최근 구간: 2026-09-04 ~ 2026-12-04 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 769건 (전체 수집 VOC 11458건 중)
 
 ## Top 10 Pain Points
 
@@ -22,10 +22,10 @@
 
 - 순위: 2
 - 카테고리: Multi-brand Integration
-- 발생 빈도: 112건 (최근 3개월 53건 / 이전 9개월 59건)
-- 증가율: +169%
-- 대표 VOC: "this is junk app. it requires you to buy a hub. it is useless without it. SHAME ON YOU, SAMSUNG. Update: app tells me to buy a hub, a Samsung refrigerator made after 2025 to control two smart lights (Matter compatible). …" — play, 2026-11-28 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +169% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 112건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 113건 (최근 3개월 53건 / 이전 9개월 60건)
+- 증가율: +165%
+- 대표 VOC: "App Bug, Can’t Access Certain Cycles My app has been stuck on a loading screen for several days. Nothing ever shows up on any page except for the settings page. In settings it shows that I am logged in. Since certain ver…" — appstore, 2026-12-02 ([원문](https://apps.apple.com/us/app/id1222822904))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +165% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 113건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.
 - 개선 아이디어: Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.
 
@@ -77,10 +77,10 @@
 
 - 순위: 7
 - 카테고리: Security & Privacy
-- 발생 빈도: 37건 (최근 3개월 24건 / 이전 9개월 13건)
-- 증가율: +454%
+- 발생 빈도: 37건 (최근 3개월 23건 / 이전 9개월 14건)
+- 증가율: +393%
 - 대표 VOC: "WAY TOO MANY PRIVACY ISSUES" — play, 2026-11-27 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +454% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 37건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +393% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 37건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.
 - 개선 아이디어: 권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개.
 
@@ -137,11 +137,11 @@
 
 - **Connectivity & Reliability**: 최근 6개월 276건 vs 이전 6개월 39건 (+234%)
 - **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+148%)
-- **Multi-brand Integration**: 최근 6개월 93건 vs 이전 6개월 19건 (+169%)
+- **Multi-brand Integration**: 최근 6개월 94건 vs 이전 6개월 19건 (+165%)
 - **Device Onboarding**: 최근 6개월 52건 vs 이전 6개월 10건 (+264%)
 - **Automation & Routine**: 최근 6개월 57건 vs 이전 6개월 15건 (+184%)
 - **UX/UI**: 최근 6개월 46건 vs 이전 6개월 4건 (+538%)
-- **Security & Privacy**: 최근 6개월 35건 vs 이전 6개월 2건 (+454%)
+- **Security & Privacy**: 최근 6개월 35건 vs 이전 6개월 2건 (+393%)
 - **AI / Voice**: 최근 6개월 9건 vs 이전 6개월 0건 (+500%)
 
 ## 감소 이슈
@@ -188,7 +188,7 @@ Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼과 비교하며 S
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 768건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 166건(+234%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 769건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 166건(+234%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
