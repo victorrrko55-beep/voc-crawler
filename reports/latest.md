@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-04T11:09:30.749Z
-- 분석 기간: 2025-12-04 ~ 2026-12-04 (최근 12개월)
-- 최근 구간: 2026-09-04 ~ 2026-12-04 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 769건 (전체 수집 VOC 11458건 중)
+- 생성 시각: 2026-12-05T03:43:28.098Z
+- 분석 기간: 2025-12-05 ~ 2026-12-05 (최근 12개월)
+- 최근 구간: 2026-09-05 ~ 2026-12-05 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 772건 (전체 수집 VOC 11502건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 315건 (최근 3개월 166건 / 이전 9개월 149건)
-- 증가율: +234%
+- 발생 빈도: 315건 (최근 3개월 162건 / 이전 9개월 153건)
+- 증가율: +218%
 - 대표 VOC: "constantly disconnecting, very annoying" — play, 2026-12-02 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +234% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 315건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +218% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 315건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -22,10 +22,10 @@
 
 - 순위: 2
 - 카테고리: Multi-brand Integration
-- 발생 빈도: 113건 (최근 3개월 53건 / 이전 9개월 60건)
-- 증가율: +165%
-- 대표 VOC: "App Bug, Can’t Access Certain Cycles My app has been stuck on a loading screen for several days. Nothing ever shows up on any page except for the settings page. In settings it shows that I am logged in. Since certain ver…" — appstore, 2026-12-02 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +165% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 113건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 116건 (최근 3개월 54건 / 이전 9개월 62건)
+- 증가율: +161%
+- 대표 VOC: "Project Nebula - Inovelli's Zigbee + Matter/Thread Smart Smoke Alarm & Carbon Monoxide Detector Project Not a bad list, and interesting site too. Some of those devices can't/shouldn't be used in the US, and most are batt…" — smartthings_community, 2026-12-03 ([원문](https://community.smartthings.com/t/project-nebula-inovellis-zigbee-matter-thread-smart-smoke-alarm-carbon-monoxide-detector-project/314380/5))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +161% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 116건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.
 - 개선 아이디어: Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.
 
@@ -135,9 +135,9 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 276건 vs 이전 6개월 39건 (+234%)
+- **Connectivity & Reliability**: 최근 6개월 275건 vs 이전 6개월 40건 (+218%)
 - **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+148%)
-- **Multi-brand Integration**: 최근 6개월 94건 vs 이전 6개월 19건 (+165%)
+- **Multi-brand Integration**: 최근 6개월 97건 vs 이전 6개월 19건 (+161%)
 - **Device Onboarding**: 최근 6개월 52건 vs 이전 6개월 10건 (+264%)
 - **Automation & Routine**: 최근 6개월 57건 vs 이전 6개월 15건 (+184%)
 - **UX/UI**: 최근 6개월 46건 vs 이전 6개월 4건 (+538%)
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 166건(+234%), 12개월 누적 315건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 53건)보다 113건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 162건(+218%), 12개월 누적 315건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 54건)보다 108건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -172,11 +172,11 @@ Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 �
 
 Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Multi-brand Integration** 카테고리에서 함께 언급됨.
 
+- "Hub Firmware and Edge Driver Release Notes - 0.63.7 My first 6.37 on V4 installed without problems..Europe Romania. Scarey, because -10° celcius, so heaters, th…" — smartthings_community, 2026-12-01 ([원문](https://community.smartthings.com/t/hub-firmware-and-edge-driver-release-notes-0-63-7/314204/2))
 - "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way riddlerboss: I used to have the Aeotec Cam 360. Now I use a Tapo camera through the cloud-to-clo…" — smartthings_community, 2026-11-28 ([원문](https://community.smartthings.com/t/aqara-g350-and-smartthings-matter-cameras-have-come-a-long-way/310676/16))
 - "[EDGE] Aqara Cube T1 Pro – Automate Prime Edition v1.1 (Home Assistant support) My bad, I've just realized I've misread your OP from the beginning, I didn't rea…" — smartthings_community, 2026-11-26 ([원문](https://community.smartthings.com/t/edge-aqara-cube-t1-pro-automate-prime-edition-v1-1-home-assistant-support/313772/5))
 - "Tuya Local vs Official Tuya: More Entities & Local Control in Home Assistant (SCHEEAIR Nova100) The same is actually true for other platforms. Be that Google Ho…" — other_forum_home_assistant, 2026-11-24 ([원문](https://community.home-assistant.io/t/tuya-local-vs-official-tuya-more-entities-local-control-in-home-assistant-scheeair-nova100/1031425/4))
 - "latest update completely broke integration with Google home. Google home new recognizes most of my dimming lights as 2 devices, an outlet and a switch. I cannot…" — play, 2026-11-22 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- "Nest app to shutdown on January 25, 2027 I also got the message. For me personally I only used the Nest App to fine tune my Thermostat by half degrees, somethin…" — smartthings_community, 2026-11-20 ([원문](https://community.smartthings.com/t/nest-app-to-shutdown-on-january-25-2027/313161/3))
 
 ### 차기 릴리즈 우선 검토 항목
 
@@ -188,7 +188,7 @@ Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼과 비교하며 S
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 769건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 166건(+234%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 772건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 162건(+218%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
