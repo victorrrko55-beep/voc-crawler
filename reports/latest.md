@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-05T03:43:28.098Z
-- 분석 기간: 2025-12-05 ~ 2026-12-05 (최근 12개월)
-- 최근 구간: 2026-09-05 ~ 2026-12-05 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 772건 (전체 수집 VOC 11502건 중)
+- 생성 시각: 2026-12-06T03:22:26.103Z
+- 분석 기간: 2025-12-06 ~ 2026-12-06 (최근 12개월)
+- 최근 구간: 2026-09-06 ~ 2026-12-06 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 776건 (전체 수집 VOC 11557건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 315건 (최근 3개월 162건 / 이전 9개월 153건)
-- 증가율: +218%
+- 발생 빈도: 315건 (최근 3개월 157건 / 이전 9개월 158건)
+- 증가율: +198%
 - 대표 VOC: "constantly disconnecting, very annoying" — play, 2026-12-02 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +218% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 315건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +198% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 315건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -22,10 +22,10 @@
 
 - 순위: 2
 - 카테고리: Multi-brand Integration
-- 발생 빈도: 116건 (최근 3개월 54건 / 이전 9개월 62건)
-- 증가율: +161%
+- 발생 빈도: 117건 (최근 3개월 55건 / 이전 9개월 62건)
+- 증가율: +166%
 - 대표 VOC: "Project Nebula - Inovelli's Zigbee + Matter/Thread Smart Smoke Alarm & Carbon Monoxide Detector Project Not a bad list, and interesting site too. Some of those devices can't/shouldn't be used in the US, and most are batt…" — smartthings_community, 2026-12-03 ([원문](https://community.smartthings.com/t/project-nebula-inovellis-zigbee-matter-thread-smart-smoke-alarm-carbon-monoxide-detector-project/314380/5))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +161% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 116건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +166% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 117건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.
 - 개선 아이디어: Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.
 
@@ -33,10 +33,10 @@
 
 - 순위: 3
 - 카테고리: Performance
-- 발생 빈도: 95건 (최근 3개월 43건 / 이전 9개월 52건)
-- 증가율: +148%
+- 발생 빈도: 95건 (최근 3개월 42건 / 이전 9개월 53건)
+- 증가율: +138%
 - 대표 VOC: "Really poor... Setting up the TV via the app is slow, breaks often and then says "Something went wrong"... Yeah, with the dumb app the moron Samsung didnt learn for the past 20 years... Look at LG: 3 clicks and all is se…" — play, 2026-11-27 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +148% 증가하며, 'Performance' 관련 부정 VOC가 총 95건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +138% 증가하며, 'Performance' 관련 부정 VOC가 총 95건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.
 - 개선 아이디어: 초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함.
 
@@ -44,10 +44,10 @@
 
 - 순위: 4
 - 카테고리: Automation & Routine
-- 발생 빈도: 72건 (최근 3개월 35건 / 이전 9개월 37건)
-- 증가율: +184%
-- 대표 VOC: "[EDGE] Aqara Cube T1 Pro – Automate Prime Edition v1.1 (Home Assistant support) My bad, I've just realized I've misread your OP from the beginning, I didn't realise your update was precisely to add HA support via ST inte…" — smartthings_community, 2026-11-26 ([원문](https://community.smartthings.com/t/edge-aqara-cube-t1-pro-automate-prime-edition-v1-1-home-assistant-support/313772/5))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +184% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 72건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 73건 (최근 3개월 36건 / 이전 9개월 37건)
+- 증가율: +192%
+- 대표 VOC: "Issues with my ST No idea what happened but everything seems to be back to normal. All remotes and routines work again. I did have 1 motion sensor which seemed to be faulty. I replaced it with a spare one and this one no…" — smartthings_community, 2026-12-02 ([원문](https://community.smartthings.com/t/issues-with-my-st/313910/8))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +192% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 73건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 루틴 실행 엔진의 조건 평가 지연, 클라우드 종속 자동화의 지연/타임아웃, 앱 업데이트 후 기존 루틴의 트리거-조건 매핑이 깨지는 회귀 버그.
 - 개선 아이디어: 루틴 실행 로그/히스토리를 사용자에게 노출해 실패 시점을 즉시 확인 가능하게 하고, 로컬 실행(온디바이스) 비중을 늘려 클라우드 왕복 지연을 줄임.
 
@@ -55,10 +55,10 @@
 
 - 순위: 5
 - 카테고리: Device Onboarding
-- 발생 빈도: 62건 (최근 3개월 34건 / 이전 9개월 28건)
-- 증가율: +264%
-- 대표 VOC: "Updated, removed all my devices, and I can't add them back..." — play, 2026-11-25 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +264% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 62건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 63건 (최근 3개월 35건 / 이전 9개월 28건)
+- 증가율: +275%
+- 대표 VOC: "doesn't seem to work been pressing add device and nothing. it takes a while fore stuff to load for other tabs ,poorly designed UI, that is also unresponsive a HORRIBLE HORRIBLE experience" — play, 2026-12-05 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +275% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.
 - 개선 아이디어: 온보딩 단계별 진행률과 실패 시 구체적 원인(예: "라우터 2.4GHz 대역 확인 필요")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.
 
@@ -77,10 +77,10 @@
 
 - 순위: 7
 - 카테고리: Security & Privacy
-- 발생 빈도: 37건 (최근 3개월 23건 / 이전 9개월 14건)
-- 증가율: +393%
-- 대표 VOC: "WAY TOO MANY PRIVACY ISSUES" — play, 2026-11-27 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +393% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 37건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 38건 (최근 3개월 24건 / 이전 9개월 14건)
+- 증가율: +414%
+- 대표 VOC: "privacy policy needs attorney review. ridiculous" — play, 2026-12-05 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +414% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 38건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.
 - 개선 아이디어: 권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개.
 
@@ -135,13 +135,13 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 275건 vs 이전 6개월 40건 (+218%)
-- **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+148%)
-- **Multi-brand Integration**: 최근 6개월 97건 vs 이전 6개월 19건 (+161%)
-- **Device Onboarding**: 최근 6개월 52건 vs 이전 6개월 10건 (+264%)
-- **Automation & Routine**: 최근 6개월 57건 vs 이전 6개월 15건 (+184%)
+- **Connectivity & Reliability**: 최근 6개월 274건 vs 이전 6개월 41건 (+198%)
+- **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+138%)
+- **Multi-brand Integration**: 최근 6개월 97건 vs 이전 6개월 20건 (+166%)
+- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+275%)
+- **Automation & Routine**: 최근 6개월 58건 vs 이전 6개월 15건 (+192%)
 - **UX/UI**: 최근 6개월 46건 vs 이전 6개월 4건 (+538%)
-- **Security & Privacy**: 최근 6개월 35건 vs 이전 6개월 2건 (+393%)
+- **Security & Privacy**: 최근 6개월 36건 vs 이전 6개월 2건 (+414%)
 - **AI / Voice**: 최근 6개월 9건 vs 이전 6개월 0건 (+500%)
 
 ## 감소 이슈
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 162건(+218%), 12개월 누적 315건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 54건)보다 108건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 157건(+198%), 12개월 누적 315건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 55건)보다 102건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -170,13 +170,13 @@ Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 �
 
 ### SmartThings 경쟁력 저하 요소
 
-Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Multi-brand Integration** 카테고리에서 함께 언급됨.
+Apple Home, Aqara, Home Assistant 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Multi-brand Integration** 카테고리에서 함께 언급됨.
 
+- "Bridge functionality to apple Home Not sure if there are others but some Aqara hubs support bridging in to SmartThings. My network of Aqara sensors appear in Sm…" — smartthings_community, 2026-12-01 ([원문](https://community.smartthings.com/t/bridge-functionality-to-apple-home/314207/4))
 - "Hub Firmware and Edge Driver Release Notes - 0.63.7 My first 6.37 on V4 installed without problems..Europe Romania. Scarey, because -10° celcius, so heaters, th…" — smartthings_community, 2026-12-01 ([원문](https://community.smartthings.com/t/hub-firmware-and-edge-driver-release-notes-0-63-7/314204/2))
 - "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way riddlerboss: I used to have the Aeotec Cam 360. Now I use a Tapo camera through the cloud-to-clo…" — smartthings_community, 2026-11-28 ([원문](https://community.smartthings.com/t/aqara-g350-and-smartthings-matter-cameras-have-come-a-long-way/310676/16))
 - "[EDGE] Aqara Cube T1 Pro – Automate Prime Edition v1.1 (Home Assistant support) My bad, I've just realized I've misread your OP from the beginning, I didn't rea…" — smartthings_community, 2026-11-26 ([원문](https://community.smartthings.com/t/edge-aqara-cube-t1-pro-automate-prime-edition-v1-1-home-assistant-support/313772/5))
 - "Tuya Local vs Official Tuya: More Entities & Local Control in Home Assistant (SCHEEAIR Nova100) The same is actually true for other platforms. Be that Google Ho…" — other_forum_home_assistant, 2026-11-24 ([원문](https://community.home-assistant.io/t/tuya-local-vs-official-tuya-more-entities-local-control-in-home-assistant-scheeair-nova100/1031425/4))
-- "latest update completely broke integration with Google home. Google home new recognizes most of my dimming lights as 2 devices, an outlet and a switch. I cannot…" — play, 2026-11-22 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 
 ### 차기 릴리즈 우선 검토 항목
 
@@ -188,10 +188,10 @@ Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼과 비교하며 S
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 772건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 162건(+218%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 776건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 157건(+198%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
-- Aqara, Home Assistant, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
+- Apple Home, Aqara, Home Assistant 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
 - 차기 릴리즈에서는 Energy Management, UX/UI, AI / Voice 항목을 우선 검토 대상으로 제안한다.
 
 ## Sources
