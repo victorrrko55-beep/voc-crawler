@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-07T03:41:30.208Z
-- 분석 기간: 2025-12-07 ~ 2026-12-07 (최근 12개월)
-- 최근 구간: 2026-09-07 ~ 2026-12-07 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 776건 (전체 수집 VOC 11625건 중)
+- 생성 시각: 2026-12-08T07:48:16.598Z
+- 분석 기간: 2025-12-08 ~ 2026-12-08 (최근 12개월)
+- 최근 구간: 2026-09-08 ~ 2026-12-08 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 780건 (전체 수집 VOC 11665건 중)
 
 ## Top 10 Pain Points
 
@@ -13,7 +13,7 @@
 - 카테고리: Connectivity & Reliability
 - 발생 빈도: 315건 (최근 3개월 156건 / 이전 9개월 159건)
 - 증가율: +194%
-- 대표 VOC: "constantly disconnecting, very annoying" — play, 2026-12-02 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- 대표 VOC: "Be aware that most samsung products have issues with the wifi connection, without adding a wifi access point close to the machine, modifying router settings and using separateration of 2.4ghz wifi, even then expect the o…" — play, 2026-12-06 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 - Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +194% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 315건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
@@ -22,10 +22,10 @@
 
 - 순위: 2
 - 카테고리: Multi-brand Integration
-- 발생 빈도: 117건 (최근 3개월 54건 / 이전 9개월 63건)
-- 증가율: +157%
-- 대표 VOC: "Project Nebula - Inovelli's Zigbee + Matter/Thread Smart Smoke Alarm & Carbon Monoxide Detector Project Not a bad list, and interesting site too. Some of those devices can't/shouldn't be used in the US, and most are batt…" — smartthings_community, 2026-12-03 ([원문](https://community.smartthings.com/t/project-nebula-inovellis-zigbee-matter-thread-smart-smoke-alarm-carbon-monoxide-detector-project/314380/5))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +157% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 117건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 118건 (최근 3개월 55건 / 이전 9개월 63건)
+- 증가율: +162%
+- 대표 VOC: "Your device requires a Thread border router ...user, I cannot not comment here. Yes, the underlying technology of Matter and Thread is complex, no question there. However, if I own a Google hub, a SmartThings setup, or j…" — other_forum_home_assistant, 2026-12-07 ([원문](https://community.home-assistant.io/t/your-device-requires-a-thread-border-router/1013258/17))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +162% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 118건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.
 - 개선 아이디어: Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.
 
@@ -55,10 +55,10 @@
 
 - 순위: 5
 - 카테고리: Device Onboarding
-- 발생 빈도: 63건 (최근 3개월 34건 / 이전 9개월 29건)
-- 증가율: +252%
-- 대표 VOC: "doesn't seem to work been pressing add device and nothing. it takes a while fore stuff to load for other tabs ,poorly designed UI, that is also unresponsive a HORRIBLE HORRIBLE experience" — play, 2026-12-05 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +252% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 64건 (최근 3개월 33건 / 이전 9개월 31건)
+- 증가율: +219%
+- 대표 VOC: "nothing works just got my new fridge and downloaded this app to use it with and the app doesn't do anything cant sign in cant add device no matter how many times I press but it loads the explore option so u can read abou…" — play, 2026-12-06 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +219% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 64건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.
 - 개선 아이디어: 온보딩 단계별 진행률과 실패 시 구체적 원인(예: "라우터 2.4GHz 대역 확인 필요")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.
 
@@ -77,10 +77,10 @@
 
 - 순위: 7
 - 카테고리: Security & Privacy
-- 발생 빈도: 38건 (최근 3개월 23건 / 이전 9개월 15건)
-- 증가율: +360%
-- 대표 VOC: "privacy policy needs attorney review. ridiculous" — play, 2026-12-05 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +360% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 38건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 39건 (최근 3개월 24건 / 이전 9개월 15건)
+- 증가율: +380%
+- 대표 VOC: "Doesn't work. couldn't connected to 32 inch Samsung TV. The amount of personal data thus app requires access to is appalling." — play, 2026-12-06 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +380% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 39건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.
 - 개선 아이디어: 권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개.
 
@@ -88,10 +88,10 @@
 
 - 순위: 8
 - 카테고리: Energy Management
-- 발생 빈도: 9건 (최근 3개월 7건 / 이전 9개월 2건)
-- 증가율: +950%
-- 대표 VOC: "Smartthings app no longer opens device cards This is a significant issue - 100+ devices and cannot control dimming, cannot see power usage, cannot see anything other than whether the device is on or off. All the function…" — smartthings_community, 2026-10-20 ([원문](https://community.smartthings.com/t/smartthings-app-no-longer-opens-device-cards/311686/5))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +950% 증가하며, 'Energy Management' 관련 부정 VOC가 총 9건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 10건 (최근 3개월 8건 / 이전 9개월 2건)
+- 증가율: +1100%
+- 대표 VOC: "Grillplats driver changed after update? ...information via Sharptools about its power consumption, so I went to the Smartthings app. There Grillplats gave this "driver changed" etc and was on Matter Switch but only showi…" — smartthings_community, 2026-12-08 ([원문](https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/1))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +1100% 증가하며, 'Energy Management' 관련 부정 VOC가 총 10건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.
 - 개선 아이디어: Matter/서드파티 에너지 리포팅 표준(예: Matter Electrical Energy Measurement 클러스터) 지원 기기 목록을 앱 내에 명시하고, 연동은 되지만 에너지 데이터가 없는 기기는 그 사유를 명확히 안내. AI Energy Mode 추천의 절감 효과를 실측 데이터로 검증해 신뢰도 제고.
 
@@ -123,9 +123,9 @@
 
 ### Energy Management
 
-- 발생 빈도: 9건 (최근 3개월 7건 / 이전 9개월 2건)
-- 증가율: +950%
-- 대표 VOC: "Smartthings app no longer opens device cards This is a significant issue - 100+ devices and cannot control dimming, cannot see power usage, cannot see anything other than whether the device is on or off. All the function…" — smartthings_community, 2026-10-20 ([원문](https://community.smartthings.com/t/smartthings-app-no-longer-opens-device-cards/311686/5))
+- 발생 빈도: 10건 (최근 3개월 8건 / 이전 9개월 2건)
+- 증가율: +1100%
+- 대표 VOC: "Grillplats driver changed after update? ...information via Sharptools about its power consumption, so I went to the Smartthings app. There Grillplats gave this "driver changed" etc and was on Matter Switch but only showi…" — smartthings_community, 2026-12-08 ([원문](https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/1))
 - Root Cause 추정: SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.
 - 개선 아이디어: Matter/서드파티 에너지 리포팅 표준(예: Matter Electrical Energy Measurement 클러스터) 지원 기기 목록을 앱 내에 명시하고, 연동은 되지만 에너지 데이터가 없는 기기는 그 사유를 명확히 안내. AI Energy Mode 추천의 절감 효과를 실측 데이터로 검증해 신뢰도 제고.
 - 현재 Top 10 8위에도 랭크되어 있습니다.
@@ -135,14 +135,14 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 274건 vs 이전 6개월 41건 (+194%)
+- **Connectivity & Reliability**: 최근 6개월 275건 vs 이전 6개월 40건 (+194%)
 - **Performance**: 최근 6개월 90건 vs 이전 6개월 4건 (+132%)
-- **Multi-brand Integration**: 최근 6개월 97건 vs 이전 6개월 20건 (+157%)
-- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+252%)
+- **Multi-brand Integration**: 최근 6개월 98건 vs 이전 6개월 20건 (+162%)
+- **Device Onboarding**: 최근 6개월 54건 vs 이전 6개월 10건 (+219%)
 - **Automation & Routine**: 최근 6개월 58건 vs 이전 6개월 15건 (+176%)
 - **UX/UI**: 최근 6개월 47건 vs 이전 6개월 4건 (+556%)
-- **Security & Privacy**: 최근 6개월 36건 vs 이전 6개월 2건 (+360%)
-- **AI / Voice**: 최근 6개월 9건 vs 이전 6개월 0건 (+500%)
+- **Security & Privacy**: 최근 6개월 37건 vs 이전 6개월 2건 (+380%)
+- **Energy Management**: 최근 6개월 10건 vs 이전 6개월 0건 (+1100%)
 
 ## 감소 이슈
 
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 156건(+194%), 12개월 누적 315건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 54건)보다 102건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 156건(+194%), 12개월 누적 315건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 55건)보다 101건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -182,13 +182,13 @@ Apple Home, Aqara, Home Assistant 등 경쟁/대체 플랫폼과 비교하며 Sm
 
 증가율 기준 상위 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다:
 
-1. **Energy Management** (+950%) — SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.
+1. **Energy Management** (+1100%) — SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.
 2. **UX/UI** (+556%) — 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
 3. **AI / Voice** (+500%) — AI/음성 기능이 특정 지역·기기에서만 제공되어 기대와 실제 지원 범위 간 괴리가 크고, Bixby 등 음성 인식 정확도가 낮아 명령 실패가 반복됨.
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 776건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 156건(+194%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 780건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 156건(+194%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Apple Home, Aqara, Home Assistant 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.

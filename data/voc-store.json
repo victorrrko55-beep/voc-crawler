@@ -1,5 +1,250 @@
 [
   {
+    "id": "smartthings_community_1470887",
+    "source": "smartthings_community",
+    "author": "Huib_o",
+    "title": "Grillplats driver changed after update?",
+    "text": "Grillplats driver changed after update?\n...information via Sharptools about its power consumption, so I went to the Smartthings app. There Grillplats gave this \"driver changed\" etc and was on Matter Switch but only showing on/off. switch. Maybe small bug and went back to (Mocelet?) Matter Playground. Now I saw also Current and Voltage info, which...",
+    "url": "https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/1",
+    "date": "2026-12-08T06:10:11.797Z",
+    "category": "Energy Management",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1470880",
+    "source": "smartthings_community",
+    "author": "blenser4",
+    "title": "How do I Unify thread networks?",
+    "text": "How do I Unify thread networks?\n...o separate Thread networks can work fine on their own. I would keep the network with the most devices as the main one and move the smaller group over slowly, checking each device after it joins. That way, if one device has trouble, it is easy to spot before the whole setup changes.",
+    "url": "https://community.smartthings.com/t/how-do-i-unify-thread-networks/305767/44",
+    "date": "2026-12-08T00:11:18.165Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1470879",
+    "source": "smartthings_community",
+    "author": "Ben_Manfield",
+    "title": "[ST Edge Driver] SolarEdge PV Inverter",
+    "text": "[ST Edge Driver] SolarEdge PV Inverter\nUpdate: more reliability fixes A new build of se-modbus-tcp is on the channel. Your hub picks it up automatically. Lifetime totals keep updating. A single garbled reading is skipped, and a counter that's genuinely lower (a replaced inverter or meter, or a changed Unit ID) is picked up after a few...",
+    "url": "https://community.smartthings.com/t/st-edge-driver-solaredge-pv-inverter/310477/13",
+    "date": "2026-12-07T23:17:38.053Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1470876",
+    "source": "smartthings_community",
+    "author": "Declankh",
+    "title": "Hub Firmware and Edge Driver Release Notes - 0.63.7",
+    "text": "Hub Firmware and Edge Driver Release Notes - 0.63.7\nIf you want to control 1 light with two sensors better to have two separate routines On routine if Motion from sensor 1 Or Motion from sensor 2 Then Then light on Off routine If NO motion from sensor 1 for x mins AND NO motion from sensor 2 for x mins Then Turn light off These are mutually exclus...",
+    "url": "https://community.smartthings.com/t/hub-firmware-and-edge-driver-release-notes-0-63-7/314204/24",
+    "date": "2026-12-07T21:01:10.815Z",
+    "category": "Automation & Routine",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "other_forum_home_assistant_3952953",
+    "source": "other_forum_home_assistant",
+    "author": "trailrunner68",
+    "title": "Your device requires a Thread border router",
+    "text": "Your device requires a Thread border router\n...user, I cannot not comment here. Yes, the underlying technology of Matter and Thread is complex, no question there. However, if I own a Google hub, a SmartThings setup, or just for the heck of it a bunch of Alexa Echo devices around the house, then Matter and Thread just work. In HA using its very own native h...",
+    "url": "https://community.home-assistant.io/t/your-device-requires-a-thread-border-router/1013258/17",
+    "date": "2026-12-07T15:55:42.047Z",
+    "category": "Multi-brand Integration",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_2a9876e5-1b8d-43bb-8587-8beb56c92cfc",
+    "source": "play",
+    "author": "Ayush Ishu",
+    "title": "",
+    "text": "very good",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T06:25:27.427Z",
+    "rating": 3,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 22
+  },
+  {
+    "id": "play_en_03ff0964-9517-41cd-b76e-2fc8eae128a4",
+    "source": "play",
+    "author": "Ana",
+    "title": "",
+    "text": "is so attractive",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T06:11:28.646Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_b467f9a1-1878-4a7c-a3f9-12969195d538",
+    "source": "play",
+    "author": "Senobia Blaauw",
+    "title": "",
+    "text": "nice",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T05:49:37.428Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 60
+  },
+  {
+    "id": "play_en_0de55437-75d4-4fff-ab00-b2a68b597ac4",
+    "source": "play",
+    "author": "Fefe Olar",
+    "title": "",
+    "text": "dislike 👎",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T05:16:11.736Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_559a894d-5db9-48e4-ab4c-ea2e967934a4",
+    "source": "play",
+    "author": "A E",
+    "title": "",
+    "text": "Great interactive app between all Samsung appliances monitoring status and energy usage amongst other things. Very useful.",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T02:52:36.540Z",
+    "rating": 5,
+    "category": "Energy Management",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_ko_818b9199-31cb-4ed8-8470-5f9a66293709",
+    "source": "play",
+    "author": "now",
+    "title": "",
+    "text": "자동화 루틴 복사해서 새로 만들려고 하면 저장이 안됩니다 계속 임시저장만 되는데 오류같아요",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T02:26:06.484Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_c23877fa-bea1-4fe4-ac78-c91770d06693",
+    "source": "play",
+    "author": "Kevin nater",
+    "title": "",
+    "text": "i keep reseting to fresh install",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T02:04:04.536Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_e37867a0-87bf-4f66-8d13-d8f0e927e3d2",
+    "source": "play",
+    "author": "Mohamed Faizal",
+    "title": "",
+    "text": "good",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T01:56:20.450Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 215
+  },
+  {
+    "id": "play_en_0ef73a4c-4faf-4237-94ef-8fe869c3e373",
+    "source": "play",
+    "author": "Nicole Vines",
+    "title": "",
+    "text": "trash never works properly",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T01:29:31.143Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_3b4db9a0-05b4-4019-9a2b-3698d3fb0193",
+    "source": "play",
+    "author": "DARK STRIKER 5116",
+    "title": "",
+    "text": "one of the best app for ever...",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-07T00:24:04.592Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_0a8e2ca7-1b90-47ee-a701-d3746483be57",
+    "source": "play",
+    "author": "William Carlin",
+    "title": "",
+    "text": "thja us hard to use",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T23:50:40.819Z",
+    "rating": 2,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1470835",
+    "source": "smartthings_community",
+    "author": "Ben_Manfield",
+    "title": "[ST EDGE LAN Driver] Ventair Skyfan DC ceiling fan",
+    "text": "[ST EDGE LAN Driver] Ventair Skyfan DC ceiling fan\nUpdate: more reliability fixes A new build of skyfan-tuya-lan is on the channel. Your hub picks it up automatically. A wrong Local Key is reported as a key problem on every fan , including newer (protocol 3.5) fans, rather than as a network problem. The last command always wins , even if an older...",
+    "url": "https://community.smartthings.com/t/st-edge-lan-driver-ventair-skyfan-dc-ceiling-fan/310702/21",
+    "date": "2026-12-06T23:28:49.848Z",
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1470833",
+    "source": "smartthings_community",
+    "author": "Ben_Manfield",
+    "title": "[ST Edge LAN Driver] Hunter Pacific DC ceiling fans (Tuya WiFi, local control)",
+    "text": "[ST Edge LAN Driver] Hunter Pacific DC ceiling fans (Tuya WiFi, local control)\nUpdate: more reliability fixes A new build of hunterpacific-tuya-lan is on the channel. Your hub picks it up automatically. Changing speed and turning the fan on together (from a routine or Alexa, for example) no longer leaves the fan at its old speed. A wrong Local Key is reported as a key probl...",
+    "url": "https://community.smartthings.com/t/st-edge-lan-driver-hunter-pacific-dc-ceiling-fans-tuya-wifi-local-control/311396/3",
+    "date": "2026-12-06T23:28:09.741Z",
+    "category": "Automation & Routine",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
     "id": "smartthings_community_1470832",
     "source": "smartthings_community",
     "author": "Derrek113116",
@@ -26,6 +271,34 @@
     "occurrences": 1
   },
   {
+    "id": "play_en_aa38b127-3387-4ac4-b936-2f0485d37e2f",
+    "source": "play",
+    "author": "Emily Sills",
+    "title": "",
+    "text": "I can watch TV without no problem",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T21:57:50.604Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_d6941b68-85c3-4957-96f8-32992d0c97cb",
+    "source": "play",
+    "author": "Eugene Rivkind",
+    "title": "",
+    "text": "can't send a signal to my buds4 which are somewhere in my house",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T20:49:59.254Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
     "id": "smartthings_community_1470823",
     "source": "smartthings_community",
     "author": "gracebrown",
@@ -33,6 +306,202 @@
     "text": "[ST Edge] Heat plan and weather boost: a pick list, your calendar and the frost forecast steer one thermostat (small bridge)\n...-enhanced-review ecobee Smart Thermostat Enhanced Wi-Fi Thermostat Review open to weigh options. The frost boost in small steps sounds sensible for a slow floor.",
     "url": "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250/3",
     "date": "2026-12-06T20:43:55.135Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_7744da96-3a43-43cf-b885-c256b9b22072",
+    "source": "play",
+    "author": "Ntsande PK",
+    "title": "",
+    "text": "no real time update",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T20:39:19.609Z",
+    "rating": 4,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_a9e4dc96-b4cd-4f40-a5a8-0087bc913072",
+    "source": "play",
+    "author": "Tee Roberts",
+    "title": "",
+    "text": "Like the latest update so far!",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T20:00:55.224Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_fcf83591-908d-4b53-b6e9-5ac9e2633c24",
+    "source": "play",
+    "author": "Jo Totland",
+    "title": "",
+    "text": "Nags about reviews",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T19:52:44.696Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_4e4f7128-c7cf-49be-b18c-ffe26ee26fd6",
+    "source": "play",
+    "author": "Mahamed Dirir",
+    "title": "",
+    "text": "mahamed dirar",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T19:48:02.676Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_82b9c783-4c3c-486f-9f3f-2b85e600e978",
+    "source": "play",
+    "author": "an vu",
+    "title": "",
+    "text": "Ask too many questions. don't want access personal information.",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T19:32:43.360Z",
+    "rating": 3,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_34329b6a-17f9-49e3-8cc7-0308b1f33140",
+    "source": "play",
+    "author": "pd obrien",
+    "title": "",
+    "text": "keep poping up on my phone",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T18:58:57.980Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_b098ceff-5eb5-40c7-b226-a58c353b38af",
+    "source": "play",
+    "author": "Alan “Twiggy”",
+    "title": "",
+    "text": "great",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T18:53:40.587Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 28
+  },
+  {
+    "id": "play_en_0c276500-03b2-4ac6-88ba-5ad584f89bf2",
+    "source": "play",
+    "author": "S Aral",
+    "title": "",
+    "text": "hard to use",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T18:25:32.480Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 2
+  },
+  {
+    "id": "play_en_22a7f373-4456-4306-945d-4f2f62d1806a",
+    "source": "play",
+    "author": "Ng'auru Joseph",
+    "title": "",
+    "text": "my television is delaying",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T18:21:49.329Z",
+    "rating": 3,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_3a095b22-39b4-415d-be0c-1ee6bc1da13e",
+    "source": "play",
+    "author": "raja mukherjee",
+    "title": "",
+    "text": "It automatically redirect to it's samsung page when ever I try to open to operate my Samsung AC.... Very pathetic experience",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T18:00:56.973Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_7262646b-eb68-47ff-a994-861db2aadd0b",
+    "source": "play",
+    "author": "Lovepreet Singh",
+    "title": "",
+    "text": "love",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T17:32:54.553Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 4
+  },
+  {
+    "id": "play_en_85ca152f-0932-4d60-863a-244ceb6eee1d",
+    "source": "play",
+    "author": "Mathieu Nobert",
+    "title": "",
+    "text": "not user friendly. having a hard time adding a second person to control tv",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T17:24:41.573Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_e1ab83a1-c8fd-41ca-978b-3dfe8148d5a9",
+    "source": "play",
+    "author": "frenzy fernandes",
+    "title": "",
+    "text": "smart tags aren't updating the location, it's really frustrating",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T17:24:29.664Z",
+    "rating": 2,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_8c2da966-ee2e-4bde-9b4a-2e2fa4571a2e",
+    "source": "play",
+    "author": "Oscar Larrauri",
+    "title": "",
+    "text": "haven't used that .",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T16:48:23.973Z",
+    "rating": 4,
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
@@ -52,6 +521,34 @@
     "occurrences": 1
   },
   {
+    "id": "play_en_d39ec3df-618b-4e1a-9c40-b64165451029",
+    "source": "play",
+    "author": "Christopher Aybar",
+    "title": "",
+    "text": "nothing works just got my new fridge and downloaded this app to use it with and the app doesn't do anything cant sign in cant add device no matter how many times I press but it loads the explore option so u can read about wat the app can do but u can't do anything. Samsung fix ur app. useless",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T16:19:02.204Z",
+    "rating": 1,
+    "category": "Device Onboarding",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_9b96d823-c298-4936-8140-249bd8e4fb0e",
+    "source": "play",
+    "author": "Clyde Dewitz",
+    "title": "",
+    "text": "Great app thank you",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T15:24:51.209Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
     "id": "smartthings_community_1470811",
     "source": "smartthings_community",
     "author": "HalD",
@@ -60,6 +557,118 @@
     "url": "https://community.smartthings.com/t/smartthings-android-app-version-1-8-51-30-september-2026-1-8-52-23-oct-and-1-8-54-23-nov/311187/186",
     "date": "2026-12-06T15:23:17.941Z",
     "category": "Connectivity & Reliability",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_a2e08fda-e41a-4f63-8cc3-7f7ddc87579b",
+    "source": "play",
+    "author": "Luyemi Mwenda",
+    "title": "",
+    "text": "enjoyable 😉",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T15:22:11.541Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 3
+  },
+  {
+    "id": "play_en_176c8b43-97db-4d86-a73c-33f0529a1325",
+    "source": "play",
+    "author": "MOSIMANEWAPULA WHITE TABANE",
+    "title": "",
+    "text": "well done",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T15:02:16.346Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 2
+  },
+  {
+    "id": "play_en_d376dd94-79a3-4b41-b1fe-bd9113a97bad",
+    "source": "play",
+    "author": "hlengiwe mkhize",
+    "title": "",
+    "text": "it is very annoying",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T14:52:18.653Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_209f553c-a527-4199-a11b-3e4cd13d12f4",
+    "source": "play",
+    "author": "enough sirhala",
+    "title": "",
+    "text": "easy to use and good",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T14:41:09.117Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_10fd0af8-2c60-43a8-b7c6-1185ada57317",
+    "source": "play",
+    "author": "M",
+    "title": "",
+    "text": "Doesn't work. couldn't connected to 32 inch Samsung TV. The amount of personal data thus app requires access to is appalling.",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T14:33:18.532Z",
+    "rating": 1,
+    "category": "Security & Privacy",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_ko_18836a23-1683-43ef-b5a0-2cc25798d854",
+    "source": "play",
+    "author": "지니",
+    "title": "",
+    "text": "속터져서 육성으로 욕나옴 뭔 연결했는데 또 또 연결하래 스마트티비 버튼으로 사용할라면 또 주변기기연결하고 또 연결하고 또연결하고 또연결하고 또또또또",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T14:28:14.407Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_615e5d30-c5d2-45dc-9d6b-b273ad126a78",
+    "source": "play",
+    "author": "Daryl Hern",
+    "title": "",
+    "text": "glitchy",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T13:24:04.805Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_28fe8339-c4ce-4d0f-baf1-a42b2fec509e",
+    "source": "play",
+    "author": "David Hartinger",
+    "title": "",
+    "text": "That should only be available with our permission, not by default.",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T12:40:21.176Z",
+    "rating": 1,
+    "category": "Security & Privacy",
     "sentiment": "neutral",
     "pain": false,
     "occurrences": 1
@@ -76,6 +685,146 @@
     "sentiment": "neutral",
     "pain": false,
     "occurrences": 1
+  },
+  {
+    "id": "play_en_94ae9854-2d68-4f0f-b94e-9c929cc558b4",
+    "source": "play",
+    "author": "Malik Rasheed",
+    "title": "",
+    "text": "very nice 👌",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T09:37:59.940Z",
+    "rating": 4,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 8
+  },
+  {
+    "id": "play_en_e9a42dac-431d-47e8-a65a-2cfb26d7d6e5",
+    "source": "play",
+    "author": "Ahmed Elbindary",
+    "title": "",
+    "text": "nice app",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T09:06:05.677Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 6
+  },
+  {
+    "id": "play_en_d166f462-d9bf-4383-ba45-3a9746938761",
+    "source": "play",
+    "author": "henry sims",
+    "title": "",
+    "text": "⭐⭐⭐⭐⭐ very useful",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T08:41:58.450Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 4
+  },
+  {
+    "id": "play_en_557deaa9-0691-4cfb-8d7a-229d42a39a7e",
+    "source": "play",
+    "author": "robin bowe",
+    "title": "",
+    "text": "Smart things is quite good but i suspect the aircon unit jus counts the time it has been turned on.",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T07:41:06.512Z",
+    "rating": 4,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_521a9386-574b-4046-b082-253102e6bb07",
+    "source": "play",
+    "author": "Alex Routledge",
+    "title": "",
+    "text": "Be aware that most samsung products have issues with the wifi connection, without adding a wifi access point close to the machine, modifying router settings and using separateration of 2.4ghz wifi, even then expect the occasional wifi reconnection",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T07:14:52.530Z",
+    "rating": 4,
+    "category": "Connectivity & Reliability",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_ac548fdb-11dd-43af-a773-152bb311b950",
+    "source": "play",
+    "author": "Alfred Houston",
+    "title": "",
+    "text": "confusing",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T05:18:56.615Z",
+    "rating": 2,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 2
+  },
+  {
+    "id": "play_en_3e491580-cdf1-42ab-8a05-d6106705a837",
+    "source": "play",
+    "author": "Anbern Guarrine",
+    "title": "",
+    "text": "can't get our devices to follow the number cç",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T04:09:51.904Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_41fd191e-4676-4584-b185-2d1a444ff3c0",
+    "source": "play",
+    "author": "Junbug2026",
+    "title": "",
+    "text": "6 star",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T03:59:38.582Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_e2473019-7ba3-4105-a79e-75a1277cdcd3",
+    "source": "play",
+    "author": "Paul Moses",
+    "title": "",
+    "text": "cool",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T03:51:04.574Z",
+    "rating": 3,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 11
+  },
+  {
+    "id": "play_en_5ca11d63-419f-4d79-9e01-e19d82c1472d",
+    "source": "play",
+    "author": "Alexandria Louw",
+    "title": "",
+    "text": "it's amazing",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-06T03:47:30.929Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 2
   },
   {
     "id": "play_en_3303d625-81c7-41cc-907e-7cb7006ca0b1",
@@ -132,20 +881,6 @@
     "sentiment": "positive",
     "pain": false,
     "occurrences": 11
-  },
-  {
-    "id": "play_en_e37867a0-87bf-4f66-8d13-d8f0e927e3d2",
-    "source": "play",
-    "author": "Mohamed Faizal",
-    "title": "",
-    "text": "good",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-06T01:10:21.627Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 214
   },
   {
     "id": "play_en_bf961082-b987-4248-99d7-8d50ba0be36d",
@@ -356,20 +1091,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_b467f9a1-1878-4a7c-a3f9-12969195d538",
-    "source": "play",
-    "author": "Senobia Blaauw",
-    "title": "",
-    "text": "nice",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-05T21:11:50.587Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 57
-  },
-  {
     "id": "play_en_f7447d03-1dd1-4a1b-9110-06511d781919",
     "source": "play",
     "author": "Asad Riaz",
@@ -437,7 +1158,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 46
+    "occurrences": 40
   },
   {
     "id": "smartthings_community_1470772",
@@ -677,20 +1398,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_2a9876e5-1b8d-43bb-8587-8beb56c92cfc",
-    "source": "play",
-    "author": "Ayush Ishu",
-    "title": "",
-    "text": "very good",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-05T15:19:28.577Z",
-    "rating": 3,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 22
-  },
-  {
     "id": "other_forum_home_assistant_3951852",
     "source": "other_forum_home_assistant",
     "author": "PCO",
@@ -830,20 +1537,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_b098ceff-5eb5-40c7-b226-a58c353b38af",
-    "source": "play",
-    "author": "Alan “Twiggy”",
-    "title": "",
-    "text": "great",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-05T12:58:48.710Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "positive",
-    "pain": false,
-    "occurrences": 26
-  },
-  {
     "id": "play_en_8229231d-07a8-4a30-8fbe-dfff971279b0",
     "source": "play",
     "author": "Jamshahid Jamshahid",
@@ -925,7 +1618,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "appstore_kr_14874544485",
@@ -981,7 +1674,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 8
+    "occurrences": 7
   },
   {
     "id": "play_en_8a161848-fd80-4f87-8fb2-1deaba7e8b72",
@@ -1011,20 +1704,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_e2473019-7ba3-4105-a79e-75a1277cdcd3",
-    "source": "play",
-    "author": "Paul Moses",
-    "title": "",
-    "text": "cool",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-05T09:11:55.150Z",
-    "rating": 3,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 10
-  },
-  {
     "id": "play_en_03e7cdf3-08e6-44a0-85c3-1dc0b187a095",
     "source": "play",
     "author": "Ahmed Morad",
@@ -1036,7 +1715,7 @@
     "category": "Uncategorized",
     "sentiment": "positive",
     "pain": false,
-    "occurrences": 22
+    "occurrences": 20
   },
   {
     "id": "other_forum_home_assistant_3951685",
@@ -1566,20 +2245,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_e9a42dac-431d-47e8-a65a-2cfb26d7d6e5",
-    "source": "play",
-    "author": "Ahmed Elbindary",
-    "title": "",
-    "text": "nice app",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-04T17:02:29.806Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 4
-  },
-  {
     "id": "play_en_e2abd785-7a67-4ff4-bc42-227c8c622529",
     "source": "play",
     "author": "Gerry Judson",
@@ -2064,7 +2729,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 11
+    "occurrences": 9
   },
   {
     "id": "play_en_0b6a570c-cf50-486d-aa8c-945e3abf81b5",
@@ -2863,20 +3528,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_94ae9854-2d68-4f0f-b94e-9c929cc558b4",
-    "source": "play",
-    "author": "Malik Rasheed",
-    "title": "",
-    "text": "very nice 👌",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-03T04:40:05.800Z",
-    "rating": 4,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 8
-  },
-  {
     "id": "play_en_3220d0b2-07d0-47fc-ac04-561e4d7879a4",
     "source": "play",
     "author": "Jimmy smoke james Alexis",
@@ -3041,7 +3692,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 16
+    "occurrences": 15
   },
   {
     "id": "play_en_a2d6c2c0-d726-4dad-908f-9cddc7d17c00",
@@ -5730,7 +6381,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 4
+    "occurrences": 3
   },
   {
     "id": "appstore_us_14851426242",
@@ -7543,7 +8194,7 @@
     "category": "Uncategorized",
     "sentiment": "negative",
     "pain": true,
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "id": "play_en_bad2346c-5045-4df2-92c1-04befff4a7e1",
@@ -7918,20 +8569,6 @@
     "sentiment": "neutral",
     "pain": false,
     "occurrences": 1
-  },
-  {
-    "id": "play_en_7262646b-eb68-47ff-a994-861db2aadd0b",
-    "source": "play",
-    "author": "Lovepreet Singh",
-    "title": "",
-    "text": "love",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-11-27T04:28:14.475Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "positive",
-    "pain": false,
-    "occurrences": 4
   },
   {
     "id": "play_en_fcea03de-34af-4e56-a5ef-d692d66fa93e",
@@ -11461,20 +12098,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_a2e08fda-e41a-4f63-8cc3-7f7ddc87579b",
-    "source": "play",
-    "author": "Luyemi Mwenda",
-    "title": "",
-    "text": "enjoyable 😉",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-11-23T08:09:34.104Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 2
-  },
-  {
     "id": "play_en_0ed8bd3c-7b4a-4e43-bb2d-6705b4f917a5",
     "source": "play",
     "author": "Amanda NKITA",
@@ -14069,20 +14692,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_d166f462-d9bf-4383-ba45-3a9746938761",
-    "source": "play",
-    "author": "henry sims",
-    "title": "",
-    "text": "⭐⭐⭐⭐⭐ very useful",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-11-20T10:48:35.729Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 3
-  },
-  {
     "id": "play_en_49ab6c70-50c8-4d7c-957b-1dc52e0b940c",
     "source": "play",
     "author": "mdsj R",
@@ -15490,7 +16099,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "smartthings_community_1468006",
@@ -30886,7 +31495,7 @@
     "category": "Uncategorized",
     "sentiment": "positive",
     "pain": false,
-    "occurrences": 3
+    "occurrences": 1
   },
   {
     "id": "appstore_us_14702621668",
@@ -30900,7 +31509,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_ko_40650c6d-7887-45f2-a930-e8f2f5c024dc",
@@ -32145,7 +32754,7 @@
     "category": "Uncategorized",
     "sentiment": "negative",
     "pain": true,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "appstore_us_14738347543",
@@ -35394,7 +36003,7 @@
     "category": "Uncategorized",
     "sentiment": "positive",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_11224f90-76f4-4ddb-8b1d-c94a810b9156",
@@ -40698,20 +41307,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_ac548fdb-11dd-43af-a773-152bb311b950",
-    "source": "play",
-    "author": "Alfred Houston",
-    "title": "",
-    "text": "confusing",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-10-22T22:12:00.610Z",
-    "rating": 2,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 1
-  },
-  {
     "id": "play_en_a54750ab-20c2-4386-8884-5ef5b484d9a5",
     "source": "play",
     "author": "Tim McQueen",
@@ -44320,7 +44915,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_b129e87b-9a4a-4f30-8be0-5b64783cd797",
@@ -46883,20 +47478,6 @@
     "rating": 5,
     "category": "Uncategorized",
     "sentiment": "positive",
-    "pain": false,
-    "occurrences": 2
-  },
-  {
-    "id": "play_en_0c276500-03b2-4ac6-88ba-5ad584f89bf2",
-    "source": "play",
-    "author": "S Aral",
-    "title": "",
-    "text": "hard to use",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-10-15T19:56:16.301Z",
-    "rating": 1,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
     "pain": false,
     "occurrences": 1
   },
@@ -52624,7 +53205,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_ko_a7d66c8b-7801-47c7-9d78-ec51bf790642",
@@ -65491,20 +66072,6 @@
     "category": "Uncategorized",
     "sentiment": "negative",
     "pain": true,
-    "occurrences": 1
-  },
-  {
-    "id": "play_en_176c8b43-97db-4d86-a73c-33f0529a1325",
-    "source": "play",
-    "author": "MOSIMANEWAPULA WHITE TABANE",
-    "title": "",
-    "text": "well done",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-09-29T18:35:37.237Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
     "occurrences": 1
   },
   {
@@ -92819,20 +93386,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_5ca11d63-419f-4d79-9e01-e19d82c1472d",
-    "source": "play",
-    "author": "Alexandria Louw",
-    "title": "",
-    "text": "it's amazing",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-08-25T14:38:29.138Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "positive",
-    "pain": false,
-    "occurrences": 1
-  },
-  {
     "id": "play_en_0e8dc42c-5bc0-42f6-8e0e-c9cc7dea9363",
     "source": "play",
     "author": "Afsheen Semnani (Sheen The Machine)",
@@ -96176,7 +96729,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_a43dfbbb-0a2f-41f8-97ed-7e0ad9cbf8f4",
