@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-09T06:55:37.797Z
-- 분석 기간: 2025-12-09 ~ 2026-12-09 (최근 12개월)
-- 최근 구간: 2026-09-09 ~ 2026-12-09 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 784건 (전체 수집 VOC 11700건 중)
+- 생성 시각: 2026-12-10T10:36:13.160Z
+- 분석 기간: 2025-12-10 ~ 2026-12-10 (최근 12개월)
+- 최근 구간: 2026-09-10 ~ 2026-12-10 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 789건 (전체 수집 VOC 11776건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 317건 (최근 3개월 158건 / 이전 9개월 159건)
-- 증가율: +198%
-- 대표 VOC: "[Edge] Twinkly Smart LED (LAN) SmartThings Edge Driver Thanks for this! First time I added it for some reason my Twinkly device was found and connected but kept dropping offline. I uninstalled the device and driver and s…" — smartthings_community, 2026-12-06 ([원문](https://community.smartthings.com/t/edge-twinkly-smart-led-lan-smartthings-edge-driver/314471/2))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +198% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 317건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 320건 (최근 3개월 159건 / 이전 9개월 161건)
+- 증가율: +196%
+- 대표 VOC: "Unreliable and slow, 2 words I would use to describe it. example 1: Today again the home monitor failed to recognize that I arrived home and triggered an alert. I don't automatically fault the app for that, it could have…" — play, 2026-12-09 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +196% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 320건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -33,10 +33,10 @@
 
 - 순위: 3
 - 카테고리: Performance
-- 발생 빈도: 94건 (최근 3개월 41건 / 이전 9개월 53건)
-- 증가율: +132%
-- 대표 VOC: "Really poor... Setting up the TV via the app is slow, breaks often and then says "Something went wrong"... Yeah, with the dumb app the moron Samsung didnt learn for the past 20 years... Look at LG: 3 clicks and all is se…" — play, 2026-11-27 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +132% 증가하며, 'Performance' 관련 부정 VOC가 총 94건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 95건 (최근 3개월 42건 / 이전 9개월 53건)
+- 증가율: +138%
+- 대표 VOC: "So many issues… First of all, when I press the remote widget, I want to be taken right to the remote on the app. Instead, I’m taken to the 3d room which completely freezes and then I can’t do anything at all. When I do g…" — appstore, 2026-12-07 ([원문](https://apps.apple.com/us/app/id1222822904))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +138% 증가하며, 'Performance' 관련 부정 VOC가 총 95건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.
 - 개선 아이디어: 초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함.
 
@@ -66,10 +66,10 @@
 
 - 순위: 6
 - 카테고리: UX/UI
-- 발생 빈도: 51건 (최근 3개월 35건 / 이전 9개월 16건)
-- 증가율: +556%
-- 대표 VOC: "App sucks. Nest is a better app interface." — appstore, 2026-12-05 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +556% 증가하며, 'UX/UI' 관련 부정 VOC가 총 51건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 52건 (최근 3개월 36건 / 이전 9개월 16건)
+- 증가율: +575%
+- 대표 VOC: "Wonky I sincerely regret buying a Samsung TV due to the horrible interface. All I want to do is see content on my streaming device without going through 1 million other apps" — appstore, 2026-12-08 ([원문](https://apps.apple.com/us/app/id1222822904))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +575% 증가하며, 'UX/UI' 관련 부정 VOC가 총 52건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
 - 개선 아이디어: 사용 빈도 기반 홈 화면 재구성, 핵심 태스크(기기 추가/루틴 생성/상태 확인) 중심의 단순화된 네비게이션 도입, 정기적 사용성 테스트 기반 반복 개선.
 
@@ -135,12 +135,12 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 277건 vs 이전 6개월 40건 (+198%)
-- **Performance**: 최근 6개월 90건 vs 이전 6개월 4건 (+132%)
-- **Multi-brand Integration**: 최근 6개월 99건 vs 이전 6개월 20건 (+167%)
+- **Connectivity & Reliability**: 최근 6개월 279건 vs 이전 6개월 41건 (+196%)
+- **Performance**: 최근 6개월 91건 vs 이전 6개월 4건 (+138%)
+- **Multi-brand Integration**: 최근 6개월 98건 vs 이전 6개월 21건 (+167%)
 - **Device Onboarding**: 최근 6개월 54건 vs 이전 6개월 10건 (+219%)
-- **Automation & Routine**: 최근 6개월 59건 vs 이전 6개월 15건 (+155%)
-- **UX/UI**: 최근 6개월 47건 vs 이전 6개월 4건 (+556%)
+- **UX/UI**: 최근 6개월 48건 vs 이전 6개월 4건 (+575%)
+- **Automation & Routine**: 최근 6개월 58건 vs 이전 6개월 16건 (+155%)
 - **Security & Privacy**: 최근 6개월 37건 vs 이전 6개월 2건 (+380%)
 - **Energy Management**: 최근 6개월 10건 vs 이전 6개월 0건 (+1100%)
 
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 158건(+198%), 12개월 누적 317건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 102건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 159건(+196%), 12개월 누적 320건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 103건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -183,12 +183,12 @@ Google Home, Apple Home, Aqara, Home Assistant 등 경쟁/대체 플랫폼과 �
 증가율 기준 상위 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다:
 
 1. **Energy Management** (+1100%) — SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.
-2. **UX/UI** (+556%) — 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
+2. **UX/UI** (+575%) — 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
 3. **AI / Voice** (+500%) — AI/음성 기능이 특정 지역·기기에서만 제공되어 기대와 실제 지원 범위 간 괴리가 크고, Bixby 등 음성 인식 정확도가 낮아 명령 실패가 반복됨.
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 784건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 158건(+198%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 789건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 159건(+196%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Google Home, Apple Home, Aqara, Home Assistant 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
