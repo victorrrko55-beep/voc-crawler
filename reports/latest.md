@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-10T10:36:13.160Z
-- 분석 기간: 2025-12-10 ~ 2026-12-10 (최근 12개월)
-- 최근 구간: 2026-09-10 ~ 2026-12-10 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 789건 (전체 수집 VOC 11776건 중)
+- 생성 시각: 2026-12-11T11:39:38.934Z
+- 분석 기간: 2025-12-11 ~ 2026-12-11 (최근 12개월)
+- 최근 구간: 2026-09-11 ~ 2026-12-11 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 789건 (전체 수집 VOC 11797건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 320건 (최근 3개월 159건 / 이전 9개월 161건)
-- 증가율: +196%
+- 발생 빈도: 320건 (최근 3개월 152건 / 이전 9개월 168건)
+- 증가율: +171%
 - 대표 VOC: "Unreliable and slow, 2 words I would use to describe it. example 1: Today again the home monitor failed to recognize that I arrived home and triggered an alert. I don't automatically fault the app for that, it could have…" — play, 2026-12-09 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +196% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 320건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +171% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 320건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -44,10 +44,10 @@
 
 - 순위: 4
 - 카테고리: Automation & Routine
-- 발생 빈도: 74건 (최근 3개월 34건 / 이전 9개월 40건)
-- 증가율: +155%
-- 대표 VOC: "Improved instructions for LY-1690 blinds motor I encountered that problem too. My theory is that when Alexa tries to close both blinds at the same time the two hub-to-motor radio transmissions interfere and the weaker si…" — smartthings_community, 2026-12-08 ([원문](https://community.smartthings.com/t/improved-instructions-for-ly-1690-blinds-motor/306732/22))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +155% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 74건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 75건 (최근 3개월 35건 / 이전 9개월 40건)
+- 증가율: +162%
+- 대표 VOC: "Cant stop show me an ad for some fridge automation on the home screen. Trying to close, it comes back after 2 seconds. Dear Samsung, can you just build a good sound bar without trying to upsell me with subscriptions, ads…" — play, 2026-12-10 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +162% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 75건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 루틴 실행 엔진의 조건 평가 지연, 클라우드 종속 자동화의 지연/타임아웃, 앱 업데이트 후 기존 루틴의 트리거-조건 매핑이 깨지는 회귀 버그.
 - 개선 아이디어: 루틴 실행 로그/히스토리를 사용자에게 노출해 실패 시점을 즉시 확인 가능하게 하고, 로컬 실행(온디바이스) 비중을 늘려 클라우드 왕복 지연을 줄임.
 
@@ -55,10 +55,10 @@
 
 - 순위: 5
 - 카테고리: Device Onboarding
-- 발생 빈도: 64건 (최근 3개월 33건 / 이전 9개월 31건)
-- 증가율: +219%
+- 발생 빈도: 63건 (최근 3개월 33건 / 이전 9개월 30건)
+- 증가율: +230%
 - 대표 VOC: "nothing works just got my new fridge and downloaded this app to use it with and the app doesn't do anything cant sign in cant add device no matter how many times I press but it loads the explore option so u can read abou…" — play, 2026-12-06 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +219% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 64건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +230% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.
 - 개선 아이디어: 온보딩 단계별 진행률과 실패 시 구체적 원인(예: "라우터 2.4GHz 대역 확인 필요")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.
 
@@ -135,12 +135,12 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 279건 vs 이전 6개월 41건 (+196%)
-- **Performance**: 최근 6개월 91건 vs 이전 6개월 4건 (+138%)
-- **Multi-brand Integration**: 최근 6개월 98건 vs 이전 6개월 21건 (+167%)
-- **Device Onboarding**: 최근 6개월 54건 vs 이전 6개월 10건 (+219%)
+- **Connectivity & Reliability**: 최근 6개월 278건 vs 이전 6개월 42건 (+171%)
+- **Performance**: 최근 6개월 90건 vs 이전 6개월 5건 (+138%)
+- **Multi-brand Integration**: 최근 6개월 96건 vs 이전 6개월 23건 (+167%)
+- **Device Onboarding**: 최근 6개월 54건 vs 이전 6개월 9건 (+230%)
 - **UX/UI**: 최근 6개월 48건 vs 이전 6개월 4건 (+575%)
-- **Automation & Routine**: 최근 6개월 58건 vs 이전 6개월 16건 (+155%)
+- **Automation & Routine**: 최근 6개월 59건 vs 이전 6개월 16건 (+162%)
 - **Security & Privacy**: 최근 6개월 37건 vs 이전 6개월 2건 (+380%)
 - **Energy Management**: 최근 6개월 10건 vs 이전 6개월 0건 (+1100%)
 
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 159건(+196%), 12개월 누적 320건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 103건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 152건(+171%), 12개월 누적 320건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 96건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -188,7 +188,7 @@ Google Home, Apple Home, Aqara, Home Assistant 등 경쟁/대체 플랫폼과 �
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 789건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 159건(+196%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 789건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 152건(+171%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Google Home, Apple Home, Aqara, Home Assistant 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
