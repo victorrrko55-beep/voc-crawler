@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-12T11:55:03.440Z
-- 분석 기간: 2025-12-12 ~ 2026-12-12 (최근 12개월)
-- 최근 구간: 2026-09-12 ~ 2026-12-12 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 793건 (전체 수집 VOC 11844건 중)
+- 생성 시각: 2026-12-13T09:43:44.662Z
+- 분석 기간: 2025-12-13 ~ 2026-12-13 (최근 12개월)
+- 최근 구간: 2026-09-13 ~ 2026-12-13 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 796건 (전체 수집 VOC 11892건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 322건 (최근 3개월 153건 / 이전 9개월 169건)
-- 증가율: +172%
-- 대표 VOC: "Zero stars if I could. Absolutely pathetic performance. The SmartTag has been displaying the same location for over 30 minutes, despite moving through a busy city with thousands of Samsung devices around. Manually refres…" — play, 2026-12-11 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +172% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 322건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 323건 (최근 3개월 153건 / 이전 9개월 170건)
+- 증가율: +170%
+- 대표 VOC: "(EDGE Driver-Mc) Zigbee switch MC, Zigbee switch power MC, Zigbee multi switch and child MC gifa84: Hi Mariano, I have two Tuya TS011F plugs, manufacturer _TZ3210_w0qqde0g , running Zigbee Switch Power Mc (profile switch…" — smartthings_community, 2026-12-12 ([원문](https://community.smartthings.com/t/edge-driver-mc-zigbee-switch-mc-zigbee-switch-power-mc-zigbee-multi-switch-and-child-mc/236953/1766))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +170% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 323건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -44,10 +44,10 @@
 
 - 순위: 4
 - 카테고리: Automation & Routine
-- 발생 빈도: 77건 (최근 3개월 36건 / 이전 9개월 41건)
-- 증가율: +163%
+- 발생 빈도: 79건 (최근 3개월 37건 / 이전 9개월 42건)
+- 증가율: +164%
 - 대표 VOC: "Smart Life Tap-to-Run scenes stopped working in SmartThings – December 10, 2026 This is the email that I've sent to Tuya Service: My Nivian cameras belong to the Tuya ecosystem and are controlled through the Smart Life a…" — smartthings_community, 2026-12-12 ([원문](https://community.smartthings.com/t/smart-life-tap-to-run-scenes-stopped-working-in-smartthings-december-10-2026/314579/8))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +163% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 77건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +164% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 79건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 루틴 실행 엔진의 조건 평가 지연, 클라우드 종속 자동화의 지연/타임아웃, 앱 업데이트 후 기존 루틴의 트리거-조건 매핑이 깨지는 회귀 버그.
 - 개선 아이디어: 루틴 실행 로그/히스토리를 사용자에게 노출해 실패 시점을 즉시 확인 가능하게 하고, 로컬 실행(온디바이스) 비중을 늘려 클라우드 왕복 지연을 줄임.
 
@@ -135,12 +135,12 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 279건 vs 이전 6개월 43건 (+172%)
+- **Connectivity & Reliability**: 최근 6개월 281건 vs 이전 6개월 42건 (+170%)
 - **Performance**: 최근 6개월 89건 vs 이전 6개월 6건 (+138%)
 - **Multi-brand Integration**: 최근 6개월 96건 vs 이전 6개월 23건 (+167%)
-- **Device Onboarding**: 최근 6개월 54건 vs 이전 6개월 9건 (+230%)
-- **Automation & Routine**: 최근 6개월 61건 vs 이전 6개월 16건 (+163%)
+- **Automation & Routine**: 최근 6개월 63건 vs 이전 6개월 16건 (+164%)
 - **UX/UI**: 최근 6개월 48건 vs 이전 6개월 3건 (+620%)
+- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+230%)
 - **Security & Privacy**: 최근 6개월 37건 vs 이전 6개월 3건 (+400%)
 - **Energy Management**: 최근 6개월 10건 vs 이전 6개월 0건 (+1100%)
 
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 153건(+172%), 12개월 누적 322건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 97건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 153건(+170%), 12개월 누적 323건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 97건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -170,13 +170,13 @@ Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 �
 
 ### SmartThings 경쟁력 저하 요소
 
-Aqara, Google Home, Apple Home 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Multi-brand Integration** 카테고리에서 함께 언급됨.
+Aqara, Home Assistant, Google Home, Apple Home 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Automation & Routine** 카테고리에서 함께 언급됨.
 
 - "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way Of course you can do that (with my driver)! You can set waypoints (presets) in the camera view a…" — smartthings_community, 2026-12-11 ([원문](https://community.smartthings.com/t/aqara-g350-and-smartthings-matter-cameras-have-come-a-long-way/310676/25))
+- "Poor I used to control my Samsung heating system (ASHP) via Home Assistant. Samsung have since decided to block that capability without an expensive subscripti…" — appstore, 2026-12-11 ([원문](https://apps.apple.com/gb/app/id1222822904))
+- "[ST Edge] Aqara FP300 (Zigbee) martinno: Do you experience similar issue? No. Works absolutely flawlessly here. But I haven't updated the firmware in months… Re…" — smartthings_community, 2026-12-11 ([원문](https://community.smartthings.com/t/st-edge-aqara-fp300-zigbee/306507/97))
 - "Google Home & SmartThings integration broken 3rd Dec 2026? SmartThings devices offline in Google Home again here in UK, now. IMG_4420" — smartthings_community, 2026-12-03 ([원문](https://community.smartthings.com/t/google-home-smartthings-integration-broken-3rd-dec-2026/311262/13))
 - "Bridge functionality to apple Home Not sure if there are others but some Aqara hubs support bridging in to SmartThings. My network of Aqara sensors appear in Sm…" — smartthings_community, 2026-12-01 ([원문](https://community.smartthings.com/t/bridge-functionality-to-apple-home/314207/4))
-- "Hub Firmware and Edge Driver Release Notes - 0.63.7 My first 6.37 on V4 installed without problems..Europe Romania. Scarey, because -10° celcius, so heaters, th…" — smartthings_community, 2026-12-01 ([원문](https://community.smartthings.com/t/hub-firmware-and-edge-driver-release-notes-0-63-7/314204/2))
-- "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way riddlerboss: I used to have the Aeotec Cam 360. Now I use a Tapo camera through the cloud-to-clo…" — smartthings_community, 2026-11-28 ([원문](https://community.smartthings.com/t/aqara-g350-and-smartthings-matter-cameras-have-come-a-long-way/310676/16))
 
 ### 차기 릴리즈 우선 검토 항목
 
@@ -188,10 +188,10 @@ Aqara, Google Home, Apple Home 등 경쟁/대체 플랫폼과 비교하며 Smart
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 793건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 153건(+172%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 796건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 153건(+170%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
-- Aqara, Google Home, Apple Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
+- Aqara, Home Assistant, Google Home, Apple Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
 - 차기 릴리즈에서는 Energy Management, UX/UI, AI / Voice 항목을 우선 검토 대상으로 제안한다.
 
 ## Sources

@@ -1,5 +1,109 @@
 [
   {
+    "id": "other_forum_home_assistant_3956659",
+    "source": "other_forum_home_assistant",
+    "author": "digitui",
+    "title": "Samsung Washer and Dryer (SmartThings)",
+    "text": "Samsung Washer and Dryer (SmartThings)\n...em from Home Assistant, not just watch them. It works with both https://github.com/mbillow/localthings LocalThings (local, no cloud) and the built-in SmartThings integration , and it finds the entities for you. You just pick the appliance. Samsung Laundry Card What it does Animated machines modelled on the Bes...",
+    "url": "https://community.home-assistant.io/t/samsung-washer-and-dryer-smartthings/1039414/1",
+    "date": "2026-12-13T02:41:33.636Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "other_forum_home_assistant_3956606",
+    "source": "other_forum_home_assistant",
+    "author": "3Action",
+    "title": "I made a Samsung TV integration that Knock off SmartThing and control it fully local, puts your cameras and alerts on the screen, with reverse-engineered local control",
+    "text": "I made a Samsung TV integration that Knock off SmartThing and control it fully local, puts your cameras and alerts on the screen, with reverse-engineered local control\nThis is exactly what I needed. And now I'm sure I'll find new and interesting ways to abuse my TV.",
+    "url": "https://community.home-assistant.io/t/i-made-a-samsung-tv-integration-that-knock-off-smartthing-and-control-it-fully-local-puts-your-cameras-and-alerts-on-the-screen-with-reverse-engineered-local-control/1036593/6",
+    "date": "2026-12-13T00:08:59.921Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471159",
+    "source": "smartthings_community",
+    "author": "sbrosst",
+    "title": "[ST Edge] Aqara Climate Sensor W100 Zigbee Driver (TH-S04D, Zigbee mode)",
+    "text": "[ST Edge] Aqara Climate Sensor W100 Zigbee Driver (TH-S04D, Zigbee mode)\nUpdate: the Secondary display line, and two smaller fixes A new version is on the channel. If you already installed the driver it will update itself within about twelve hours — nothing to reinstall, and your device keeps its ID, so routines and rules are untouched. Three things changed. One of th...",
+    "url": "https://community.smartthings.com/t/st-edge-aqara-climate-sensor-w100-zigbee-driver-th-s04d-zigbee-mode/314587/2",
+    "date": "2026-12-12T22:15:52.963Z",
+    "category": "Automation & Routine",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471150",
+    "source": "smartthings_community",
+    "author": "garrypeterson",
+    "title": "[ST Edge] •• Tasmota Edge •• for Sonoff, Tuya & many other ESP WiFi & HTTP devices - over 2000 Tasmota supported devices",
+    "text": "[ST Edge] •• Tasmota Edge •• for Sonoff, Tuya & many other ESP WiFi & HTTP devices - over 2000 Tasmota supported devices\n...and dimmers. Since about December 8-10 (around when the hub updated; its last reconnect before today was December 10), most of my Tasmota devices go Offline in the app a while after any restart or state change, then come back when the device restarts or rejoins Wi-Fi (your Wifi#Connected rule). The device...",
+    "url": "https://community.smartthings.com/t/st-edge-tasmota-edge-for-sonoff-tuya-many-other-esp-wifi-http-devices-over-2000-tasmota-supported-devices/241493/907",
+    "date": "2026-12-12T16:00:56.334Z",
+    "category": "Connectivity & Reliability",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471148",
+    "source": "smartthings_community",
+    "author": "dotan_shai",
+    "title": "(EDGE Driver-Mc) Zigbee switch MC, Zigbee switch power MC, Zigbee multi switch and child MC",
+    "text": "(EDGE Driver-Mc) Zigbee switch MC, Zigbee switch power MC, Zigbee multi switch and child MC\ngifa84: Hi Mariano, I have two Tuya TS011F plugs, manufacturer _TZ3210_w0qqde0g , running Zigbee Switch Power Mc (profile switch-power-energy-plug). They don't send periodic power reports: power only updates about every 10 minutes, so washer/dryer end-of-cycle detection doesn't work. Could you pl...",
+    "url": "https://community.smartthings.com/t/edge-driver-mc-zigbee-switch-mc-zigbee-switch-power-mc-zigbee-multi-switch-and-child-mc/236953/1766",
+    "date": "2026-12-12T15:48:37.256Z",
+    "category": "Connectivity & Reliability",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471145",
+    "source": "smartthings_community",
+    "author": "Declankh",
+    "title": "Art Mode Same Wifi Error",
+    "text": "Art Mode Same Wifi Error\nDo you mean ambient mode or art store? Samsung deprecated the ambient mode on most Samsung TVs recently, to be replaced with art store on some but not all TVs. My tv is a 2021 qn800a which isn't a frame style tv but did have ambient mode. The SmartThings app updated to remove the facility to uplo...",
+    "url": "https://community.smartthings.com/t/art-mode-same-wifi-error/314585/3",
+    "date": "2026-12-12T15:24:43.042Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471144",
+    "source": "smartthings_community",
+    "author": "jkp",
+    "title": "Troubleshooting SmartThings Hub 2018 and Aeotec Hub",
+    "text": "Troubleshooting SmartThings Hub 2018 and Aeotec Hub\nUnfortunately there are no ST Staff monitoring the forums at this time so there is no one here who can look at your logs. You would need to reach out to ST Customer Support through the app. Does your Router allow you to block port 123 UDP? If not, do you have any family, friends or neighbors who ...",
+    "url": "https://community.smartthings.com/t/troubleshooting-smartthings-hub-2018-and-aeotec-hub/298332/406",
+    "date": "2026-12-12T14:46:16.682Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471134",
+    "source": "smartthings_community",
+    "author": "sbrosst",
+    "title": "[ST Edge] Aqara Climate Sensor W100 Zigbee Driver (TH-S04D, Zigbee mode)",
+    "text": "[ST Edge] Aqara Climate Sensor W100 Zigbee Driver (TH-S04D, Zigbee mode)\n...W100 ( TH-S04D ) working on SmartThings, collected in one place because the setup has a few steps that are easy to get wrong. Pair it as Zigbee, not Matter The W100 ships able to run either protocol, and they are not equivalent on SmartThings. Pair it as Zigbee . If it is already on Thread/Matter: factor...",
+    "url": "https://community.smartthings.com/t/st-edge-aqara-climate-sensor-w100-zigbee-driver-th-s04d-zigbee-mode/314587/1",
+    "date": "2026-12-12T11:58:22.047Z",
+    "category": "Multi-brand Integration",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
     "id": "smartthings_community_1471133",
     "source": "smartthings_community",
     "author": "Tronet",
@@ -13,6 +117,307 @@
     "occurrences": 1
   },
   {
+    "id": "smartthings_community_1471129",
+    "source": "smartthings_community",
+    "author": "Paul_Oliver",
+    "title": "Smart Life Tap-to-Run scenes stopped working in SmartThings – December 10, 2026",
+    "text": "Smart Life Tap-to-Run scenes stopped working in SmartThings – December 10, 2026\nTuya's response after submitting the requested information. \"Tuya Engineer12-12 01:58:46 Hello, as your issue requires investigation and troubleshooting, it may take some additional time to resolve. We will update you as soon as there is any progress. We appreciate your patience, understanding, a...",
+    "url": "https://community.smartthings.com/t/smart-life-tap-to-run-scenes-stopped-working-in-smartthings-december-10-2026/314579/5",
+    "date": "2026-12-12T11:13:46.928Z",
+    "category": "Automation & Routine",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471128",
+    "source": "smartthings_community",
+    "author": "Detzomanul",
+    "title": "[ST Edge] Eurotronic Air Quality Sensor Z-Wave Plus (EURE700088)",
+    "text": "[ST Edge] Eurotronic Air Quality Sensor Z-Wave Plus (EURE700088)\nHi everyone, I created a custom SmartThings Edge Driver for the Eurotronic Air Quality Sensor Z-Wave Plus (EURE700088) . Supported Capabilities Temperature Measurement (°C / °F) Relative Humidity Measurement (%) Carbon Dioxide (CO2) Measurement (ppm) TVOC Measurement (ppm) Dew Point (°C / °F) Air...",
+    "url": "https://community.smartthings.com/t/st-edge-eurotronic-air-quality-sensor-z-wave-plus-eure700088/314586/1",
+    "date": "2026-12-12T11:05:28.792Z",
+    "category": "Connectivity & Reliability",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471126",
+    "source": "smartthings_community",
+    "author": "riddlerboss",
+    "title": "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way",
+    "text": "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way\nI have configured the AI detecti⁠⁠⁠on triggers using the Aqara sign⁠al and scene management settings⁠. By adding them in this manner,⁠ they will appear automatically ⁠⁠in SmartThings as motion detecti⁠on devices. This is an alternati⁠ve approach if you wish to avoid⁠⁠⁠ duplicate cameras in SmartT...",
+    "url": "https://community.smartthings.com/t/aqara-g350-and-smartthings-matter-cameras-have-come-a-long-way/310676/28",
+    "date": "2026-12-12T10:45:55.286Z",
+    "category": "Multi-brand Integration",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471117",
+    "source": "smartthings_community",
+    "author": "jarte3423",
+    "title": "SmartThings Notifications stopped",
+    "text": "SmartThings Notifications stopped\nI think you have to set to receieve by sms.",
+    "url": "https://community.smartthings.com/t/smartthings-notifications-stopped/314560/14",
+    "date": "2026-12-12T09:17:59.364Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_dea71081-f554-4535-92b9-91bcc24fae03",
+    "source": "play",
+    "author": "Jose Gamboa",
+    "title": "",
+    "text": "perfect",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T09:16:52.920Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 6
+  },
+  {
+    "id": "play_en_b467f9a1-1878-4a7c-a3f9-12969195d538",
+    "source": "play",
+    "author": "Senobia Blaauw",
+    "title": "",
+    "text": "nice",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T09:07:31.728Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 58
+  },
+  {
+    "id": "play_en_e37867a0-87bf-4f66-8d13-d8f0e927e3d2",
+    "source": "play",
+    "author": "Mohamed Faizal",
+    "title": "",
+    "text": "good",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T09:04:27.311Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 224
+  },
+  {
+    "id": "appstore_us_14202420904",
+    "source": "appstore",
+    "author": "LawCockyDawg",
+    "title": ".",
+    "text": ".\n.",
+    "url": "https://apps.apple.com/us/app/id1222822904",
+    "date": "2026-12-12T08:45:19.422Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 50
+  },
+  {
+    "id": "play_en_b098ceff-5eb5-40c7-b226-a58c353b38af",
+    "source": "play",
+    "author": "Alan “Twiggy”",
+    "title": "",
+    "text": "great",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T08:38:39.584Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 26
+  },
+  {
+    "id": "play_en_f7b7e962-77ea-4579-a68d-8819d2ab3ae7",
+    "source": "play",
+    "author": "Jakir Husen",
+    "title": "",
+    "text": "goood",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T07:58:00.960Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 2
+  },
+  {
+    "id": "other_forum_home_assistant_3956147",
+    "source": "other_forum_home_assistant",
+    "author": "aceindy",
+    "title": "Smartthings must be destroyed",
+    "text": "Smartthings must be destroyed\nimage 04:17PM - 04 November 2026 https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 SmartThings Community – 4 Nov 26 http...",
+    "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/112",
+    "date": "2026-12-12T06:16:42.885Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471115",
+    "source": "smartthings_community",
+    "author": "SaylorBennett",
+    "title": "SmartThings Notifications stopped",
+    "text": "SmartThings Notifications stopped\nI hope you get this sorted soon, given how important those alerts are. I would also check the phone's Do Not Disturb and battery optimisation settings for SmartThings, as an update can sometimes change them quietly. If you can, testing with a second phone signed in would show w...",
+    "url": "https://community.smartthings.com/t/smartthings-notifications-stopped/314560/13",
+    "date": "2026-12-12T05:59:23.259Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_bf97d225-ace5-47d0-b493-772f87f8c956",
+    "source": "play",
+    "author": "John Doe",
+    "title": "",
+    "text": "yah!",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T05:41:54.325Z",
+    "rating": 4,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_9b282e16-fd7c-421f-9bda-8dbffa06cd68",
+    "source": "play",
+    "author": "Maolien Cordovez",
+    "title": "",
+    "text": "good and fast",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T05:08:10.866Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_d876dbb5-98a6-448b-bec1-ef032970bdf2",
+    "source": "play",
+    "author": "Sumyea Sumu",
+    "title": "",
+    "text": "its so good",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T05:01:42.617Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 2
+  },
+  {
+    "id": "other_forum_home_assistant_3956112",
+    "source": "other_forum_home_assistant",
+    "author": "Orange-GT3",
+    "title": "LG ThinQ Assistance",
+    "text": "LG ThinQ Assistance\nhttps://github.com/ollo69/ha-smartthinq-sensors SmartThinQ LGE Sensors dumps all over the official integration so I'm surprised that you stopped using it.",
+    "url": "https://community.home-assistant.io/t/lg-thinq-assistance/1038996/6",
+    "date": "2026-12-12T03:19:19.487Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_6c8b87fe-cd79-4a14-99f2-755cb8bd2db8",
+    "source": "play",
+    "author": "Sean Drake",
+    "title": "",
+    "text": "I downloaded this app for one and only one purpose. It works about 15% of the time. The rest of the time it just displays the circular \"thinking\" symbol, or tells me that the device I am trying to use is Offline, even though other apps successfully communicate with it",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T01:29:43.951Z",
+    "rating": 1,
+    "category": "Connectivity & Reliability",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_ko_503b1cf1-7354-4d95-894a-b3f98ff5fc2e",
+    "source": "play",
+    "author": "hoyun seong",
+    "title": "",
+    "text": "너무 편리해요~",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T01:20:51.670Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 4
+  },
+  {
+    "id": "play_en_997143e3-25ec-4b52-aee4-2045b20e44bb",
+    "source": "play",
+    "author": "E Bain",
+    "title": "",
+    "text": "super easy-to-use and setup for us old folks.",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T01:18:50.920Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_f394d6cd-5792-47b4-9e86-85554092ca21",
+    "source": "play",
+    "author": "Wayne Miller 1",
+    "title": "",
+    "text": "Just runs you in a loop when you try to add a device occasionally saying it can't log into your account when you're already logged in.",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T00:29:54.816Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_f4484560-b911-48de-8b87-65b6cdbcfdec",
+    "source": "play",
+    "author": "Peter",
+    "title": "",
+    "text": "Useless app",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T00:07:25.664Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_d33e4cac-c63d-4d03-8fa8-25403862b724",
+    "source": "play",
+    "author": "DABBIRU RAMA DHARMA NALINI KUMARI",
+    "title": "",
+    "text": "super",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-12T00:02:53.118Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 14
+  },
+  {
     "id": "smartthings_community_1471099",
     "source": "smartthings_community",
     "author": "Andreas_Roedl",
@@ -23,6 +428,89 @@
     "category": "Automation & Routine",
     "sentiment": "negative",
     "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_2a9876e5-1b8d-43bb-8587-8beb56c92cfc",
+    "source": "play",
+    "author": "Ayush Ishu",
+    "title": "",
+    "text": "very good",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T21:09:56.440Z",
+    "rating": 3,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 26
+  },
+  {
+    "id": "play_en_c67a0bc8-1d56-4275-a7a7-1e3781ad437f",
+    "source": "play",
+    "author": "Paul Meyer",
+    "title": "",
+    "text": "garbage from Samsung should be expected at this point",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T21:06:34.973Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_f1a4eefc-263d-43a7-9734-5a9431954881",
+    "source": "play",
+    "author": "Jaydip Jadeja",
+    "title": "",
+    "text": "good app",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T20:31:16.318Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 18
+  },
+  {
+    "id": "smartthings_community_1471088",
+    "source": "smartthings_community",
+    "author": "Paul_Oliver",
+    "title": "Tuya cloud 2 cloud integration",
+    "text": "Tuya cloud 2 cloud integration\n...ou have to modify all ST automations using these buttons from toggle (Turn on or Turn off) to push. Tuya Tap-to-Run automations (scenes) imported via Matter Bridges have not changed and still work. I have reported this to Tuya Customer Service.",
+    "url": "https://community.smartthings.com/t/tuya-cloud-2-cloud-integration/314568/3",
+    "date": "2026-12-11T18:39:57.371Z",
+    "category": "Automation & Routine",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_03e7cdf3-08e6-44a0-85c3-1dc0b187a095",
+    "source": "play",
+    "author": "Ahmed Morad",
+    "title": "",
+    "text": "excellent",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T18:35:48.640Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 20
+  },
+  {
+    "id": "play_en_422a4974-0f96-48c7-bc38-51d6102c4280",
+    "source": "play",
+    "author": "John Simmons",
+    "title": "",
+    "text": "love its",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T18:33:07.290Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
     "occurrences": 1
   },
   {
@@ -39,18 +527,199 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_e37867a0-87bf-4f66-8d13-d8f0e927e3d2",
+    "id": "play_en_29df0a45-4467-47aa-b6e3-61373ce7fc15",
     "source": "play",
-    "author": "Mohamed Faizal",
+    "author": "Gerardo Boza",
     "title": "",
-    "text": "good",
+    "text": "Best!!!!",
     "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-11T11:50:47.300Z",
+    "date": "2026-12-11T17:30:36.289Z",
     "rating": 5,
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 222
+    "occurrences": 10
+  },
+  {
+    "id": "play_en_c84659a7-86ae-4597-bd0f-1fb09130dbd3",
+    "source": "play",
+    "author": "ranaweera urapola",
+    "title": "",
+    "text": "It should be noted that when using this app to operate a smart TV, certain functions can actually be accessed more easily than by using the physical remote control. Furthermore, considering that one’s mobile phone is almost always close at hand—and less likely to be dropped—this app proves to be particularly useful.",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T17:05:54.190Z",
+    "rating": 4,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "appstore_gb_14900418931",
+    "source": "appstore",
+    "author": "spaceman60",
+    "title": "Poor",
+    "text": "Poor\nI used to control my Samsung heating system (ASHP) via Home Assistant.  Samsung have since decided to block that capability without an expensive subscription.  I expected SmartThings to be able to automate the simplest things like hot water boost for 60minutes.  That type of automation is not allowed, the App, coupled to the SmartThings hub can only support a simple manual on or off.  I understand Samsung are planning to make everything a paid for service.  \nAVOID AVOID AVOID Samsung devices.",
+    "url": "https://apps.apple.com/gb/app/id1222822904",
+    "date": "2026-12-11T16:56:33.000Z",
+    "rating": 2,
+    "category": "Automation & Routine",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "appstore_us_14900201548",
+    "source": "appstore",
+    "author": "T Matahead",
+    "title": "I wish it worked.",
+    "text": "I wish it worked.\nNo idea what this is supposed to do.  It no longer connects to 4 yr old devices.",
+    "url": "https://apps.apple.com/us/app/id1222822904",
+    "date": "2026-12-11T15:50:33.000Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_b966b2f1-3ac4-4acb-a074-ecafe8c40613",
+    "source": "play",
+    "author": "Becky Carson",
+    "title": "",
+    "text": "good pics",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T15:44:27.557Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_d0026274-6a52-4d4f-8976-7afba60a52be",
+    "source": "play",
+    "author": "ex icunowlibra",
+    "title": "",
+    "text": "it's a mess",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T15:20:44.630Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471071",
+    "source": "smartthings_community",
+    "author": "martinno",
+    "title": "[ST Edge] Aqara FP300 (Zigbee)",
+    "text": "[ST Edge] Aqara FP300 (Zigbee)\n...ase. I did reset the device, re-learned... Reading time: 1 mins 🕑 Likes: 9 ❤ So I assume there is something wrong in zigbee fw. Currently switched to Matter fw and so far no ghost motions reported.",
+    "url": "https://community.smartthings.com/t/st-edge-aqara-fp300-zigbee/306507/104",
+    "date": "2026-12-11T14:52:53.115Z",
+    "category": "Multi-brand Integration",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_19bfe245-a334-49d2-b9fb-e5a4c6dea2da",
+    "source": "play",
+    "author": "Tyler Doye",
+    "title": "",
+    "text": "barely works ever, asks to login multiple times ina. single session, even after the remote already works, login fails. prevents you from even using the app",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T14:52:51.180Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "appstore_us_14899948444",
+    "source": "appstore",
+    "author": "Girl-Dad",
+    "title": "Overcomplicated Mess",
+    "text": "Overcomplicated Mess\nWant to turn the volume up on your remote? Sorry we need to make a 3D model of your entire house and know where all your appliances are, when you wake up, when you leave, and when you go to bed. Your home is now our home and we allow you to live in it simply so we can target you with ads specifically catered to your lifestyle. Enjoy!",
+    "url": "https://apps.apple.com/us/app/id1222822904",
+    "date": "2026-12-11T14:36:48.000Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_6365127e-0370-46a4-9e7a-a9e39cd89034",
+    "source": "play",
+    "author": "AK AK47",
+    "title": "",
+    "text": "not bed",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T14:36:16.406Z",
+    "rating": 4,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_2757e85b-593e-434c-a6ef-a97b790cabcc",
+    "source": "play",
+    "author": "Doff Doff",
+    "title": "",
+    "text": "the same poison can also be reversed and become the antidote the cure the elixir of the gods ambrosia bc I was terrorized by Mandy my ex and she used my ignorance against me I slowly became as shrewd and wise as serpents now that same forsaken thing was reversed and evidence is as high as the ceiling knowledge is power and its a drug this was highly illegal in terms of how she invades my privacy but it's my data in my name so thank you smart thing for being the cure 😀",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T13:53:37.403Z",
+    "rating": 5,
+    "category": "Security & Privacy",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "appstore_us_14899731268",
+    "source": "appstore",
+    "author": "Little Purp",
+    "title": "Smart thing",
+    "text": "Smart thing\nI really enjoyed this. I lost my mouth and it’s on my phone and I love that. Thank you smart thing. 💜",
+    "url": "https://apps.apple.com/us/app/id1222822904",
+    "date": "2026-12-11T13:35:17.000Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "positive",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_dbd20c23-0ae3-44c1-912f-4df26e7e72f6",
+    "source": "play",
+    "author": "Michael Budrow",
+    "title": "",
+    "text": "I do not Consent to machine learning on my data! EVER!!!!!!!",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T13:28:24.434Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "play_en_1ed59123-0abd-48ed-9af7-0ee9930f84da",
+    "source": "play",
+    "author": "Jam Baker",
+    "title": "",
+    "text": "very important for every smart phone",
+    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+    "date": "2026-12-11T12:59:33.862Z",
+    "rating": 5,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
   },
   {
     "id": "play_en_dda42999-e818-4fd1-9310-480d6da0f782",
@@ -67,18 +736,18 @@
     "occurrences": 2
   },
   {
-    "id": "play_en_d33e4cac-c63d-4d03-8fa8-25403862b724",
-    "source": "play",
-    "author": "DABBIRU RAMA DHARMA NALINI KUMARI",
-    "title": "",
-    "text": "super",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-11T10:32:13.740Z",
-    "rating": 5,
+    "id": "appstore_us_14899143953",
+    "source": "appstore",
+    "author": "sadddsddkkkk",
+    "title": "Not intuitive",
+    "text": "Not intuitive\nIt is a circle- not good at all do better",
+    "url": "https://apps.apple.com/us/app/id1222822904",
+    "date": "2026-12-11T10:40:24.000Z",
+    "rating": 1,
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 15
+    "occurrences": 1
   },
   {
     "id": "play_en_52385295-9b79-4782-8945-43b7e1fcd6c4",
@@ -92,7 +761,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 34
+    "occurrences": 33
   },
   {
     "id": "smartthings_community_1471060",
@@ -122,6 +791,19 @@
     "occurrences": 1
   },
   {
+    "id": "smartthings_community_1471058",
+    "source": "smartthings_community",
+    "author": "Andreas_Roedl",
+    "title": "[ST Edge] Aqara FP300 (Zigbee)",
+    "text": "[ST Edge] Aqara FP300 (Zigbee)\nmartinno: Do you experience similar issue? No. Works absolutely flawlessly here. But I haven't updated the firmware in months… Read this thread: 12:08AM - 08 December 2026 https://forum.aqara.com/t/fp300-ps-s04d-zigbee-fw-0-0-0-6643-presence-attribute-0x0142-is-unreportable-and-the-device-stops-s...",
+    "url": "https://community.smartthings.com/t/st-edge-aqara-fp300-zigbee/306507/97",
+    "date": "2026-12-11T09:38:20.327Z",
+    "category": "Connectivity & Reliability",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
     "id": "play_en_5b494a46-7a25-4600-8d22-cecdcba86cb1",
     "source": "play",
     "author": "Jompei Mabaso",
@@ -131,6 +813,19 @@
     "date": "2026-12-11T09:26:48.179Z",
     "rating": 5,
     "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471057",
+    "source": "smartthings_community",
+    "author": "martinno",
+    "title": "[ST Edge] Aqara FP300 (Zigbee)",
+    "text": "[ST Edge] Aqara FP300 (Zigbee)\nYesteday I added 2 new FP300s to the 2 already present/used. Battery was not reported propely on newly added sensors, even though I reinstalled devices multiple times. Then I found out my driver version was from March...",
+    "url": "https://community.smartthings.com/t/st-edge-aqara-fp300-zigbee/306507/96",
+    "date": "2026-12-11T09:24:47.524Z",
+    "category": "Connectivity & Reliability",
     "sentiment": "neutral",
     "pain": false,
     "occurrences": 1
@@ -220,20 +915,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_b467f9a1-1878-4a7c-a3f9-12969195d538",
-    "source": "play",
-    "author": "Senobia Blaauw",
-    "title": "",
-    "text": "nice",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-11T05:46:16.408Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 57
-  },
-  {
     "id": "play_en_39e59c54-dc57-4239-8f4a-65024d6f1dd7",
     "source": "play",
     "author": "Jim Wreyford",
@@ -287,6 +968,20 @@
     "category": "Uncategorized",
     "sentiment": "negative",
     "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "appstore_us_14898163015",
+    "source": "appstore",
+    "author": "Ddjnsndifkrslleeo",
+    "title": "Remote",
+    "text": "Remote\nRemote always have to re download",
+    "url": "https://apps.apple.com/us/app/id1222822904",
+    "date": "2026-12-11T03:46:55.000Z",
+    "rating": 3,
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
     "occurrences": 1
   },
   {
@@ -346,6 +1041,20 @@
     "occurrences": 93
   },
   {
+    "id": "appstore_us_14897836321",
+    "source": "appstore",
+    "author": "Dave and Jenn",
+    "title": "Broken",
+    "text": "Broken\nThe app is completely broken.  Nothing loads. Every screen just spins. Even with the latest updates. It's completely useless",
+    "url": "https://apps.apple.com/us/app/id1222822904",
+    "date": "2026-12-11T01:35:04.000Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
     "id": "play_en_88302448-4727-4fcc-8c2f-f758a12451ac",
     "source": "play",
     "author": "Saad Rafique",
@@ -357,6 +1066,33 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471042",
+    "source": "smartthings_community",
+    "author": "Paul_Oliver",
+    "title": "Tuya cloud 2 cloud integration",
+    "text": "Tuya cloud 2 cloud integration\n...I already had many of these devices integrated locally using Edge Drivers or a Matter Bridge. The temperature and humidity sensors show humidity and battery but no temperature. The combination Fan/Light switches show fan control but no light controls.",
+    "url": "https://community.smartthings.com/t/tuya-cloud-2-cloud-integration/314568/1",
+    "date": "2026-12-11T01:07:45.946Z",
+    "category": "Multi-brand Integration",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
+    "id": "appstore_us_14897756384",
+    "source": "appstore",
+    "author": "Error [ 9 :500004 ]",
+    "title": "Why so many connection issues????",
+    "text": "Why so many connection issues????\nEvery single day, I have issues with this remote. I lose my physical one all the time so i’ve been using this app for a year or two now to “conveniently” control my TV as the app says. No. It constantly thinks my TV is off even though I am connected to the same internet, which leads to me closing the app 2-6 times before it fixes itself. I’ve had so many bugs just trying to use the remote. I’m at my final straw now because I am simply trying to turn my TV volume up and it won’t let me click on the volume buttons. I don’t know why the app store ratings are so high for this right now. It’s been bad. I’m deleting the app right now hoping when i redownload it, it’ll fix.",
+    "url": "https://apps.apple.com/us/app/id1222822904",
+    "date": "2026-12-11T01:05:36.000Z",
+    "rating": 1,
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
     "occurrences": 1
   },
   {
@@ -372,20 +1108,6 @@
     "sentiment": "neutral",
     "pain": false,
     "occurrences": 1
-  },
-  {
-    "id": "play_en_2a9876e5-1b8d-43bb-8587-8beb56c92cfc",
-    "source": "play",
-    "author": "Ayush Ishu",
-    "title": "",
-    "text": "very good",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-11T00:37:21.460Z",
-    "rating": 3,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 24
   },
   {
     "id": "play_en_279bb7da-4321-4fc1-b3fd-459bd71373ea",
@@ -430,6 +1152,19 @@
     "occurrences": 1
   },
   {
+    "id": "smartthings_community_1471039",
+    "source": "smartthings_community",
+    "author": "Andreas_Roedl",
+    "title": "Edge PC Control Driver",
+    "text": "Edge PC Control Driver\n..., uptime, temperature, Linux load Hardware awareness None Raspberry Pi without WOL/suspend gets a profile without those buttons Updates Manual Update notifications in the SmartThings app; installer with upgrade, repair and restore Quality assurance No tests in the driver Hundreds of automated tests, CI on sever...",
+    "url": "https://community.smartthings.com/t/edge-pc-control-driver/261152/65",
+    "date": "2026-12-11T00:10:40.455Z",
+    "category": "Device Onboarding",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
     "id": "play_en_61b0fff1-839b-41fa-849b-d24d23d70e02",
     "source": "play",
     "author": "Joshua David Johnston",
@@ -442,20 +1177,6 @@
     "sentiment": "negative",
     "pain": true,
     "occurrences": 1
-  },
-  {
-    "id": "play_en_f1a4eefc-263d-43a7-9734-5a9431954881",
-    "source": "play",
-    "author": "Jaydip Jadeja",
-    "title": "",
-    "text": "good app",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-10T23:34:18.808Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 18
   },
   {
     "id": "appstore_gb_14897307148",
@@ -582,20 +1303,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_b098ceff-5eb5-40c7-b226-a58c353b38af",
-    "source": "play",
-    "author": "Alan “Twiggy”",
-    "title": "",
-    "text": "great",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-10T17:46:04.817Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "positive",
-    "pain": false,
-    "occurrences": 28
-  },
-  {
     "id": "play_en_01cb96b5-1f6b-4af8-b5f2-1bce2ace5610",
     "source": "play",
     "author": "Father Goose",
@@ -608,20 +1315,6 @@
     "sentiment": "neutral",
     "pain": false,
     "occurrences": 1
-  },
-  {
-    "id": "play_en_29df0a45-4467-47aa-b6e3-61373ce7fc15",
-    "source": "play",
-    "author": "Gerardo Boza",
-    "title": "",
-    "text": "Best!!!!",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-10T16:58:04.642Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 9
   },
   {
     "id": "play_en_d7ad6c5e-53ae-48cf-b100-595d2e125d78",
@@ -705,6 +1398,19 @@
     "category": "Security & Privacy",
     "sentiment": "negative",
     "pain": true,
+    "occurrences": 1
+  },
+  {
+    "id": "smartthings_community_1471004",
+    "source": "smartthings_community",
+    "author": "Paul_Oliver",
+    "title": "87 devices, Homebridge, and a 100,000 request/month API limit: what would you do?",
+    "text": "87 devices, Homebridge, and a 100,000 request/month API limit: what would you do?\nI switched my main location from Smartthings to Home Assistant about 6 months ago and so far I like. In Home Assistant you can use the Matter Hub app to bridge most devices (z-wave, zigbee, ble, wifi) via Matter to other systems such Smartthings, Apple Home, Alexa, etc. It is all local so a...",
+    "url": "https://community.smartthings.com/t/87-devices-homebridge-and-a-100-000-request-month-api-limit-what-would-you-do/314534/12",
+    "date": "2026-12-10T14:11:53.705Z",
+    "category": "Multi-brand Integration",
+    "sentiment": "neutral",
+    "pain": false,
     "occurrences": 1
   },
   {
@@ -875,6 +1581,19 @@
     "occurrences": 1
   },
   {
+    "id": "smartthings_community_1470993",
+    "source": "smartthings_community",
+    "author": "dotan_shai",
+    "title": "Free integration: automate Shabbat + trying to unlock Samsung fridge \"Sabbath mode\" via API (looking for testers)",
+    "text": "Free integration: automate Shabbat + trying to unlock Samsung fridge \"Sabbath mode\" via API (looking for testers)\nHi @Stuart_Weinstein and @Wuzzupall , Update: I've changed how the install works, so the install limit I mentioned no longer applies to the main Shabbat switch. New link: https://invitations.smartthings.com/schemaApp/ef7c080a-7215-457a-84fb-39455a7ae041 invitations.smartthings.com https://invitat...",
+    "url": "https://community.smartthings.com/t/free-integration-automate-shabbat-trying-to-unlock-samsung-fridge-sabbath-mode-via-api-looking-for-testers/310577/40",
+    "date": "2026-12-10T08:05:03.195Z",
+    "category": "Uncategorized",
+    "sentiment": "neutral",
+    "pain": false,
+    "occurrences": 1
+  },
+  {
     "id": "appstore_kr_14894573992",
     "source": "appstore",
     "author": "_ayaya",
@@ -915,20 +1634,6 @@
     "sentiment": "neutral",
     "pain": false,
     "occurrences": 2
-  },
-  {
-    "id": "play_en_03e7cdf3-08e6-44a0-85c3-1dc0b187a095",
-    "source": "play",
-    "author": "Ahmed Morad",
-    "title": "",
-    "text": "excellent",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-10T06:08:57.195Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "positive",
-    "pain": false,
-    "occurrences": 19
   },
   {
     "id": "play_en_5267b8c8-f24c-4243-bd65-363d836ef7cc",
@@ -984,7 +1689,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "id": "appstore_us_14894237403",
@@ -1192,7 +1897,7 @@
     "category": "Uncategorized",
     "sentiment": "negative",
     "pain": true,
-    "occurrences": 4
+    "occurrences": 3
   },
   {
     "id": "play_en_4c2b3e25-8867-4036-b165-4ed2df39d84a",
@@ -1443,6 +2148,19 @@
     "occurrences": 1
   },
   {
+    "id": "smartthings_community_1470930",
+    "source": "smartthings_community",
+    "author": "Huib_o",
+    "title": "Grillplats driver changed after update?",
+    "text": "Grillplats driver changed after update?\nThx, but power reading was never the problem. The Ikea's are super correct. To see what the central heating is doing I need; Idle (ca 3 watt) igniting gas (min 200) pump only (60) and pump while keeping the gas valve open (80) I use Sharptools and Pushover to warn me what the heater is doing. (no...",
+    "url": "https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/5",
+    "date": "2026-12-09T07:18:26.602Z",
+    "category": "Uncategorized",
+    "sentiment": "negative",
+    "pain": true,
+    "occurrences": 1
+  },
+  {
     "id": "smartthings_community_1470928",
     "source": "smartthings_community",
     "author": "Huib_o",
@@ -1496,20 +2214,6 @@
     "sentiment": "negative",
     "pain": true,
     "occurrences": 1
-  },
-  {
-    "id": "appstore_us_14202420904",
-    "source": "appstore",
-    "author": "LawCockyDawg",
-    "title": ".",
-    "text": ".\n.",
-    "url": "https://apps.apple.com/us/app/id1222822904",
-    "date": "2026-12-09T06:27:59.390Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 51
   },
   {
     "id": "play_en_bad2346c-5045-4df2-92c1-04befff4a7e1",
@@ -2968,7 +3672,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "id": "play_en_559a894d-5db9-48e4-ab4c-ea2e967934a4",
@@ -5400,20 +6104,6 @@
     "occurrences": 1
   },
   {
-    "id": "play_en_dea71081-f554-4535-92b9-91bcc24fae03",
-    "source": "play",
-    "author": "Jose Gamboa",
-    "title": "",
-    "text": "perfect",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-12-04T12:30:47.894Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "positive",
-    "pain": false,
-    "occurrences": 5
-  },
-  {
     "id": "play_ko_00c50713-c81b-438a-9aa8-c8f93a923207",
     "source": "play",
     "author": "지난일상",
@@ -6211,7 +6901,7 @@
     "category": "Uncategorized",
     "sentiment": "positive",
     "pain": false,
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "id": "smartthings_community_1470658",
@@ -9229,7 +9919,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 4
+    "occurrences": 3
   },
   {
     "id": "appstore_us_14851426242",
@@ -12644,7 +13334,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "id": "play_en_33952117-de8e-4250-8bff-8e1cecf0f45b",
@@ -17980,7 +18670,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_1f3b5406-1e1e-42c8-96ec-bf2339c1a578",
@@ -18449,7 +19139,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_86877aa5-b0a1-408f-bfcb-9690fb28c524",
@@ -18491,7 +19181,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_ko_5fa0481f-b214-45a6-954d-3691d414aefb",
@@ -18533,7 +19223,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "smartthings_community_1468073",
@@ -18862,7 +19552,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "smartthings_community_1468006",
@@ -34244,7 +34934,7 @@
     "category": "Uncategorized",
     "sentiment": "positive",
     "pain": false,
-    "occurrences": 3
+    "occurrences": 1
   },
   {
     "id": "appstore_us_14702621668",
@@ -34258,7 +34948,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_ko_40650c6d-7887-45f2-a930-e8f2f5c024dc",
@@ -35503,7 +36193,7 @@
     "category": "Uncategorized",
     "sentiment": "negative",
     "pain": true,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "appstore_us_14738347543",
@@ -38752,7 +39442,7 @@
     "category": "Uncategorized",
     "sentiment": "positive",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_11224f90-76f4-4ddb-8b1d-c94a810b9156",
@@ -47650,7 +48340,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_b129e87b-9a4a-4f30-8be0-5b64783cd797",
@@ -50200,7 +50890,7 @@
     "category": "Uncategorized",
     "sentiment": "positive",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_26058a7a-e107-4275-ba64-1a6a25ccffd7",
@@ -55926,7 +56616,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_ko_a7d66c8b-7801-47c7-9d78-ec51bf790642",
@@ -65383,7 +66073,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "other_forum_home_assistant_3907351",
@@ -69668,20 +70358,6 @@
     "text": "Tv 예약 꺼짐 기능 부탁드립니다",
     "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
     "date": "2026-09-28T15:05:40.270Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 1
-  },
-  {
-    "id": "play_en_f7b7e962-77ea-4579-a68d-8819d2ab3ae7",
-    "source": "play",
-    "author": "Jakir Husen",
-    "title": "",
-    "text": "goood",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-09-28T14:09:01.173Z",
     "rating": 5,
     "category": "Uncategorized",
     "sentiment": "neutral",
@@ -78657,7 +79333,7 @@
     "category": "Uncategorized",
     "sentiment": "neutral",
     "pain": false,
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "id": "play_en_91324578-1d6d-41e2-b933-83d42844e6f9",
@@ -82460,20 +83136,6 @@
     "text": "I just hope that it allows me to send messages",
     "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
     "date": "2026-09-12T10:37:08.512Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 1
-  },
-  {
-    "id": "play_en_d876dbb5-98a6-448b-bec1-ef032970bdf2",
-    "source": "play",
-    "author": "Sumyea Sumu",
-    "title": "",
-    "text": "its so good",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-09-12T10:05:08.366Z",
     "rating": 5,
     "category": "Uncategorized",
     "sentiment": "neutral",
@@ -98307,20 +98969,6 @@
     "sentiment": "neutral",
     "pain": false,
     "occurrences": 1
-  },
-  {
-    "id": "play_ko_503b1cf1-7354-4d95-894a-b3f98ff5fc2e",
-    "source": "play",
-    "author": "hoyun seong",
-    "title": "",
-    "text": "너무 편리해요~",
-    "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-    "date": "2026-08-22T13:54:24.867Z",
-    "rating": 5,
-    "category": "Uncategorized",
-    "sentiment": "neutral",
-    "pain": false,
-    "occurrences": 3
   },
   {
     "id": "appstore_us_14458623115",
