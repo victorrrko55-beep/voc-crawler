@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-14T10:05:27.360Z
-- 분석 기간: 2025-12-14 ~ 2026-12-14 (최근 12개월)
-- 최근 구간: 2026-09-14 ~ 2026-12-14 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 797건 (전체 수집 VOC 11940건 중)
+- 생성 시각: 2026-12-15T16:08:17.549Z
+- 분석 기간: 2025-12-15 ~ 2026-12-15 (최근 12개월)
+- 최근 구간: 2026-09-15 ~ 2026-12-15 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 802건 (전체 수집 VOC 11994건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 323건 (최근 3개월 149건 / 이전 9개월 174건)
-- 증가율: +157%
+- 발생 빈도: 323건 (최근 3개월 144건 / 이전 9개월 179건)
+- 증가율: +141%
 - 대표 VOC: "(EDGE Driver-Mc) Zigbee switch MC, Zigbee switch power MC, Zigbee multi switch and child MC gifa84: Hi Mariano, I have two Tuya TS011F plugs, manufacturer _TZ3210_w0qqde0g , running Zigbee Switch Power Mc (profile switch…" — smartthings_community, 2026-12-12 ([원문](https://community.smartthings.com/t/edge-driver-mc-zigbee-switch-mc-zigbee-switch-power-mc-zigbee-multi-switch-and-child-mc/236953/1766))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +157% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 323건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +141% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 323건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -22,10 +22,10 @@
 
 - 순위: 2
 - 카테고리: Multi-brand Integration
-- 발생 빈도: 119건 (최근 3개월 56건 / 이전 9개월 63건)
-- 증가율: +167%
-- 대표 VOC: "I cannot reinstall it, keeps saying " not compatible with your phone " I have Samsung s10 plus!" — play, 2026-12-08 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +167% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 119건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 121건 (최근 3개월 58건 / 이전 9개월 63건)
+- 증가율: +176%
+- 대표 VOC: "Smart Life Tap-to-Run scenes stopped working in SmartThings – December 10, 2026 Response from Tuya: "Tuya Engineer12-14 02:38:24 Hello, we are currently in contact with SmartThings to confirm this matter. We appreciate y…" — smartthings_community, 2026-12-14 ([원문](https://community.smartthings.com/t/smart-life-tap-to-run-scenes-stopped-working-in-smartthings-december-10-2026/314579/24))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +176% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 121건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.
 - 개선 아이디어: Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.
 
@@ -33,10 +33,10 @@
 
 - 순위: 3
 - 카테고리: Performance
-- 발생 빈도: 95건 (최근 3개월 41건 / 이전 9개월 54건)
-- 증가율: +128%
-- 대표 VOC: "So many issues… First of all, when I press the remote widget, I want to be taken right to the remote on the app. Instead, I’m taken to the 3d room which completely freezes and then I can’t do anything at all. When I do g…" — appstore, 2026-12-07 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +128% 증가하며, 'Performance' 관련 부정 VOC가 총 95건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 97건 (최근 3개월 43건 / 이전 9개월 54건)
+- 증가율: +139%
+- 대표 VOC: "The worst app Takes forever to connect. Often doesn’t work. Doesn’t have necessary features." — appstore, 2026-12-13 ([원문](https://apps.apple.com/us/app/id1222822904))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +139% 증가하며, 'Performance' 관련 부정 VOC가 총 97건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.
 - 개선 아이디어: 초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함.
 
@@ -44,10 +44,10 @@
 
 - 순위: 4
 - 카테고리: Automation & Routine
-- 발생 빈도: 80건 (최근 3개월 38건 / 이전 9개월 42건)
-- 증가율: +171%
-- 대표 VOC: "Smart Life Tap-to-Run scenes stopped working in SmartThings – December 10, 2026 Thanks for the update, David. Just to confirm: Smart Life and Tuya Smart share the exact same backend and C2C integration . I actually tried…" — smartthings_community, 2026-12-13 ([원문](https://community.smartthings.com/t/smart-life-tap-to-run-scenes-stopped-working-in-smartthings-december-10-2026/314579/14))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +171% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 80건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 81건 (최근 3개월 39건 / 이전 9개월 42건)
+- 증가율: +179%
+- 대표 VOC: "Smart lightning broken for ages I’ve lost faith in SmartThings - used to work fine but now all my routines are broken and support is useless." — appstore, 2026-12-13 ([원문](https://apps.apple.com/gb/app/id1222822904))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +179% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 81건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 루틴 실행 엔진의 조건 평가 지연, 클라우드 종속 자동화의 지연/타임아웃, 앱 업데이트 후 기존 루틴의 트리거-조건 매핑이 깨지는 회귀 버그.
 - 개선 아이디어: 루틴 실행 로그/히스토리를 사용자에게 노출해 실패 시점을 즉시 확인 가능하게 하고, 로컬 실행(온디바이스) 비중을 늘려 클라우드 왕복 지연을 줄임.
 
@@ -55,10 +55,10 @@
 
 - 순위: 5
 - 카테고리: Device Onboarding
-- 발생 빈도: 63건 (최근 3개월 32건 / 이전 9개월 31건)
-- 증가율: +210%
+- 발생 빈도: 63건 (최근 3개월 31건 / 이전 9개월 32건)
+- 증가율: +191%
 - 대표 VOC: "nothing works just got my new fridge and downloaded this app to use it with and the app doesn't do anything cant sign in cant add device no matter how many times I press but it loads the explore option so u can read abou…" — play, 2026-12-06 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +210% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +191% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.
 - 개선 아이디어: 온보딩 단계별 진행률과 실패 시 구체적 원인(예: "라우터 2.4GHz 대역 확인 필요")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.
 
@@ -135,11 +135,11 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 280건 vs 이전 6개월 43건 (+157%)
-- **Performance**: 최근 6개월 89건 vs 이전 6개월 6건 (+128%)
-- **Multi-brand Integration**: 최근 6개월 96건 vs 이전 6개월 23건 (+167%)
-- **Automation & Routine**: 최근 6개월 63건 vs 이전 6개월 17건 (+171%)
-- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+210%)
+- **Connectivity & Reliability**: 최근 6개월 278건 vs 이전 6개월 45건 (+141%)
+- **Performance**: 최근 6개월 91건 vs 이전 6개월 6건 (+139%)
+- **Multi-brand Integration**: 최근 6개월 98건 vs 이전 6개월 23건 (+176%)
+- **Automation & Routine**: 최근 6개월 64건 vs 이전 6개월 17건 (+179%)
+- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+191%)
 - **UX/UI**: 최근 6개월 47건 vs 이전 6개월 4건 (+620%)
 - **Security & Privacy**: 최근 6개월 37건 vs 이전 6개월 3건 (+350%)
 - **Energy Management**: 최근 6개월 10건 vs 이전 6개월 0건 (+1100%)
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 149건(+157%), 12개월 누적 323건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 56건)보다 93건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 144건(+141%), 12개월 누적 323건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 58건)보다 86건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -170,13 +170,13 @@ Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 �
 
 ### SmartThings 경쟁력 저하 요소
 
-Aqara, Home Assistant, Google Home, Apple Home 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Automation & Routine** 카테고리에서 함께 언급됨.
+Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Automation & Routine** 카테고리에서 함께 언급됨.
 
+- "Changes to the SmartThings integration for Home Assistant: what’s happening and what you need to do No way to run the ST hub for Zigbee - Matter/Thread does wor…" — smartthings_community, 2026-12-13 ([원문](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942/73))
 - "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way Of course you can do that (with my driver)! You can set waypoints (presets) in the camera view a…" — smartthings_community, 2026-12-11 ([원문](https://community.smartthings.com/t/aqara-g350-and-smartthings-matter-cameras-have-come-a-long-way/310676/25))
 - "Poor I used to control my Samsung heating system (ASHP) via Home Assistant. Samsung have since decided to block that capability without an expensive subscripti…" — appstore, 2026-12-11 ([원문](https://apps.apple.com/gb/app/id1222822904))
 - "[ST Edge] Aqara FP300 (Zigbee) martinno: Do you experience similar issue? No. Works absolutely flawlessly here. But I haven't updated the firmware in months… Re…" — smartthings_community, 2026-12-11 ([원문](https://community.smartthings.com/t/st-edge-aqara-fp300-zigbee/306507/97))
 - "Google Home & SmartThings integration broken 3rd Dec 2026? SmartThings devices offline in Google Home again here in UK, now. IMG_4420" — smartthings_community, 2026-12-03 ([원문](https://community.smartthings.com/t/google-home-smartthings-integration-broken-3rd-dec-2026/311262/13))
-- "Bridge functionality to apple Home Not sure if there are others but some Aqara hubs support bridging in to SmartThings. My network of Aqara sensors appear in Sm…" — smartthings_community, 2026-12-01 ([원문](https://community.smartthings.com/t/bridge-functionality-to-apple-home/314207/4))
 
 ### 차기 릴리즈 우선 검토 항목
 
@@ -188,10 +188,10 @@ Aqara, Home Assistant, Google Home, Apple Home 등 경쟁/대체 플랫폼과 �
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 797건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 149건(+157%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 802건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 144건(+141%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
-- Aqara, Home Assistant, Google Home, Apple Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
+- Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
 - 차기 릴리즈에서는 Energy Management, UX/UI, AI / Voice 항목을 우선 검토 대상으로 제안한다.
 
 ## Sources
