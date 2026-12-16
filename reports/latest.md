@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-15T16:08:17.549Z
-- 분석 기간: 2025-12-15 ~ 2026-12-15 (최근 12개월)
-- 최근 구간: 2026-09-15 ~ 2026-12-15 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 802건 (전체 수집 VOC 11994건 중)
+- 생성 시각: 2026-12-16T09:55:30.833Z
+- 분석 기간: 2025-12-16 ~ 2026-12-16 (최근 12개월)
+- 최근 구간: 2026-09-16 ~ 2026-12-16 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 804건 (전체 수집 VOC 12027건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 323건 (최근 3개월 144건 / 이전 9개월 179건)
-- 증가율: +141%
-- 대표 VOC: "(EDGE Driver-Mc) Zigbee switch MC, Zigbee switch power MC, Zigbee multi switch and child MC gifa84: Hi Mariano, I have two Tuya TS011F plugs, manufacturer _TZ3210_w0qqde0g , running Zigbee Switch Power Mc (profile switch…" — smartthings_community, 2026-12-12 ([원문](https://community.smartthings.com/t/edge-driver-mc-zigbee-switch-mc-zigbee-switch-power-mc-zigbee-multi-switch-and-child-mc/236953/1766))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +141% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 323건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 324건 (최근 3개월 144건 / 이전 9개월 180건)
+- 증가율: +140%
+- 대표 VOC: "it won't connect" — play, 2026-12-15 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +140% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 324건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -77,10 +77,10 @@
 
 - 순위: 7
 - 카테고리: Security & Privacy
-- 발생 빈도: 40건 (최근 3개월 24건 / 이전 9개월 16건)
-- 증가율: +350%
-- 대표 VOC: "Complete garbage Very poorly built app not intuitive asks for Bluetooth when it has it and has extreme permission it wants to monitor everything on your phone" — appstore, 2026-12-10 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +350% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 40건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 41건 (최근 3개월 25건 / 이전 9개월 16건)
+- 증가율: +369%
+- 대표 VOC: "Smartthings must be destroyed Today marks the 15th of December. As foretold, the curse of the evil mage Samsung has descended upon the loyal followers of HAOS. All free folk must pay tribute to their new overlords in Sou…" — other_forum_home_assistant, 2026-12-16 ([원문](https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/120))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +369% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 41건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.
 - 개선 아이디어: 권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개.
 
@@ -135,13 +135,13 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 278건 vs 이전 6개월 45건 (+141%)
-- **Performance**: 최근 6개월 91건 vs 이전 6개월 6건 (+139%)
+- **Connectivity & Reliability**: 최근 6개월 279건 vs 이전 6개월 45건 (+140%)
+- **Performance**: 최근 6개월 90건 vs 이전 6개월 7건 (+139%)
 - **Multi-brand Integration**: 최근 6개월 98건 vs 이전 6개월 23건 (+176%)
 - **Automation & Routine**: 최근 6개월 64건 vs 이전 6개월 17건 (+179%)
 - **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+191%)
 - **UX/UI**: 최근 6개월 47건 vs 이전 6개월 4건 (+620%)
-- **Security & Privacy**: 최근 6개월 37건 vs 이전 6개월 3건 (+350%)
+- **Security & Privacy**: 최근 6개월 38건 vs 이전 6개월 3건 (+369%)
 - **Energy Management**: 최근 6개월 10건 vs 이전 6개월 0건 (+1100%)
 
 ## 감소 이슈
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 144건(+141%), 12개월 누적 323건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 58건)보다 86건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 144건(+140%), 12개월 누적 324건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 58건)보다 86건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -188,7 +188,7 @@ Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼과 비교하며 S
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 802건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 144건(+141%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 804건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 144건(+140%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
