@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-16T09:55:30.833Z
-- 분석 기간: 2025-12-16 ~ 2026-12-16 (최근 12개월)
-- 최근 구간: 2026-09-16 ~ 2026-12-16 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 804건 (전체 수집 VOC 12027건 중)
+- 생성 시각: 2026-12-17T02:39:10.953Z
+- 분석 기간: 2025-12-17 ~ 2026-12-17 (최근 12개월)
+- 최근 구간: 2026-09-17 ~ 2026-12-17 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 810건 (전체 수집 VOC 12068건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 324건 (최근 3개월 144건 / 이전 9개월 180건)
-- 증가율: +140%
-- 대표 VOC: "it won't connect" — play, 2026-12-15 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +140% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 324건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 327건 (최근 3개월 147건 / 이전 9개월 180건)
+- 증가율: +145%
+- 대표 VOC: "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung Major Update – Universal Enhanced Z-Wave Lock Edge Driver - v20261216 Featuring support …" — smartthings_community, 2026-12-16 ([원문](https://community.smartthings.com/t/edge-universal-enhanced-z-wave-lock-driver-for-schlage-yale-kwikset-idlock-popp-danalock-august-pro-keywe-philia-samsung/6241/1962))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +145% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 327건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -44,10 +44,10 @@
 
 - 순위: 4
 - 카테고리: Automation & Routine
-- 발생 빈도: 81건 (최근 3개월 39건 / 이전 9개월 42건)
-- 증가율: +179%
-- 대표 VOC: "Smart lightning broken for ages I’ve lost faith in SmartThings - used to work fine but now all my routines are broken and support is useless." — appstore, 2026-12-13 ([원문](https://apps.apple.com/gb/app/id1222822904))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +179% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 81건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 83건 (최근 3개월 41건 / 이전 9개월 42건)
+- 증가율: +193%
+- 대표 VOC: "SmartThings Android App Version 1.8.51.30 (September 2026), 1.8.52.23 (Oct) and 1.8.54.23 (Nov) I had a chance to try local control this morning. Overnight my four 8yo eero pro mesh devices were updated and my phone has …" — smartthings_community, 2026-12-16 ([원문](https://community.smartthings.com/t/smartthings-android-app-version-1-8-51-30-september-2026-1-8-52-23-oct-and-1-8-54-23-nov/311187/188))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +193% 증가하며, 'Automation & Routine' 관련 부정 VOC가 총 83건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 루틴 실행 엔진의 조건 평가 지연, 클라우드 종속 자동화의 지연/타임아웃, 앱 업데이트 후 기존 루틴의 트리거-조건 매핑이 깨지는 회귀 버그.
 - 개선 아이디어: 루틴 실행 로그/히스토리를 사용자에게 노출해 실패 시점을 즉시 확인 가능하게 하고, 로컬 실행(온디바이스) 비중을 늘려 클라우드 왕복 지연을 줄임.
 
@@ -55,10 +55,10 @@
 
 - 순위: 5
 - 카테고리: Device Onboarding
-- 발생 빈도: 63건 (최근 3개월 31건 / 이전 9개월 32건)
-- 증가율: +191%
+- 발생 빈도: 63건 (최근 3개월 30건 / 이전 9개월 33건)
+- 증가율: +173%
 - 대표 VOC: "nothing works just got my new fridge and downloaded this app to use it with and the app doesn't do anything cant sign in cant add device no matter how many times I press but it loads the explore option so u can read abou…" — play, 2026-12-06 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +191% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +173% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.
 - 개선 아이디어: 온보딩 단계별 진행률과 실패 시 구체적 원인(예: "라우터 2.4GHz 대역 확인 필요")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.
 
@@ -66,10 +66,10 @@
 
 - 순위: 6
 - 카테고리: UX/UI
-- 발생 빈도: 51건 (최근 3개월 36건 / 이전 9개월 15건)
-- 증가율: +620%
+- 발생 빈도: 51건 (최근 3개월 35건 / 이전 9개월 16건)
+- 증가율: +556%
 - 대표 VOC: "Wonky I sincerely regret buying a Samsung TV due to the horrible interface. All I want to do is see content on my streaming device without going through 1 million other apps" — appstore, 2026-12-08 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +620% 증가하며, 'UX/UI' 관련 부정 VOC가 총 51건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +556% 증가하며, 'UX/UI' 관련 부정 VOC가 총 51건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
 - 개선 아이디어: 사용 빈도 기반 홈 화면 재구성, 핵심 태스크(기기 추가/루틴 생성/상태 확인) 중심의 단순화된 네비게이션 도입, 정기적 사용성 테스트 기반 반복 개선.
 
@@ -77,10 +77,10 @@
 
 - 순위: 7
 - 카테고리: Security & Privacy
-- 발생 빈도: 41건 (최근 3개월 25건 / 이전 9개월 16건)
-- 증가율: +369%
+- 발생 빈도: 42건 (최근 3개월 26건 / 이전 9개월 16건)
+- 증가율: +388%
 - 대표 VOC: "Smartthings must be destroyed Today marks the 15th of December. As foretold, the curse of the evil mage Samsung has descended upon the loyal followers of HAOS. All free folk must pay tribute to their new overlords in Sou…" — other_forum_home_assistant, 2026-12-16 ([원문](https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/120))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +369% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 41건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +388% 증가하며, 'Security & Privacy' 관련 부정 VOC가 총 42건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.
 - 개선 아이디어: 권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개.
 
@@ -135,13 +135,13 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 279건 vs 이전 6개월 45건 (+140%)
-- **Performance**: 최근 6개월 90건 vs 이전 6개월 7건 (+139%)
+- **Connectivity & Reliability**: 최근 6개월 278건 vs 이전 6개월 49건 (+145%)
+- **Performance**: 최근 6개월 89건 vs 이전 6개월 8건 (+139%)
 - **Multi-brand Integration**: 최근 6개월 98건 vs 이전 6개월 23건 (+176%)
-- **Automation & Routine**: 최근 6개월 64건 vs 이전 6개월 17건 (+179%)
-- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+191%)
-- **UX/UI**: 최근 6개월 47건 vs 이전 6개월 4건 (+620%)
-- **Security & Privacy**: 최근 6개월 38건 vs 이전 6개월 3건 (+369%)
+- **Automation & Routine**: 최근 6개월 66건 vs 이전 6개월 17건 (+193%)
+- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+173%)
+- **UX/UI**: 최근 6개월 47건 vs 이전 6개월 4건 (+556%)
+- **Security & Privacy**: 최근 6개월 38건 vs 이전 6개월 4건 (+388%)
 - **Energy Management**: 최근 6개월 10건 vs 이전 6개월 0건 (+1100%)
 
 ## 감소 이슈
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 144건(+140%), 12개월 누적 324건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 58건)보다 86건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 147건(+145%), 12개월 누적 327건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 58건)보다 89건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -183,12 +183,12 @@ Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼과 비교하며 S
 증가율 기준 상위 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다:
 
 1. **Energy Management** (+1100%) — SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.
-2. **UX/UI** (+620%) — 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
+2. **UX/UI** (+556%) — 기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.
 3. **AI / Voice** (+500%) — AI/음성 기능이 특정 지역·기기에서만 제공되어 기대와 실제 지원 범위 간 괴리가 크고, Bixby 등 음성 인식 정확도가 낮아 명령 실패가 반복됨.
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 804건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 144건(+140%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 810건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 147건(+145%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
