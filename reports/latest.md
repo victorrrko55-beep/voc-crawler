@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-17T02:39:10.953Z
-- 분석 기간: 2025-12-17 ~ 2026-12-17 (최근 12개월)
-- 최근 구간: 2026-09-17 ~ 2026-12-17 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 810건 (전체 수집 VOC 12068건 중)
+- 생성 시각: 2026-12-18T01:37:21.853Z
+- 분석 기간: 2025-12-18 ~ 2026-12-18 (최근 12개월)
+- 최근 구간: 2026-09-18 ~ 2026-12-18 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 811건 (전체 수집 VOC 12107건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 327건 (최근 3개월 147건 / 이전 9개월 180건)
-- 증가율: +145%
-- 대표 VOC: "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung Major Update – Universal Enhanced Z-Wave Lock Edge Driver - v20261216 Featuring support …" — smartthings_community, 2026-12-16 ([원문](https://community.smartthings.com/t/edge-universal-enhanced-z-wave-lock-driver-for-schlage-yale-kwikset-idlock-popp-danalock-august-pro-keywe-philia-samsung/6241/1962))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +145% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 327건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 328건 (최근 3개월 144건 / 이전 9개월 184건)
+- 증가율: +135%
+- 대표 VOC: "Smartthings must be destroyed I will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switc…" — other_forum_home_assistant, 2026-12-17 ([원문](https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +135% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 328건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -33,10 +33,10 @@
 
 - 순위: 3
 - 카테고리: Performance
-- 발생 빈도: 97건 (최근 3개월 43건 / 이전 9개월 54건)
-- 증가율: +139%
+- 발생 빈도: 97건 (최근 3개월 42건 / 이전 9개월 55건)
+- 증가율: +129%
 - 대표 VOC: "The worst app Takes forever to connect. Often doesn’t work. Doesn’t have necessary features." — appstore, 2026-12-13 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +139% 증가하며, 'Performance' 관련 부정 VOC가 총 97건 누적되어 상위 Pain Point로 식별됨.
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +129% 증가하며, 'Performance' 관련 부정 VOC가 총 97건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.
 - 개선 아이디어: 초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함.
 
@@ -135,8 +135,8 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 278건 vs 이전 6개월 49건 (+145%)
-- **Performance**: 최근 6개월 89건 vs 이전 6개월 8건 (+139%)
+- **Connectivity & Reliability**: 최근 6개월 277건 vs 이전 6개월 51건 (+135%)
+- **Performance**: 최근 6개월 89건 vs 이전 6개월 8건 (+129%)
 - **Multi-brand Integration**: 최근 6개월 98건 vs 이전 6개월 23건 (+176%)
 - **Automation & Routine**: 최근 6개월 66건 vs 이전 6개월 17건 (+193%)
 - **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+173%)
@@ -154,29 +154,29 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 147건(+145%), 12개월 누적 327건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 58건)보다 89건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 144건(+135%), 12개월 누적 328건으로 전체 부정 VOC의 40%를 차지, 2위(Multi-brand Integration, 최근 3개월 58건)보다 86건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
 ### 사용자 이탈 위험 요소
 
-대체 솔루션으로의 전환·삭제 의사를 직접 언급한 VOC 5건 확인. 건수는 많지 않지만 자발적 이탈 의사 표현은 일반 불만보다 드물게 나타나는 강한 신호이므로 주시가 필요합니다. 주로 **Automation & Routine** 관련 맥락에서 언급됨.
+대체 솔루션으로의 전환·삭제 의사를 직접 언급한 VOC 5건 확인. 건수는 많지 않지만 자발적 이탈 의사 표현은 일반 불만보다 드물게 나타나는 강한 신호이므로 주시가 필요합니다. 주로 **Connectivity & Reliability** 관련 맥락에서 언급됨.
 
+- "Smartthings must be destroyed I will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible…" — other_forum_home_assistant, 2026-12-17 ([원문](https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123))
 - "[Edge] Twinkly Smart LED (LAN) SmartThings Edge Driver Thanks for this! First time I added it for some reason my Twinkly device was found and connected but kept…" — smartthings_community, 2026-12-06 ([원문](https://community.smartthings.com/t/edge-twinkly-smart-led-lan-smartthings-edge-driver/314471/2))
 - "EP SmartApp replacement for Shabbat-and-Holiday-Modes! Yes, I haven't fully looked into the details, but it looks like Samsung is shutting down all PATs, which…" — smartthings_community, 2026-11-06 ([원문](https://community.smartthings.com/t/ep-smartapp-replacement-for-shabbat-and-holiday-modes/255274/73))
 - "absolutely horrendous, it is offline or unavailable more than it is. you have to keep uninstalling it and reinstalling your ring cameras, it keeps saying it's p…" — play, 2026-10-21 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 - "Trying to set up the map view for the house is the worst thing I used in a long time. Drawing the rooms is more difficult than the beta version of SketchUp. Whe…" — play, 2026-10-21 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- "[ST Edge] Z-Wave Lock BP Beta — Schlage BE468 / BE469 I switched to this driver from the Z-Wave Lock PH driver from philh30 to try it out. This is just informat…" — smartthings_community, 2026-10-18 ([원문](https://community.smartthings.com/t/st-edge-z-wave-lock-bp-beta-schlage-be468-be469/311019/45))
 
 ### SmartThings 경쟁력 저하 요소
 
-Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Automation & Routine** 카테고리에서 함께 언급됨.
+Hubitat, Home Assistant, Aqara 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC 5건 확인. 주로 **Connectivity & Reliability** 카테고리에서 함께 언급됨.
 
+- "Smartthings must be destroyed I will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible…" — other_forum_home_assistant, 2026-12-17 ([원문](https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123))
 - "Changes to the SmartThings integration for Home Assistant: what’s happening and what you need to do No way to run the ST hub for Zigbee - Matter/Thread does wor…" — smartthings_community, 2026-12-13 ([원문](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942/73))
 - "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way Of course you can do that (with my driver)! You can set waypoints (presets) in the camera view a…" — smartthings_community, 2026-12-11 ([원문](https://community.smartthings.com/t/aqara-g350-and-smartthings-matter-cameras-have-come-a-long-way/310676/25))
 - "Poor I used to control my Samsung heating system (ASHP) via Home Assistant. Samsung have since decided to block that capability without an expensive subscripti…" — appstore, 2026-12-11 ([원문](https://apps.apple.com/gb/app/id1222822904))
 - "[ST Edge] Aqara FP300 (Zigbee) martinno: Do you experience similar issue? No. Works absolutely flawlessly here. But I haven't updated the firmware in months… Re…" — smartthings_community, 2026-12-11 ([원문](https://community.smartthings.com/t/st-edge-aqara-fp300-zigbee/306507/97))
-- "Google Home & SmartThings integration broken 3rd Dec 2026? SmartThings devices offline in Google Home again here in UK, now. IMG_4420" — smartthings_community, 2026-12-03 ([원문](https://community.smartthings.com/t/google-home-smartthings-integration-broken-3rd-dec-2026/311262/13))
 
 ### 차기 릴리즈 우선 검토 항목
 
@@ -188,10 +188,10 @@ Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼과 비교하며 S
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 810건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 147건(+145%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 811건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 144건(+135%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
-- Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
+- Hubitat, Home Assistant, Aqara 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
 - 차기 릴리즈에서는 Energy Management, UX/UI, AI / Voice 항목을 우선 검토 대상으로 제안한다.
 
 ## Sources

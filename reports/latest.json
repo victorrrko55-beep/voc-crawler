@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-17T02:39:10.953Z",
-  "windowStart": "2025-12-17T02:39:10.953Z",
-  "recentStart": "2026-09-17T02:39:10.953Z",
-  "totalPainItems": 810,
-  "totalRawItems": 12068,
+  "generatedAt": "2026-12-18T01:37:21.853Z",
+  "windowStart": "2025-12-18T01:37:21.853Z",
+  "recentStart": "2026-09-18T01:37:21.853Z",
+  "totalPainItems": 811,
+  "totalRawItems": 12107,
   "top10": [
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 327,
-      "recentCount": 147,
-      "priorCount": 180,
-      "growth": 145,
-      "growthLabel": "+145%",
-      "last6moCount": 278,
-      "prev6moCount": 49,
+      "totalFrequency": 328,
+      "recentCount": 144,
+      "priorCount": 184,
+      "growth": 134.7826086956522,
+      "growthLabel": "+135%",
+      "last6moCount": 277,
+      "prev6moCount": 51,
       "representative": {
-        "id": "smartthings_community_1471341",
-        "source": "smartthings_community",
-        "author": "RBoy",
-        "title": "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung",
-        "text": "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung\nMajor Update – Universal Enhanced Z-Wave Lock Edge Driver - v20261216 Featuring support for the new SmartThings lock management platform, fingerprint and RFID credential management, expanded lock compatibility, and numerous reliability improvements and bug fixes compared to the stock Z-Wave Lock ...",
-        "url": "https://community.smartthings.com/t/edge-universal-enhanced-z-wave-lock-driver-for-schlage-yale-kwikset-idlock-popp-danalock-august-pro-keywe-philia-samsung/6241/1962",
-        "date": "2026-12-16T23:57:30.346Z",
+        "id": "other_forum_home_assistant_3959547",
+        "source": "other_forum_home_assistant",
+        "author": "scutzi128",
+        "title": "Smartthings must be destroyed",
+        "text": "Smartthings must be destroyed\nI will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switching to Hubitat for my zigbee / zwave needs.",
+        "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123",
+        "date": "2026-12-17T16:16:33.160Z",
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
@@ -60,10 +60,10 @@
     {
       "category": "Performance",
       "totalFrequency": 97,
-      "recentCount": 43,
-      "priorCount": 54,
-      "growth": 138.8888888888889,
-      "growthLabel": "+139%",
+      "recentCount": 42,
+      "priorCount": 55,
+      "growth": 129.0909090909091,
+      "growthLabel": "+129%",
       "last6moCount": 89,
       "prev6moCount": 8,
       "representative": {
@@ -302,21 +302,21 @@
   "rising": [
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 327,
-      "recentCount": 147,
-      "priorCount": 180,
-      "growth": 145,
-      "growthLabel": "+145%",
-      "last6moCount": 278,
-      "prev6moCount": 49,
+      "totalFrequency": 328,
+      "recentCount": 144,
+      "priorCount": 184,
+      "growth": 134.7826086956522,
+      "growthLabel": "+135%",
+      "last6moCount": 277,
+      "prev6moCount": 51,
       "representative": {
-        "id": "smartthings_community_1471341",
-        "source": "smartthings_community",
-        "author": "RBoy",
-        "title": "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung",
-        "text": "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung\nMajor Update – Universal Enhanced Z-Wave Lock Edge Driver - v20261216 Featuring support for the new SmartThings lock management platform, fingerprint and RFID credential management, expanded lock compatibility, and numerous reliability improvements and bug fixes compared to the stock Z-Wave Lock ...",
-        "url": "https://community.smartthings.com/t/edge-universal-enhanced-z-wave-lock-driver-for-schlage-yale-kwikset-idlock-popp-danalock-august-pro-keywe-philia-samsung/6241/1962",
-        "date": "2026-12-16T23:57:30.346Z",
+        "id": "other_forum_home_assistant_3959547",
+        "source": "other_forum_home_assistant",
+        "author": "scutzi128",
+        "title": "Smartthings must be destroyed",
+        "text": "Smartthings must be destroyed\nI will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switching to Hubitat for my zigbee / zwave needs.",
+        "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123",
+        "date": "2026-12-17T16:16:33.160Z",
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
@@ -328,10 +328,10 @@
     {
       "category": "Performance",
       "totalFrequency": 97,
-      "recentCount": 43,
-      "priorCount": 54,
-      "growth": 138.8888888888889,
-      "growthLabel": "+139%",
+      "recentCount": 42,
+      "priorCount": 55,
+      "growth": 129.0909090909091,
+      "growthLabel": "+129%",
       "last6moCount": 89,
       "prev6moCount": 8,
       "representative": {
@@ -611,21 +611,21 @@
     },
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 327,
-      "recentCount": 147,
-      "priorCount": 180,
-      "growth": 145,
-      "growthLabel": "+145%",
-      "last6moCount": 278,
-      "prev6moCount": 49,
+      "totalFrequency": 328,
+      "recentCount": 144,
+      "priorCount": 184,
+      "growth": 134.7826086956522,
+      "growthLabel": "+135%",
+      "last6moCount": 277,
+      "prev6moCount": 51,
       "representative": {
-        "id": "smartthings_community_1471341",
-        "source": "smartthings_community",
-        "author": "RBoy",
-        "title": "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung",
-        "text": "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung\nMajor Update – Universal Enhanced Z-Wave Lock Edge Driver - v20261216 Featuring support for the new SmartThings lock management platform, fingerprint and RFID credential management, expanded lock compatibility, and numerous reliability improvements and bug fixes compared to the stock Z-Wave Lock ...",
-        "url": "https://community.smartthings.com/t/edge-universal-enhanced-z-wave-lock-driver-for-schlage-yale-kwikset-idlock-popp-danalock-august-pro-keywe-philia-samsung/6241/1962",
-        "date": "2026-12-16T23:57:30.346Z",
+        "id": "other_forum_home_assistant_3959547",
+        "source": "other_forum_home_assistant",
+        "author": "scutzi128",
+        "title": "Smartthings must be destroyed",
+        "text": "Smartthings must be destroyed\nI will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switching to Hubitat for my zigbee / zwave needs.",
+        "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123",
+        "date": "2026-12-17T16:16:33.160Z",
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
@@ -739,10 +739,10 @@
     {
       "category": "Performance",
       "totalFrequency": 97,
-      "recentCount": 43,
-      "priorCount": 54,
-      "growth": 138.8888888888889,
-      "growthLabel": "+139%",
+      "recentCount": 42,
+      "priorCount": 55,
+      "growth": 129.0909090909091,
+      "growthLabel": "+129%",
       "last6moCount": 89,
       "prev6moCount": 8,
       "representative": {
@@ -867,21 +867,21 @@
   "insights": {
     "mostUrgent": {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 327,
-      "recentCount": 147,
-      "priorCount": 180,
-      "growth": 145,
-      "growthLabel": "+145%",
-      "last6moCount": 278,
-      "prev6moCount": 49,
+      "totalFrequency": 328,
+      "recentCount": 144,
+      "priorCount": 184,
+      "growth": 134.7826086956522,
+      "growthLabel": "+135%",
+      "last6moCount": 277,
+      "prev6moCount": 51,
       "representative": {
-        "id": "smartthings_community_1471341",
-        "source": "smartthings_community",
-        "author": "RBoy",
-        "title": "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung",
-        "text": "[EDGE] Universal Enhanced Z-Wave Lock Driver for Schlage, Yale, Kwikset, IDLock, Popp, Danalock, August Pro, Keywe, Philia, Samsung\nMajor Update – Universal Enhanced Z-Wave Lock Edge Driver - v20261216 Featuring support for the new SmartThings lock management platform, fingerprint and RFID credential management, expanded lock compatibility, and numerous reliability improvements and bug fixes compared to the stock Z-Wave Lock ...",
-        "url": "https://community.smartthings.com/t/edge-universal-enhanced-z-wave-lock-driver-for-schlage-yale-kwikset-idlock-popp-danalock-august-pro-keywe-philia-samsung/6241/1962",
-        "date": "2026-12-16T23:57:30.346Z",
+        "id": "other_forum_home_assistant_3959547",
+        "source": "other_forum_home_assistant",
+        "author": "scutzi128",
+        "title": "Smartthings must be destroyed",
+        "text": "Smartthings must be destroyed\nI will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switching to Hubitat for my zigbee / zwave needs.",
+        "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123",
+        "date": "2026-12-17T16:16:33.160Z",
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
@@ -918,8 +918,24 @@
       "rank": 2
     },
     "urgentShare": 40,
-    "urgentGapToSecond": 89,
+    "urgentGapToSecond": 86,
     "churnHits": [
+      {
+        "item": {
+          "id": "other_forum_home_assistant_3959547",
+          "source": "other_forum_home_assistant",
+          "author": "scutzi128",
+          "title": "Smartthings must be destroyed",
+          "text": "Smartthings must be destroyed\nI will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switching to Hubitat for my zigbee / zwave needs.",
+          "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123",
+          "date": "2026-12-17T16:16:33.160Z",
+          "category": "Connectivity & Reliability",
+          "sentiment": "negative",
+          "pain": true,
+          "occurrences": 1
+        },
+        "matched": "switching to"
+      },
       {
         "item": {
           "id": "smartthings_community_1470808",
@@ -985,26 +1001,26 @@
           "occurrences": 1
         },
         "matched": "switching to"
-      },
+      }
+    ],
+    "churnTopCategory": "Connectivity & Reliability",
+    "competitorHits": [
       {
         "item": {
-          "id": "smartthings_community_1465135",
-          "source": "smartthings_community",
-          "author": "wedehaven3",
-          "title": "[ST Edge] Z-Wave Lock BP Beta — Schlage BE468 / BE469",
-          "text": "[ST Edge] Z-Wave Lock BP Beta — Schlage BE468 / BE469\nI switched to this driver from the Z-Wave Lock PH driver from philh30 to try it out. This is just information for anyone else out there, I had to update some routines that changed the alarm mode between forced and tamper because the options changed enough that the original routines were broken. I...",
-          "url": "https://community.smartthings.com/t/st-edge-z-wave-lock-bp-beta-schlage-be468-be469/311019/45",
-          "date": "2026-10-18T07:39:07.621Z",
-          "category": "Automation & Routine",
+          "id": "other_forum_home_assistant_3959547",
+          "source": "other_forum_home_assistant",
+          "author": "scutzi128",
+          "title": "Smartthings must be destroyed",
+          "text": "Smartthings must be destroyed\nI will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switching to Hubitat for my zigbee / zwave needs.",
+          "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123",
+          "date": "2026-12-17T16:16:33.160Z",
+          "category": "Connectivity & Reliability",
           "sentiment": "negative",
           "pain": true,
           "occurrences": 1
         },
-        "matched": "switched to"
-      }
-    ],
-    "churnTopCategory": "Automation & Routine",
-    "competitorHits": [
+        "matched": "hubitat"
+      },
       {
         "item": {
           "id": "smartthings_community_1471197",
@@ -1069,30 +1085,14 @@
           "occurrences": 1
         },
         "matched": "aqara"
-      },
-      {
-        "item": {
-          "id": "smartthings_community_1470685",
-          "source": "smartthings_community",
-          "author": "Andrew_Bartlett",
-          "title": "Google Home & SmartThings integration broken 3rd Dec 2026?",
-          "text": "Google Home & SmartThings integration broken 3rd Dec 2026?\nSmartThings devices offline in Google Home again here in UK, now. IMG_4420",
-          "url": "https://community.smartthings.com/t/google-home-smartthings-integration-broken-3rd-dec-2026/311262/13",
-          "date": "2026-12-03T22:34:42.333Z",
-          "category": "Connectivity & Reliability",
-          "sentiment": "negative",
-          "pain": true,
-          "occurrences": 1
-        },
-        "matched": "google home"
       }
     ],
     "mentionedCompetitors": [
+      "Hubitat",
       "Home Assistant",
-      "Aqara",
-      "Google Home"
+      "Aqara"
     ],
-    "competitorTopCategory": "Automation & Routine",
+    "competitorTopCategory": "Connectivity & Reliability",
     "nextReleasePriority": [
       {
         "category": "Energy Management",
@@ -1175,13 +1175,13 @@
         "rank": 9
       }
     ],
-    "totalPainItems": 810
+    "totalPainItems": 811
   },
   "executiveSummary": [
-    "최근 12개월간 SmartThings 앱 관련 부정 VOC 810건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 147건(+145%)으로 나타났다.",
+    "최근 12개월간 SmartThings 앱 관련 부정 VOC 811건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 144건(+135%)으로 나타났다.",
     "\"Multi-brand Integration\" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.",
     "일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.",
-    "Home Assistant, Aqara, Google Home 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.",
+    "Hubitat, Home Assistant, Aqara 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.",
     "차기 릴리즈에서는 Energy Management, UX/UI, AI / Voice 항목을 우선 검토 대상으로 제안한다."
   ]
 }
