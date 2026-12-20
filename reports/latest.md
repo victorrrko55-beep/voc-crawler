@@ -1,9 +1,9 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-19T01:28:57.554Z
-- 분석 기간: 2025-12-19 ~ 2026-12-19 (최근 12개월)
-- 최근 구간: 2026-09-19 ~ 2026-12-19 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 818건 (전체 수집 VOC 12170건 중)
+- 생성 시각: 2026-12-20T01:16:13.773Z
+- 분석 기간: 2025-12-20 ~ 2026-12-20 (최근 12개월)
+- 최근 구간: 2026-09-20 ~ 2026-12-20 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 821건 (전체 수집 VOC 12224건 중)
 
 ## Top 10 Pain Points
 
@@ -11,10 +11,10 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 333건 (최근 3개월 147건 / 이전 9개월 186건)
-- 증가율: +137%
-- 대표 VOC: "[EDGE] Official Zooz Edge Drivers Channel @jtp10181 I have been offline for approx a year and did not realize we have a new developer for this channel and updated drivers. I cannot seem to confirm whether the Zooz ZEN51 …" — smartthings_community, 2026-12-19 ([원문](https://community.smartthings.com/t/edge-official-zooz-edge-drivers-channel/299331/115))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +137% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 333건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 334건 (최근 3개월 147건 / 이전 9개월 187건)
+- 증가율: +136%
+- 대표 VOC: "First Alert New 025 SMCO410 Z-Wave Battery-Powered Smoke Detector & Carbon Monoxide Alarm The all-zero fingerprint is the key detail here — if that is what the app shows, the inclusion never really completed, so changing…" — smartthings_community, 2026-12-19 ([원문](https://community.smartthings.com/t/first-alert-new-025-smco410-z-wave-battery-powered-smoke-detector-carbon-monoxide-alarm/300427/175))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +136% 증가하며, 'Connectivity & Reliability' 관련 부정 VOC가 총 334건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 - 개선 아이디어: 지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.
 
@@ -22,10 +22,10 @@
 
 - 순위: 2
 - 카테고리: Multi-brand Integration
-- 발생 빈도: 121건 (최근 3개월 58건 / 이전 9개월 63건)
-- 증가율: +176%
-- 대표 VOC: "Smart Life Tap-to-Run scenes stopped working in SmartThings – December 10, 2026 Response from Tuya: "Tuya Engineer12-14 02:38:24 Hello, we are currently in contact with SmartThings to confirm this matter. We appreciate y…" — smartthings_community, 2026-12-14 ([원문](https://community.smartthings.com/t/smart-life-tap-to-run-scenes-stopped-working-in-smartthings-december-10-2026/314579/24))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +176% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 121건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 122건 (최근 3개월 59건 / 이전 9개월 63건)
+- 증가율: +181%
+- 대표 VOC: "Samsung Phone vs Google Pixel ...ell. They are cheaper than Samsung phones. Google promises 7 years of updates so I should be good for a while. 3)vAbout a year ago Google noticed the battery was showing safety issues so …" — smartthings_community, 2026-12-18 ([원문](https://community.smartthings.com/t/samsung-phone-vs-google-pixel/314683/4))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +181% 증가하며, 'Multi-brand Integration' 관련 부정 VOC가 총 122건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.
 - 개선 아이디어: Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.
 
@@ -55,10 +55,10 @@
 
 - 순위: 5
 - 카테고리: Device Onboarding
-- 발생 빈도: 63건 (최근 3개월 30건 / 이전 9개월 33건)
-- 증가율: +173%
-- 대표 VOC: "nothing works just got my new fridge and downloaded this app to use it with and the app doesn't do anything cant sign in cant add device no matter how many times I press but it loads the explore option so u can read abou…" — play, 2026-12-06 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +173% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 63건 누적되어 상위 Pain Point로 식별됨.
+- 발생 빈도: 64건 (최근 3개월 31건 / 이전 9개월 33건)
+- 증가율: +182%
+- 대표 VOC: "Doesn't work Google pixel 10. installs but can't use shared device or add device" — play, 2026-12-18 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 최근 3개월 발생 빈도가 이전 대비 +182% 증가하며, 'Device Onboarding' 관련 부정 VOC가 총 64건 누적되어 상위 Pain Point로 식별됨.
 - Root Cause 추정: 기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.
 - 개선 아이디어: 온보딩 단계별 진행률과 실패 시 구체적 원인(예: "라우터 2.4GHz 대역 확인 필요")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.
 
@@ -135,11 +135,11 @@
 
 최근 6개월간 증가한 VOC:
 
-- **Connectivity & Reliability**: 최근 6개월 282건 vs 이전 6개월 51건 (+137%)
+- **Connectivity & Reliability**: 최근 6개월 282건 vs 이전 6개월 52건 (+136%)
 - **Performance**: 최근 6개월 89건 vs 이전 6개월 8건 (+120%)
-- **Multi-brand Integration**: 최근 6개월 98건 vs 이전 6개월 23건 (+176%)
+- **Multi-brand Integration**: 최근 6개월 99건 vs 이전 6개월 23건 (+181%)
 - **Automation & Routine**: 최근 6개월 67건 vs 이전 6개월 17건 (+200%)
-- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 10건 (+173%)
+- **Device Onboarding**: 최근 6개월 53건 vs 이전 6개월 11건 (+182%)
 - **UX/UI**: 최근 6개월 47건 vs 이전 6개월 5건 (+518%)
 - **Security & Privacy**: 최근 6개월 38건 vs 이전 6개월 4건 (+388%)
 - **Energy Management**: 최근 6개월 10건 vs 이전 6개월 0건 (+1100%)
@@ -154,7 +154,7 @@
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 147건(+137%), 12개월 누적 333건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 58건)보다 89건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 147건(+136%), 12개월 누적 334건으로 전체 부정 VOC의 41%를 차지, 2위(Multi-brand Integration, 최근 3개월 59건)보다 88건 더 많음.
 
 Root Cause 추정: 허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.
 
@@ -188,7 +188,7 @@ Hubitat, Home Assistant, Aqara 등 경쟁/대체 플랫폼과 비교하며 Smart
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 818건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 147건(+137%)으로 나타났다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 821건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 147건(+136%)으로 나타났다.
 - "Multi-brand Integration" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.
 - Hubitat, Home Assistant, Aqara 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.
