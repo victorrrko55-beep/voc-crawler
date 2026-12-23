@@ -8,6 +8,7 @@ import { isChurnSignal, isCompetitorLossSignal, buildInsights } from './insights
 import { renderReport } from './report.js';
 import { CATEGORIES } from './config.js';
 import { summarizeSymptoms } from './symptoms.js';
+import { kstDate, kstDateTime } from './dates.js';
 
 function daysAgo(n) {
   const d = new Date();
@@ -157,6 +158,8 @@ assert.equal(compareToExpected(mk(100, 'play'), mk(50, 'play'), vol).trend, 'fla
 assert.equal(compareToExpected(mk(200, 'play'), mk(50, 'play'), vol).trend, 'up');
 assert.equal(compareToExpected(mk(50, 'play'), mk(50, 'play'), vol).trend, 'down');
 assert.equal(compareToExpected(mk(3, 'play'), mk(1, 'play'), vol).trend, 'flat', 'tiny samples are not a trend');
+assert.equal(kstDate('2026-12-24T19:07:00Z'), '2026-12-25');
+assert.equal(kstDateTime('2026-12-24T19:07:00Z'), '2026-12-25 04:07 KST');
 console.log('OK analyze()');
 
 const markdown = renderReport(analysis);

@@ -1,8 +1,9 @@
 import { SOURCE_DIRECTORY } from './config.js';
+import { kstDate, kstDateTime } from './dates.js';
 
 function fmtDate(iso) {
   if (!iso) return 'N/A';
-  return new Date(iso).toISOString().slice(0, 10);
+  return kstDate(iso);
 }
 
 function quote(item) {
@@ -208,7 +209,7 @@ export function renderReport(analysis) {
   const header = [
     "# Victor's VoC Crawler",
     '',
-    `- 생성 시각: ${generatedAt}`,
+    `- 생성 시각: ${kstDateTime(generatedAt)}`,
     `- 분석 기간: ${fmtDate(windowStart)} ~ ${fmtDate(generatedAt)} (최근 12개월)`,
     `- 최근 구간: ${fmtDate(recentStart)} ~ ${fmtDate(generatedAt)} (최근 3개월) vs 이전 9개월`,
     `- 분석 대상 부정 VOC: ${totalPainItems}건 (전체 수집 VOC ${totalRawItems}건 중)`,

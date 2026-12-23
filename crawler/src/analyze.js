@@ -5,6 +5,7 @@ import {
   RECENT_WINDOW_MONTHS, CATEGORIES, SPOTLIGHT_CATEGORIES,
 } from './config.js';
 import { summarizeSymptoms } from './symptoms.js';
+import { kstDate } from './dates.js';
 import { buildInsights, buildExecutiveSummary } from './insights.js';
 import { renderReport } from './report.js';
 
@@ -211,7 +212,7 @@ function main() {
   fs.mkdirSync(REPORTS_DIR, { recursive: true });
   fs.mkdirSync(path.join(REPORTS_DIR, 'archive'), { recursive: true });
 
-  const dateStr = now.toISOString().slice(0, 10);
+  const dateStr = kstDate(now);
   fs.writeFileSync(path.join(REPORTS_DIR, 'latest.md'), markdown);
   fs.writeFileSync(path.join(REPORTS_DIR, 'archive', `${dateStr}.md`), markdown);
   fs.writeFileSync(

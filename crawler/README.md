@@ -1,6 +1,6 @@
 # SmartThings VOC Pain Point Radar — Crawler
 
-매일 07:30(KST)에 SmartThings 앱 관련 VOC를 수집·분석해 `reports/latest.md`에
+매일 새벽(예약 04:07 KST, 실제 시작은 GitHub 사정으로 몇 시간 늦을 수 있음)에 SmartThings 앱 관련 VOC를 수집·분석해 `reports/latest.md`에
 "Victor's VoC Crawler" 리포트를 생성하는 파이프라인입니다.
 
 ## 구조
@@ -40,7 +40,7 @@ npm run analyze # reports/latest.md, reports/archive/*.md 생성
 
 ## 자동화 (GitHub Actions)
 
-`.github/workflows/daily-voc-radar.yml`이 매일 22:30 UTC(=07:30 KST)에
+`.github/workflows/daily-voc-radar.yml`이 매일 19:07 UTC(=04:07 KST)에
 `collect` → `analyze`를 실행하고 결과를 리포지토리(`main` 브랜치, 기본 브랜치)에
 커밋합니다. 2026-07-26 첫 수동 실행(`workflow_dispatch`)으로 정상 동작 확인됨.
 
@@ -63,7 +63,7 @@ GitHub Actions가 리포지토리에 커밋을 push하려면 저장소 설정에
    - `MAIL_PASSWORD` — 위에서 만든 앱 비밀번호 (일반 로그인 비밀번호 아님)
    - `MAIL_TO` — 리포트를 받을 이메일 주소
    - `MAIL_TO_2` — (선택) 추가 수신 주소. 여러 명이면 쉼표로 구분
-3. 다음 실행(수동 `workflow_dispatch` 또는 다음 날 07:30)부터 자동 발송됩니다.
+3. 다음 실행(수동 `workflow_dispatch` 또는 다음 예약 실행)부터 자동 발송됩니다.
 
 Gmail이 아닌 다른 SMTP(회사 메일 등)를 쓰려면 워크플로우의 `server_address`/`server_port`를
 해당 SMTP 정보로 바꾸면 됩니다.

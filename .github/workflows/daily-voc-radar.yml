@@ -2,11 +2,14 @@ name: Daily SmartThings VOC Pain Point Radar
 
 on:
   schedule:
-    # 22:30 UTC = 07:30 KST (UTC+9), every day.
+    # 19:07 UTC = 04:07 KST (UTC+9), every day. GitHub usually starts scheduled
+    # runs hours late, so this is set early to have the mail arrive in the
+    # morning. Dates are taken in KST because 04:07 KST is still the previous
+    # day in UTC.
     # NOTE: GitHub only fires `schedule` events for the workflow file that
     # lives on the repository's default branch. This will not run on a
     # schedule until this workflow is merged into the default branch.
-    - cron: '30 22 * * *'
+    - cron: '7 19 * * *'
   workflow_dispatch: {}
 
 permissions:
@@ -56,12 +59,12 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: daily SmartThings VOC Pain Point Radar $(date -u +%F)"
+            git commit -m "chore: daily SmartThings VOC Pain Point Radar $(TZ=Asia/Seoul date +%F)"
             git push
           fi
 
       - name: Set report date
-        run: echo "REPORT_DATE=$(date -u +%F)" >> "$GITHUB_ENV"
+        run: echo "REPORT_DATE=$(TZ=Asia/Seoul date +%F)" >> "$GITHUB_ENV"
 
       - name: Email the report
         # Only runs once MAIL_USERNAME / MAIL_PASSWORD / MAIL_TO repo secrets
