@@ -57,8 +57,8 @@ async function main() {
   const classified = rawItems.map((item) => ({
     ...item,
     category: categorize(item.text),
-    sentiment: sentiment(item.text),
-    pain: isPainSignal(item.text),
+    sentiment: sentiment(item.text, item.rating ?? null),
+    pain: isPainSignal(item.text, item.rating ?? null),
   }));
 
   const existing = loadStore();

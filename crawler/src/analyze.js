@@ -14,6 +14,80 @@ function monthsAgo(n, from) {
   return d;
 }
 
+// A low star rating with enough text to be readable. Forum posts carry no
+// rating and are often advice or questions, so they are only a fallback.
+function isClearComplaint(item) {
+  return item.rating != null && item.rating <= 2 && (item.text || '').trim().length >= 40;
+}
+
+// Complaint topics that have no category of their own. Counted only to tell
+// readers what the report leaves out; one post can match several topics.
+const UNCOVERED_TOPICS = [
+  ['로그인·계정', /log ?in|sign ?in|account|로그인|로그아웃|계정/],
+  ['광고·리뷰 요청', /\bads?\b|advert|review|\brate |광고|리뷰|평가/],
+  ['API 유료화·구독', /\bapi\b|subscription|paywall|\$4\.99|구독|유료/],
+];
+
+// Figures for the report's Notice section.
+function buildLimitations({ items, inWindow, windowStart, recentStart, now, priorMonths }) {
+  const between = (item, from, to) => {
+    const d = new Date(item.date);
+    return d >= from && d < to;
+  };
+  const uncategorized = items.filter(
+    (i) => i.pain && (!i.category || i.category === 'Uncategorized') &&
+      new Date(i.date) >= windowStart && new Date(i.date) <= now
+  );
+  return {
+    forumCount: inWindow.filter((i) => i.rating == null).length,
+    uncategorizedCount: uncategorized.length,
+    uncoveredTopics: UNCOVERED_TOPICS.map(([label, pattern]) => ({
+      label,
+      count: uncategorized.filter((i) => pattern.test((i.text || '').toLowerCase())).length,
+    })),
+    recentMonthlyVolume: Math.round(
+      items.filter((i) => between(i, recentStart, now)).length / RECENT_WINDOW_MONTHS
+    ),
+    priorMonthlyVolume: Math.round(
+      items.filter((i) => between(i, windowStart, recentStart)).length / priorMonths
+    ),
+  };
+}
+
+function countBySource(items) {
+  const counts = {};
+  for (const i of items) counts[i.source] = (counts[i.source] || 0) + 1;
+  return counts;
+}
+
+// Growth corrected for how much was collected. Raw counts rise whenever more
+// posts are collected, so the recent count is compared with what the prior
+// period's complaint share would give at the recent volume. This is done per
+// source because complaint shares differ a lot between sources.
+// `trend` is only 'up'/'down' when the gap is beyond roughly 95% chance
+// variation (Poisson approximation); otherwise it is 'flat'.
+export function compareToExpected(recentItems, priorItems, volume) {
+  const recentBySource = countBySource(recentItems);
+  const priorBySource = countBySource(priorItems);
+  let recent = 0;
+  let prior = 0;
+  let expected = 0;
+  for (const source of Object.keys(volume.recent)) {
+    if (!volume.prior[source]) continue; // nothing to compare this source with
+    recent += recentBySource[source] || 0;
+    prior += priorBySource[source] || 0;
+    expected += ((priorBySource[source] || 0) / volume.prior[source]) * volume.recent[source];
+  }
+  if (recent === 0 && prior === 0) return { growth: 0, growthLabel: '비교 불가', trend: 'flat' };
+  if (prior === 0) return { growth: null, growthLabel: '신규', trend: recent >= 3 ? 'up' : 'flat' };
+
+  const growth = (recent / expected - 1) * 100;
+  const z = Math.log((recent || 0.5) / expected) / Math.sqrt(1 / (recent || 0.5) + 1 / prior);
+  const trend = z >= 1.96 ? 'up' : z <= -1.96 ? 'down' : 'flat';
+  const pct = `${growth >= 0 ? '+' : ''}${growth.toFixed(0)}%`;
+  return { growth, growthLabel: trend === 'flat' ? `${pct}, 뚜렷한 변화 아님` : pct, trend };
+}
+
 export function loadStore() {
   if (!fs.existsSync(DATA_STORE_PATH)) return [];
   return JSON.parse(fs.readFileSync(DATA_STORE_PATH, 'utf8'));
@@ -22,7 +96,6 @@ export function loadStore() {
 export function analyze(items, now = new Date()) {
   const windowStart = monthsAgo(ANALYSIS_WINDOW_MONTHS, now);
   const recentStart = monthsAgo(RECENT_WINDOW_MONTHS, now);
-  const sixMoStart = monthsAgo(6, now);
   const priorMonths = ANALYSIS_WINDOW_MONTHS - RECENT_WINDOW_MONTHS;
 
   const painItems = items.filter((i) => i.pain && i.category && i.category !== 'Uncategorized');
@@ -33,7 +106,7 @@ export function analyze(items, now = new Date()) {
 
   const byCategory = {};
   for (const cat of CATEGORIES) {
-    byCategory[cat] = { all: [], recent: [], prior: [], last6mo: [], prev6mo: [] };
+    byCategory[cat] = { all: [], recent: [], prior: [] };
   }
 
   for (const item of inWindow) {
@@ -43,30 +116,27 @@ export function analyze(items, now = new Date()) {
     bucket.all.push(item);
     if (d >= recentStart) bucket.recent.push(item);
     else bucket.prior.push(item);
-    if (d >= sixMoStart) bucket.last6mo.push(item);
-    else bucket.prev6mo.push(item);
   }
+
+  const inRange = (from, to) => items.filter((i) => {
+    const d = new Date(i.date);
+    return d >= from && d <= to;
+  });
+  const volume = {
+    recent: countBySource(inRange(recentStart, now)),
+    prior: countBySource(inRange(windowStart, recentStart)),
+  };
 
   const rows = CATEGORIES.map((cat) => {
     const b = byCategory[cat];
     const recentCount = b.recent.length;
     const priorCount = b.prior.length;
-    const recentRate = recentCount / RECENT_WINDOW_MONTHS;
-    const priorRate = priorCount / priorMonths;
 
-    let growth = 0;
-    let growthLabel = '0%';
-    if (priorRate === 0 && recentRate > 0) {
-      growth = null;
-      growthLabel = '신규';
-    } else if (priorRate > 0) {
-      growth = ((recentRate - priorRate) / priorRate) * 100;
-      growthLabel = `${growth >= 0 ? '+' : ''}${growth.toFixed(0)}%`;
-    }
+    const { growth, growthLabel, trend } = compareToExpected(b.recent, b.prior, volume);
 
     const sortedRecent = [...b.recent].sort((a, c) => new Date(c.date) - new Date(a.date));
     const sortedAll = [...b.all].sort((a, c) => new Date(c.date) - new Date(a.date));
-    const representative = sortedRecent[0] || sortedAll[0] || null;
+    const representative = sortedRecent.find(isClearComplaint) || sortedRecent[0] || sortedAll[0] || null;
 
     return {
       category: cat,
@@ -75,8 +145,7 @@ export function analyze(items, now = new Date()) {
       priorCount,
       growth,
       growthLabel,
-      last6moCount: b.last6mo.length,
-      prev6moCount: b.prev6mo.length,
+      trend,
       representative,
       ...getRootCause(cat),
     };
@@ -94,13 +163,13 @@ export function analyze(items, now = new Date()) {
     (cat) => top10.find((r) => r.category === cat) || rows.find((r) => r.category === cat) || null
   ).filter(Boolean);
 
+  // Same basis as growthLabel, so these lists never contradict the Top 10.
   const rising = rows
-    .filter((r) => r.last6moCount > 0 && r.last6moCount > r.prev6moCount)
-    .sort((a, b) => (b.last6moCount - b.prev6moCount) - (a.last6moCount - a.prev6moCount));
-
+    .filter((r) => r.trend === 'up')
+    .sort((x, y) => (y.growth ?? Infinity) - (x.growth ?? Infinity));
   const declining = rows
-    .filter((r) => r.prev6moCount > 0 && r.last6moCount < r.prev6moCount)
-    .sort((a, b) => (a.last6moCount - a.prev6moCount) - (b.last6moCount - b.prev6moCount));
+    .filter((r) => r.trend === 'down')
+    .sort((x, y) => x.growth - y.growth);
 
   const recentPainItems = inWindow.filter((i) => new Date(i.date) >= recentStart);
   const insights = buildInsights({
@@ -112,7 +181,12 @@ export function analyze(items, now = new Date()) {
     totalPainItems: inWindow.length,
   });
 
+  const sourceCounts = {};
+  for (const item of items) sourceCounts[item.source] = (sourceCounts[item.source] || 0) + 1;
+
   return {
+    sourceCounts,
+    limitations: buildLimitations({ items, inWindow, windowStart, recentStart, now, priorMonths }),
     generatedAt: now.toISOString(),
     windowStart: windowStart.toISOString(),
     recentStart: recentStart.toISOString(),

@@ -12,8 +12,8 @@ function main() {
 
   const updated = items.map((item) => {
     const category = categorize(item.text);
-    const sent = sentiment(item.text);
-    const pain = isPainSignal(item.text);
+    const sent = sentiment(item.text, item.rating ?? null);
+    const pain = isPainSignal(item.text, item.rating ?? null);
     if (category !== item.category || sent !== item.sentiment || pain !== item.pain) changed++;
     return { ...item, category, sentiment: sent, pain };
   });

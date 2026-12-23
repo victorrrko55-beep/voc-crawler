@@ -1,5 +1,8 @@
 import { SOURCE_DIRECTORY } from './config.js';
 
+// Marks text that comes from rootCause.js templates, not from the VOC itself.
+const TEMPLATE_NOTE = '(사전 작성 문구)';
+
 function fmtDate(iso) {
   if (!iso) return 'N/A';
   return new Date(iso).toISOString().slice(0, 10);
@@ -18,23 +21,24 @@ function renderTop10Item(row) {
     `- 순위: ${row.rank}`,
     `- 카테고리: ${row.category}`,
     `- 발생 빈도: ${row.totalFrequency}건 (최근 3개월 ${row.recentCount}건 / 이전 9개월 ${row.priorCount}건)`,
-    `- 증가율: ${row.growthLabel}`,
+    `- 증감률(수집량 보정): ${row.growthLabel}`,
     `- 대표 VOC: ${quote(row.representative)}`,
     `- Pain Point 요약: ${summarize(row)}`,
-    `- Root Cause 추정: ${row.rootCause}`,
-    `- 개선 아이디어: ${row.improvementIdea}`,
+    `- Root Cause 추정 ${TEMPLATE_NOTE}: ${row.rootCause}`,
+    `- 개선 아이디어 ${TEMPLATE_NOTE}: ${row.improvementIdea}`,
     '',
   ].join('\n');
 }
 
 function summarize(row) {
-  const trend =
-    row.growth === null
-      ? '최근 3개월 내 새롭게 부각된 이슈로,'
-      : row.growth > 0
-      ? `최근 3개월 발생 빈도가 이전 대비 ${row.growthLabel} 증가하며,`
-      : `발생 빈도는 ${row.growthLabel}로 완만한 추세를 보이나,`;
-  return `${trend} '${row.category}' 관련 부정 VOC가 총 ${row.totalFrequency}건 누적되어 상위 Pain Point로 식별됨.`;
+  const trend = {
+    up: row.growth === null
+      ? '이전 9개월에는 없다가 최근 3개월에 새로 나타났으며,'
+      : `수집량을 보정해도 최근 3개월 비중이 이전 대비 ${row.growthLabel} 늘었으며,`,
+    down: `수집량을 보정하면 최근 3개월 비중이 이전 대비 ${row.growthLabel} 줄었으며,`,
+    flat: '수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며,',
+  }[row.trend];
+  return `${trend} '${row.category}' 관련 부정 VOC가 총 ${row.totalFrequency}건 누적됨.`;
 }
 
 function renderSpotlightItem(row) {
@@ -53,10 +57,10 @@ function renderSpotlightItem(row) {
     `### ${row.category}`,
     '',
     `- 발생 빈도: ${row.totalFrequency}건 (최근 3개월 ${row.recentCount}건 / 이전 9개월 ${row.priorCount}건)`,
-    `- 증가율: ${row.growthLabel}`,
+    `- 증감률(수집량 보정): ${row.growthLabel}`,
     `- 대표 VOC: ${quote(row.representative)}`,
-    `- Root Cause 추정: ${row.rootCause}`,
-    `- 개선 아이디어: ${row.improvementIdea}`,
+    `- Root Cause 추정 ${TEMPLATE_NOTE}: ${row.rootCause}`,
+    `- 개선 아이디어 ${TEMPLATE_NOTE}: ${row.improvementIdea}`,
     `- ${rankNote}`,
     '',
   ].join('\n');
@@ -73,25 +77,10 @@ function renderSpotlightSection(spotlights) {
   ].join('\n');
 }
 
-function renderRisingSection(rising) {
-  if (rising.length === 0) return '최근 6개월간 뚜렷한 증가 추세를 보이는 카테고리가 확인되지 않았습니다.';
-  return rising
-    .slice(0, 8)
-    .map(
-      (r) =>
-        `- **${r.category}**: 최근 6개월 ${r.last6moCount}건 vs 이전 6개월 ${r.prev6moCount}건 (${r.growthLabel})`
-    )
-    .join('\n');
-}
-
-function renderDecliningSection(declining) {
-  if (declining.length === 0) return '최근 6개월간 뚜렷한 감소 추세를 보이는 카테고리가 확인되지 않았습니다.';
-  return declining
-    .slice(0, 8)
-    .map(
-      (r) =>
-        `- **${r.category}**: 최근 6개월 ${r.last6moCount}건 vs 이전 6개월 ${r.prev6moCount}건 (${r.growthLabel})`
-    )
+function renderTrendList(rows, emptyText) {
+  if (rows.length === 0) return emptyText;
+  return rows
+    .map((r) => `- **${r.category}**: ${r.growthLabel} (최근 3개월 ${r.recentCount}건 / 이전 9개월 ${r.priorCount}건)`)
     .join('\n');
 }
 
@@ -108,20 +97,24 @@ function renderUrgentSection(insights) {
     ? `, 2위(${second.category}, 최근 3개월 ${second.recentCount}건)보다 ${urgentGapToSecond}건 더 많음`
     : '';
   return [
-    `**${mostUrgent.category}** — 최근 3개월 ${mostUrgent.recentCount}건(${mostUrgent.growthLabel}), ${shareLine}${gapLine}.`,
+    `**${mostUrgent.category}** — 최근 3개월 ${mostUrgent.recentCount}건(수집량 보정 증감률 ${mostUrgent.growthLabel}), ${shareLine}${gapLine}.`,
     '',
-    `Root Cause 추정: ${mostUrgent.rootCause}`,
+    `Root Cause 추정 ${TEMPLATE_NOTE}: ${mostUrgent.rootCause}`,
   ].join('\n');
 }
 
+function shownNote(hits, total) {
+  return total > hits.length ? ` (최신 ${hits.length}건 표시)` : '';
+}
+
 function renderChurnSection(insights) {
-  const { churnHits, churnTopCategory } = insights;
-  if (churnHits.length === 0) {
+  const { churnHits, churnCount, churnTopCategory } = insights;
+  if (churnCount === 0) {
     return '직접적인 이탈(전환/삭제) 언급 VOC는 발견되지 않았습니다. 다만 상위 Pain Point가 누적될 경우 잠재적 이탈로 이어질 수 있어 지속 모니터링이 필요합니다.';
   }
   const catLine = churnTopCategory ? ` 주로 **${churnTopCategory}** 관련 맥락에서 언급됨.` : '';
   return [
-    `대체 솔루션으로의 전환·삭제 의사를 직접 언급한 VOC ${churnHits.length}건 확인.` +
+    `대체 솔루션으로의 전환·삭제 의사를 직접 언급한 VOC ${churnCount}건 확인${shownNote(churnHits, churnCount)}.` +
       ` 건수는 많지 않지만 자발적 이탈 의사 표현은 일반 불만보다 드물게 나타나는 강한 신호이므로 주시가 필요합니다.${catLine}`,
     '',
     ...churnHits.map(quoteBullet),
@@ -129,23 +122,25 @@ function renderChurnSection(insights) {
 }
 
 function renderCompetitorSection(insights) {
-  const { competitorHits, mentionedCompetitors, competitorTopCategory } = insights;
-  if (competitorHits.length === 0) {
-    return '경쟁/대체 플랫폼 대비 열위를 직접 언급한 VOC는 발견되지 않았습니다.';
+  const { competitorHits, competitorLossCount, competitorMentionCount } = insights;
+  if (competitorMentionCount === 0) {
+    return '최근 3개월 부정 VOC 중 경쟁/대체 플랫폼을 언급한 글은 없습니다.';
   }
-  const catLine = competitorTopCategory ? ` 주로 **${competitorTopCategory}** 카테고리에서 함께 언급됨.` : '';
-  return [
-    `${mentionedCompetitors.join(', ')} 등 경쟁/대체 플랫폼과 비교하며 SmartThings의 열위를 지적한 VOC ${competitorHits.length}건 확인.${catLine}`,
-    '',
-    ...competitorHits.map(quoteBullet),
-  ].join('\n');
+  const lines = [
+    `- 경쟁/대체 플랫폼 언급: ${competitorMentionCount}건 (연동 문의, 사용법 등 단순 언급 포함)`,
+    `- 이 중 SmartThings의 열위 또는 해당 플랫폼으로의 전환을 직접 표현: ${competitorLossCount}건`,
+  ];
+  if (competitorLossCount > 0) {
+    lines.push('', `열위·전환을 표현한 VOC${shownNote(competitorHits, competitorLossCount)}:`, '', ...competitorHits.map(quoteBullet));
+  }
+  return lines.join('\n');
 }
 
 function renderNextReleaseSection(insights) {
   const { nextReleasePriority } = insights;
-  if (nextReleasePriority.length === 0) return 'N/A';
+  if (nextReleasePriority.length === 0) return '수집량을 보정했을 때 증가가 뚜렷한 카테고리가 없습니다.';
   return [
-    '증가율 기준 상위 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다:',
+    `수집량을 보정해도 증가가 뚜렷한 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다. 각 항목의 설명은 VOC 분석 결과가 아니라 카테고리별 사전 작성 문구입니다:`,
     '',
     ...nextReleasePriority.map(
       (r, i) => `${i + 1}. **${r.category}** (${r.growthLabel}) — ${r.rootCause}`
@@ -164,13 +159,31 @@ function renderPmInsight(analysis) {
     '',
     renderChurnSection(insights),
     '',
-    '### SmartThings 경쟁력 저하 요소',
+    '### 경쟁 플랫폼 언급 현황',
     '',
     renderCompetitorSection(insights),
     '',
     '### 차기 릴리즈 우선 검토 항목',
     '',
     renderNextReleaseSection(insights),
+  ].join('\n');
+}
+
+// Known limits of the numbers below. Counts are recomputed on every run; the
+// forum accuracy figure comes from the manual check described in the README.
+function renderNotice(limitations, totalPainItems) {
+  const n = (v) => v.toLocaleString('en-US');
+  const { forumCount, uncategorizedCount, uncoveredTopics, recentMonthlyVolume, priorMonthlyVolume } = limitations;
+  const topics = uncoveredTopics.filter((t) => t.count > 0).map((t) => `${t.label} ${n(t.count)}건`).join(', ');
+  return [
+    '## Notice',
+    '',
+    '이 리포트의 수치를 볼 때 참고할 사항입니다.',
+    '',
+    `- **게시판 글 판정:** 분석 대상 ${n(totalPainItems)}건 중 ${n(forumCount)}건은 게시판 글입니다. 질문·조언·불만이 섞여 있어 키워드 방식으로는 구분이 정확하지 않습니다(2026-12-24 표본 60건 검증에서 불만 판정이 맞은 비율 35%).`,
+    `- **집계에서 빠진 불만:** 불만으로 판정됐지만 해당하는 카테고리가 없는 ${n(uncategorizedCount)}건은 이 리포트의 건수와 순위에 포함되지 않았습니다.${topics ? ` 주요 주제: ${topics}(중복 포함).` : ''}`,
+`- **증감률:** 월평균 수집량이 이전 9개월 ${n(priorMonthlyVolume)}건, 최근 3개월 ${n(recentMonthlyVolume)}건으로 달라, 증감률은 사이트별 수집량을 보정한 값입니다. 건수 자체의 증감이 아니라 수집된 글에서 차지하는 비중의 변화이며, 우연한 변동 범위일 수 있으면 "뚜렷한 변화 아님"으로 표시합니다.`,
+    '',
   ].join('\n');
 }
 
@@ -194,42 +207,48 @@ export function renderReport(analysis) {
 
   const spotlightSection = renderSpotlightSection(spotlights);
 
+  // Section order here is the order of the emailed report.
   const body = [
-    '## Top 10 Pain Points',
+    renderNotice(analysis.limitations, totalPainItems),
+    '## Executive Summary',
     '',
-    top10Section,
-    ...(spotlightSection ? [spotlightSection, ''] : []),
-    '## 신규 증가 이슈',
-    '',
-    '최근 6개월간 증가한 VOC:',
-    '',
-    renderRisingSection(rising),
-    '',
-    '## 감소 이슈',
-    '',
-    '최근 감소한 VOC:',
-    '',
-    renderDecliningSection(declining),
+    executiveSummary.map((l) => `- ${l}`).join('\n'),
     '',
     '## PM Insight',
     '',
     renderPmInsight(analysis),
     '',
-    '## Executive Summary',
+    '## 신규 증가 이슈',
     '',
-    executiveSummary.map((l) => `- ${l}`).join('\n'),
+    '수집량을 보정했을 때 최근 3개월 비중이 이전 9개월보다 뚜렷하게 늘어난 카테고리입니다.',
     '',
+    renderTrendList(rising, '해당하는 카테고리가 없습니다.'),
+    '',
+    '## 감소 이슈',
+    '',
+    '수집량을 보정했을 때 최근 3개월 비중이 이전 9개월보다 뚜렷하게 줄어든 카테고리입니다.',
+    '',
+    renderTrendList(declining, '해당하는 카테고리가 없습니다.'),
+    '',
+    '## Top 10 Pain Points',
+    '',
+    top10Section,
+    ...(spotlightSection ? [spotlightSection, ''] : []),
     '## Sources',
     '',
-    renderSourceDirectory(),
+    renderSourceDirectory(analysis.sourceCounts),
     '',
   ].join('\n');
 
   return header + '\n' + body;
 }
 
-function renderSourceDirectory() {
-  return SOURCE_DIRECTORY.map(
-    (s) => `- ${s.name} — [${s.url}](${s.url})${s.active ? '' : ' _(현재 비활성 소스)_'}`
-  ).join('\n');
+function renderSourceDirectory(sourceCounts = {}) {
+  return SOURCE_DIRECTORY.map((s) => {
+    const count = sourceCounts[s.key] || 0;
+    let status = `수집 ${count.toLocaleString('en-US')}건`;
+    if (!s.active) status = '현재 비활성 소스';
+    else if (count === 0) status = '**수집 0건, 이 리포트에 반영된 데이터 없음**';
+    return `- ${s.name} — [${s.url}](${s.url}) (${status})`;
+  }).join('\n');
 }

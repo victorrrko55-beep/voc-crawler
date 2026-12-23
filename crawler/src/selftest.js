@@ -3,7 +3,8 @@
 import assert from 'node:assert/strict';
 import { categorize, sentiment, isPainSignal } from './categorize.js';
 import { dedupe, uniqueById } from './dedupe.js';
-import { analyze } from './analyze.js';
+import { analyze, compareToExpected } from './analyze.js';
+import { isChurnSignal, isCompetitorLossSignal, buildInsights } from './insights.js';
 import { renderReport } from './report.js';
 import { CATEGORIES } from './config.js';
 
@@ -26,12 +27,49 @@ assert.equal(categorize('Worried about privacy, too many permission requests'), 
 assert.equal(categorize('Managing multiple hubs and room assignment is a nightmare'), 'Ecosystem Management');
 assert.equal(categorize("My third-party plug is connected but doesn't show up in the energy dashboard, energy monitoring broken"), 'Energy Management');
 assert.equal(categorize('Random unrelated text about nothing'), 'Uncategorized');
+assert.equal(categorize('Skipping by address matters most, no matter what'), 'Uncategorized');
+assert.equal(categorize('My Matter bulb is missing'), 'Multi-brand Integration');
 console.log('OK categorize()');
 
 assert.equal(sentiment('This app is terrible and buggy'), 'negative');
 assert.equal(sentiment('I love this app, works great'), 'positive');
 assert.equal(isPainSignal('The app crashes constantly, so annoying'), true);
+assert.equal(isPainSignal('lol my bad! Rebooted my phone and now I see it.'), false);
+assert.equal(isPainSignal('Installed with no issues, not bad'), false);
+assert.equal(isPainSignal('A significant update'), false);
+assert.equal(isPainSignal('This app is bad and badly designed'), true);
 console.log('OK sentiment()/isPainSignal()');
+
+assert.equal(isChurnSignal('I uninstalled the device and driver and started from scratch'), false);
+assert.equal(isChurnSignal('Uninstalled and reinstalled the app, same problem'), false);
+assert.equal(isChurnSignal('I switched to this driver'), false);
+assert.equal(isChurnSignal('Forces me to uninstall and redownload it'), false);
+assert.equal(isChurnSignal('I finally uninstalled it, just awful'), true);
+assert.equal(isChurnSignal('Definitely switching to Home Assistant'), true);
+assert.equal(isChurnSignal('I migrated my lock from SmartThings to Home Assistant'), true);
+console.log('OK isChurnSignal()');
+
+// Star rating, Korean text and forum context
+assert.equal(isPainSignal('Only used to change the clock twice a year', 1), true);
+assert.equal(isPainSignal('무한로딩 때문에 앱 작동이 안돼요'), true);
+assert.equal(categorize('무한로딩 때문에 앱 작동이 안돼요'), 'Performance');
+assert.equal(categorize('기기가 계속 오프라인으로 떠요'), 'Connectivity & Reliability');
+assert.equal(isPainSignal('좋아요 완전 편리해요', 5), false);
+assert.equal(isPainSignal('ㅇㅇ', 1), false);
+assert.equal(isPainSignal('I never used it', 1), false);
+assert.equal(isPainSignal("I've released a new driver. Offline devices no longer fail."), false);
+console.log('OK rating / Korean / forum context');
+
+assert.equal(isCompetitorLossSignal('Aqara camera presets work in routines with my driver'), false);
+assert.equal(isCompetitorLossSignal('It displays faster than the Google Home app in SmartThings'), false);
+assert.equal(isCompetitorLossSignal('Home Assistant is far more reliable than SmartThings'), true);
+assert.equal(isCompetitorLossSignal('Definitely switching to Hubitat'), true);
+const many = Array.from({ length: 8 }, () => ({ text: 'Switching to Home Assistant', category: 'Performance' }));
+const manyInsights = buildInsights({ top10: [], painItemsRecent: many, totalPainItems: 8 });
+assert.equal(manyInsights.churnCount, 8, 'count must not be capped by the number of quotes shown');
+assert.equal(manyInsights.churnHits.length, 5);
+assert.equal(manyInsights.competitorLossCount, 8);
+console.log('OK competitor signals and counts');
 
 // --- dedupe.js ---
 const dupeItems = [
@@ -112,6 +150,12 @@ for (const cat of CATEGORIES) {
     `every category should have a row, missing ${cat}`
   );
 }
+const mk = (n, source) => Array.from({ length: n }, () => ({ source }));
+const vol = { recent: { play: 1000 }, prior: { play: 500 } };
+assert.equal(compareToExpected(mk(100, 'play'), mk(50, 'play'), vol).trend, 'flat', 'twice the posts, twice the complaints = no change');
+assert.equal(compareToExpected(mk(200, 'play'), mk(50, 'play'), vol).trend, 'up');
+assert.equal(compareToExpected(mk(50, 'play'), mk(50, 'play'), vol).trend, 'down');
+assert.equal(compareToExpected(mk(3, 'play'), mk(1, 'play'), vol).trend, 'flat', 'tiny samples are not a trend');
 console.log('OK analyze()');
 
 const markdown = renderReport(analysis);
@@ -123,6 +167,18 @@ assert.ok(markdown.includes('## 신규 증가 이슈'));
 assert.ok(markdown.includes('## 감소 이슈'));
 assert.ok(markdown.includes('## PM Insight'));
 assert.ok(markdown.includes('## Executive Summary'));
+assert.ok(markdown.includes('(사전 작성 문구)'));
+assert.ok(markdown.includes('수집 0건'));
+const limited = analyze([
+  { id: 'n1', source: 'play', rating: 1, text: 'Cannot log in to my account', date: daysAgo(3), category: 'Uncategorized', pain: true },
+  { id: 'n2', source: 'smartthings_community', text: 'Hub offline', date: daysAgo(3), category: 'Connectivity & Reliability', pain: true },
+], now).limitations;
+assert.equal(limited.uncategorizedCount, 1);
+assert.equal(limited.forumCount, 1);
+assert.equal(limited.uncoveredTopics[0].count, 1);
+const sectionOrder = ['## Notice', '## Executive Summary', '## PM Insight', '## 신규 증가 이슈', '## 감소 이슈', '## Top 10 Pain Points', '## Spotlight', '## Sources']
+  .map((h) => markdown.indexOf(h));
+assert.ok(sectionOrder.every((pos, i) => pos >= 0 && (i === 0 || pos > sectionOrder[i - 1])), 'sections out of order');
 assert.ok(markdown.includes('Connectivity & Reliability'));
 console.log('OK renderReport()');
 
