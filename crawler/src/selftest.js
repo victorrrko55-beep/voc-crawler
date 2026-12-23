@@ -7,6 +7,7 @@ import { analyze, compareToExpected } from './analyze.js';
 import { isChurnSignal, isCompetitorLossSignal, buildInsights } from './insights.js';
 import { renderReport } from './report.js';
 import { CATEGORIES } from './config.js';
+import { summarizeSymptoms } from './symptoms.js';
 
 function daysAgo(n) {
   const d = new Date();
@@ -167,7 +168,15 @@ assert.ok(markdown.includes('## 신규 증가 이슈'));
 assert.ok(markdown.includes('## 감소 이슈'));
 assert.ok(markdown.includes('## PM Insight'));
 assert.ok(markdown.includes('## Executive Summary'));
-assert.ok(markdown.includes('(사전 작성 문구)'));
+assert.ok(!markdown.includes('사전 작성 문구') && !markdown.includes('Root Cause'));
+const perf = Array.from({ length: 12 }, (_, i) => ({
+  id: `s${i}`, rating: 1, date: daysAgo(i), text: i < 9 ? 'My TV remote is stuck, it won’t stop loading' : 'Crashes on download',
+}));
+const sym = summarizeSymptoms('Performance', [...perf, { id: 'f', text: 'loading', date: daysAgo(1) }]);
+assert.equal(sym.reviewCount, 12, 'forum posts are not counted');
+assert.equal(sym.symptoms.find((x) => x.label === '로딩이 끝나지 않음').count, 9, '"download" is not "load"');
+assert.equal(sym.conditions[0].label, 'TV');
+assert.equal(summarizeSymptoms('Performance', perf.slice(0, 5)).symptoms.length, 0, 'too few reviews to break down');
 assert.ok(markdown.includes('수집 0건'));
 const limited = analyze([
   { id: 'n1', source: 'play', rating: 1, text: 'Cannot log in to my account', date: daysAgo(3), category: 'Uncategorized', pain: true },

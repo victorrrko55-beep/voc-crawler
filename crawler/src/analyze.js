@@ -4,7 +4,7 @@ import {
   DATA_STORE_PATH, REPORTS_DIR, ANALYSIS_WINDOW_MONTHS,
   RECENT_WINDOW_MONTHS, CATEGORIES, SPOTLIGHT_CATEGORIES,
 } from './config.js';
-import { getRootCause } from './rootCause.js';
+import { summarizeSymptoms } from './symptoms.js';
 import { buildInsights, buildExecutiveSummary } from './insights.js';
 import { renderReport } from './report.js';
 
@@ -147,7 +147,7 @@ export function analyze(items, now = new Date()) {
       growthLabel,
       trend,
       representative,
-      ...getRootCause(cat),
+      symptomSummary: summarizeSymptoms(cat, b.all, representative?.id),
     };
   });
 

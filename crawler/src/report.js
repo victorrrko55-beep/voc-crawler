@@ -1,8 +1,5 @@
 import { SOURCE_DIRECTORY } from './config.js';
 
-// Marks text that comes from rootCause.js templates, not from the VOC itself.
-const TEMPLATE_NOTE = '(사전 작성 문구)';
-
 function fmtDate(iso) {
   if (!iso) return 'N/A';
   return new Date(iso).toISOString().slice(0, 10);
@@ -12,6 +9,24 @@ function quote(item) {
   if (!item) return '(대표 VOC 없음)';
   const text = (item.text || '').replace(/\s+/g, ' ').trim().slice(0, 220);
   return `"${text}${item.text && item.text.length > 220 ? '…' : ''}" — ${item.source}, ${fmtDate(item.date)} ([원문](${item.url}))`;
+}
+
+function shareList(list) {
+  return list.map((s) => `${s.label} ${s.count}건(${s.share}%)`).join(', ');
+}
+
+function renderSymptomLines(summary) {
+  if (summary.symptoms.length === 0) {
+    return [`- 주요 증상 (VOC 집계): 앱마켓 불만 리뷰가 ${summary.reviewCount}건으로 적어 집계하지 않음`];
+  }
+  const lines = [`- 주요 증상 (VOC 집계, 앱마켓 ${summary.reviewCount}건 기준): ${shareList(summary.symptoms)}`];
+  if (summary.conditions.length > 0) lines.push(`- 함께 언급된 조건: ${shareList(summary.conditions)}`);
+  if (summary.example?.item) lines.push(`- "${summary.example.label}" 사례: ${quote(summary.example.item)}`);
+  return lines;
+}
+
+function topSymptomText(summary) {
+  return summary.symptoms.length > 0 ? ` — 주요 증상: ${shareList(summary.symptoms)}` : '';
 }
 
 function renderTop10Item(row) {
@@ -24,8 +39,7 @@ function renderTop10Item(row) {
     `- 증감률(수집량 보정): ${row.growthLabel}`,
     `- 대표 VOC: ${quote(row.representative)}`,
     `- Pain Point 요약: ${summarize(row)}`,
-    `- Root Cause 추정 ${TEMPLATE_NOTE}: ${row.rootCause}`,
-    `- 개선 아이디어 ${TEMPLATE_NOTE}: ${row.improvementIdea}`,
+    ...renderSymptomLines(row.symptomSummary),
     '',
   ].join('\n');
 }
@@ -59,8 +73,7 @@ function renderSpotlightItem(row) {
     `- 발생 빈도: ${row.totalFrequency}건 (최근 3개월 ${row.recentCount}건 / 이전 9개월 ${row.priorCount}건)`,
     `- 증감률(수집량 보정): ${row.growthLabel}`,
     `- 대표 VOC: ${quote(row.representative)}`,
-    `- Root Cause 추정 ${TEMPLATE_NOTE}: ${row.rootCause}`,
-    `- 개선 아이디어 ${TEMPLATE_NOTE}: ${row.improvementIdea}`,
+    ...renderSymptomLines(row.symptomSummary),
     `- ${rankNote}`,
     '',
   ].join('\n');
@@ -99,7 +112,7 @@ function renderUrgentSection(insights) {
   return [
     `**${mostUrgent.category}** — 최근 3개월 ${mostUrgent.recentCount}건(수집량 보정 증감률 ${mostUrgent.growthLabel}), ${shareLine}${gapLine}.`,
     '',
-    `Root Cause 추정 ${TEMPLATE_NOTE}: ${mostUrgent.rootCause}`,
+    ...renderSymptomLines(mostUrgent.symptomSummary),
   ].join('\n');
 }
 
@@ -140,10 +153,10 @@ function renderNextReleaseSection(insights) {
   const { nextReleasePriority } = insights;
   if (nextReleasePriority.length === 0) return '수집량을 보정했을 때 증가가 뚜렷한 카테고리가 없습니다.';
   return [
-    `수집량을 보정해도 증가가 뚜렷한 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다. 각 항목의 설명은 VOC 분석 결과가 아니라 카테고리별 사전 작성 문구입니다:`,
+    `수집량을 보정해도 증가가 뚜렷한 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다:`,
     '',
     ...nextReleasePriority.map(
-      (r, i) => `${i + 1}. **${r.category}** (${r.growthLabel}) — ${r.rootCause}`
+      (r, i) => `${i + 1}. **${r.category}** (${r.growthLabel})${topSymptomText(r.symptomSummary)}`
     ),
   ].join('\n');
 }
@@ -182,6 +195,7 @@ function renderNotice(limitations, totalPainItems) {
     '',
     `- **게시판 글 판정:** 분석 대상 ${n(totalPainItems)}건 중 ${n(forumCount)}건은 게시판 글입니다. 질문·조언·불만이 섞여 있어 키워드 방식으로는 구분이 정확하지 않습니다(2026-12-24 표본 60건 검증에서 불만 판정이 맞은 비율 35%).`,
     `- **집계에서 빠진 불만:** 불만으로 판정됐지만 해당하는 카테고리가 없는 ${n(uncategorizedCount)}건은 이 리포트의 건수와 순위에 포함되지 않았습니다.${topics ? ` 주요 주제: ${topics}(중복 포함).` : ''}`,
+    '- **주요 증상·조건:** 앱마켓의 불만 리뷰에서 해당 표현이 나온 건수이며, 한 리뷰가 여러 항목에 셀 수 있습니다. 함께 언급되었다는 뜻일 뿐 원인으로 확인된 것은 아닙니다.',
 `- **증감률:** 월평균 수집량이 이전 9개월 ${n(priorMonthlyVolume)}건, 최근 3개월 ${n(recentMonthlyVolume)}건으로 달라, 증감률은 사이트별 수집량을 보정한 값입니다. 건수 자체의 증감이 아니라 수집된 글에서 차지하는 비중의 변화이며, 우연한 변동 범위일 수 있으면 "뚜렷한 변화 아님"으로 표시합니다.`,
     '',
   ].join('\n');

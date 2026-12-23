@@ -18,7 +18,7 @@ crawler/
       playStore.js         # google-play-scraper 기반 Google Play 리뷰
       experimental.js       # Trustpilot / Samsung Community (best-effort, 기본 비활성)
     collect.js            # 전체 소스 수집 → 분류 → 통합 → data/voc-store.json 저장
-    rootCause.js            # 카테고리별 Root Cause·개선 아이디어 템플릿
+    symptoms.js             # 카테고리별 주요 증상·조건 집계 (앱마켓 불만 리뷰)
     insights.js               # PM Insight / Executive Summary 생성
     analyze.js                 # 빈도·최근3개월 vs 이전9개월 트렌드 계산, 리포트 생성
     report.js                   # Markdown 리포트 렌더러
@@ -97,9 +97,9 @@ Energy 관련 VOC: 에너지 모니터링, AI Energy Mode, 기기별 전력 사�
 새로 수집되는 항목만 분류하고 기존 항목의 카테고리는 그대로 유지하므로, 카테고리
 체계를 바꾼 뒤에는 이 스크립트를 한 번 실행해줘야 과거 데이터에도 반영됩니다.
 
-`Root Cause 추정`/`개선 아이디어`는 카테고리별 사전 정의 템플릿(`rootCause.js`)을
-사용합니다(LLM API 키 불필요, GitHub Actions에서 완전 자동 실행). 실제 VOC 내용이
-바뀌면 템플릿을 주기적으로 검토·갱신하세요.
+`주요 증상`/`함께 언급된 조건`은 앱마켓 불만 리뷰에서 `symptoms.js`의 패턴이 나온 건수를
+매일 집계한 값입니다(LLM API 키 불필요). 언급 횟수일 뿐 원인 진단이 아니며, 리뷰가 10건
+미만인 카테고리는 집계하지 않습니다.
 
 ## Spotlight 섹션
 
