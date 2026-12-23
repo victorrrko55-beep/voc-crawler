@@ -178,6 +178,7 @@ assert.equal(sym.symptoms.find((x) => x.label === '로딩이 끝나지 않음').
 assert.equal(sym.conditions[0].label, 'TV');
 assert.equal(summarizeSymptoms('Performance', perf.slice(0, 5)).symptoms.length, 0, 'too few reviews to break down');
 assert.ok(markdown.includes('수집 0건'));
+assert.ok(markdown.includes('판정 기준 변경'));
 const limited = analyze([
   { id: 'n1', source: 'play', rating: 1, text: 'Cannot log in to my account', date: daysAgo(3), category: 'Uncategorized', pain: true },
   { id: 'n2', source: 'smartthings_community', text: 'Hub offline', date: daysAgo(3), category: 'Connectivity & Reliability', pain: true },
