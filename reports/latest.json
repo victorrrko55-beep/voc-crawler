@@ -1,151 +1,200 @@
 {
-  "generatedAt": "2026-12-23T02:41:43.721Z",
-  "windowStart": "2025-12-23T02:41:43.721Z",
-  "recentStart": "2026-09-23T02:41:43.721Z",
-  "totalPainItems": 836,
-  "totalRawItems": 12404,
+  "sourceCounts": {
+    "smartthings_community": 1617,
+    "other_forum_home_assistant": 292,
+    "play": 7476,
+    "appstore": 3085
+  },
+  "limitations": {
+    "forumCount": 597,
+    "uncategorizedCount": 3256,
+    "uncoveredTopics": [
+      {
+        "label": "로그인·계정",
+        "count": 275
+      },
+      {
+        "label": "광고·리뷰 요청",
+        "count": 235
+      },
+      {
+        "label": "API 유료화·구독",
+        "count": 98
+      }
+    ],
+    "recentMonthlyVolume": 1977,
+    "priorMonthlyVolume": 713
+  },
+  "generatedAt": "2026-12-24T02:50:45.445Z",
+  "windowStart": "2025-12-24T02:50:45.445Z",
+  "recentStart": "2026-09-24T02:50:45.445Z",
+  "totalPainItems": 2772,
+  "totalRawItems": 12470,
   "top10": [
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 338,
-      "recentCount": 147,
-      "priorCount": 191,
-      "growth": 130.89005235602096,
-      "growthLabel": "+131%",
-      "last6moCount": 280,
-      "prev6moCount": 58,
+      "totalFrequency": 903,
+      "recentCount": 397,
+      "priorCount": 506,
+      "growth": -11.615536805882599,
+      "growthLabel": "-12%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1471685",
-        "source": "smartthings_community",
-        "author": "Naikzali_Shah",
-        "title": "Two Hubs In Same Location-Advantages?",
-        "text": "Two Hubs In Same Location-Advantages?\nIn my experience the TV hub only helps if it is filling a real Zigbee or Matter coverage gap, because it does nothing for your Z-Wave mesh. A new device joining the primary hub is not by itself a problem if the route back is stro...",
-        "url": "https://community.smartthings.com/t/two-hubs-in-same-location-advantages/314767/2",
-        "date": "2026-12-23T02:00:58.088Z",
+        "id": "play_en_f3de5933-4f0b-43ed-b833-a85b46e15c37",
+        "source": "play",
+        "author": "wes proud",
+        "title": "",
+        "text": "Constantly disconnects the TV lights so they don't work",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-22T08:55:14.660Z",
+        "rating": 2,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.",
-      "improvementIdea": "지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.",
+      "symptomSummary": {
+        "reviewCount": 600,
+        "symptoms": [
+          {
+            "label": "연결되지 않음",
+            "count": 208,
+            "share": 35
+          },
+          {
+            "label": "연결 끊김·재연결 반복",
+            "count": 179,
+            "share": 30
+          },
+          {
+            "label": "오프라인·꺼짐으로 잘못 표시",
+            "count": 108,
+            "share": 18
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 181,
+            "share": 30
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 83,
+            "share": 14
+          },
+          {
+            "label": "Wi-Fi·공유기",
+            "count": 62,
+            "share": 10
+          }
+        ],
+        "example": {
+          "label": "연결되지 않음",
+          "item": {
+            "id": "appstore_gb_14940202843",
+            "source": "appstore",
+            "author": "Courtszie94x",
+            "title": "Never connects anymore",
+            "text": "Never connects anymore\nWas handy when I couldn’t find the tv remote but now it just doesn’t connect and irritates me\nHasn’t connected for months now",
+            "url": "https://apps.apple.com/gb/app/id1222822904",
+            "date": "2026-12-21T09:04:10.000Z",
+            "rating": 1,
+            "category": "Connectivity & Reliability",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
       "rank": 1
     },
     {
-      "category": "Multi-brand Integration",
-      "totalFrequency": 126,
-      "recentCount": 64,
-      "priorCount": 62,
-      "growth": 209.67741935483866,
-      "growthLabel": "+210%",
-      "last6moCount": 102,
-      "prev6moCount": 24,
-      "representative": {
-        "id": "smartthings_community_1471680",
-        "source": "smartthings_community",
-        "author": "gracebrown",
-        "title": "[ST Edge] YouLess LS110 / LS120 energy monitor (local): power, energy, solar return and gas, no cloud, no bridge",
-        "text": "[ST Edge] YouLess LS110 / LS120 energy monitor (local): power, energy, solar return and gas, no cloud, no bridge\n...-11-29a sounds sensible: a scan won't create a duplicate when a device with the same id or address already exists. I'd argue that skipping by address matters most, since a fixed IP is the part that stays constant if the device gets re-added later. Starting from scratch, I'm keeping https://ratethepick.com...",
-        "url": "https://community.smartthings.com/t/st-edge-youless-ls110-ls120-energy-monitor-local-power-energy-solar-return-and-gas-no-cloud-no-bridge/312512/3",
-        "date": "2026-12-22T21:58:24.560Z",
-        "category": "Multi-brand Integration",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.",
-      "improvementIdea": "Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.",
-      "rank": 2
-    },
-    {
       "category": "Performance",
-      "totalFrequency": 99,
-      "recentCount": 42,
-      "priorCount": 57,
-      "growth": 121.05263157894738,
-      "growthLabel": "+121%",
-      "last6moCount": 91,
-      "prev6moCount": 8,
+      "totalFrequency": 733,
+      "recentCount": 329,
+      "priorCount": 404,
+      "growth": 3.585380725952314,
+      "growthLabel": "+4%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "appstore_us_14938582680",
+        "id": "appstore_us_14943136280",
         "source": "appstore",
-        "author": "Fashion2Obsessions",
-        "title": "Never works",
-        "text": "Never works\nThis app literally has never worked in the last 6 years. My frame TV remote broke so I need to use the app… doesn’t work! Crashes constantly, gives a spinning wheel of death without any devices, says it doesn’t connect. It’s the worst!",
+        "author": "auserandyd",
+        "title": "Poor connection success",
+        "text": "Poor connection success\nThis app has a lot of problems. Connections fail; TV switches off when connection made; huge lag at times; impossible to add additional phones to allow control. Poor quality software.",
         "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-20T22:03:21.000Z",
-        "rating": 1,
+        "date": "2026-12-22T00:42:27.000Z",
+        "rating": 2,
         "category": "Performance",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.",
-      "improvementIdea": "초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함.",
-      "rank": 3
-    },
-    {
-      "category": "Automation & Routine",
-      "totalFrequency": 88,
-      "recentCount": 47,
-      "priorCount": 41,
-      "growth": 243.90243902439025,
-      "growthLabel": "+244%",
-      "last6moCount": 72,
-      "prev6moCount": 16,
-      "representative": {
-        "id": "smartthings_community_1471671",
-        "source": "smartthings_community",
-        "author": "jkp",
-        "title": "Feature Request: Allow Choosing Custom iOS Notification Sounds for SmartThings Automations",
-        "text": "Feature Request: Allow Choosing Custom iOS Notification Sounds for SmartThings Automations\nlol my bad! I could not see the full image you posted. Rebooted my phone and now I see it.",
-        "url": "https://community.smartthings.com/t/feature-request-allow-choosing-custom-ios-notification-sounds-for-smartthings-automations/307532/8",
-        "date": "2026-12-22T19:17:21.237Z",
-        "category": "Automation & Routine",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
+      "symptomSummary": {
+        "reviewCount": 670,
+        "symptoms": [
+          {
+            "label": "느림",
+            "count": 236,
+            "share": 35
+          },
+          {
+            "label": "로딩이 끝나지 않음",
+            "count": 228,
+            "share": 34
+          },
+          {
+            "label": "버그·오작동",
+            "count": 128,
+            "share": 19
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 123,
+            "share": 18
+          },
+          {
+            "label": "TV",
+            "count": 75,
+            "share": 11
+          },
+          {
+            "label": "로그인·계정",
+            "count": 45,
+            "share": 7
+          }
+        ],
+        "example": {
+          "label": "느림",
+          "item": {
+            "id": "play_en_acf0d5d9-38be-4404-8450-870a6f1832a9",
+            "source": "play",
+            "author": "Thomas “Gnolley” Knowles",
+            "title": "",
+            "text": "it's slow and they're constantly pushing updates that break the remote. just leave the damn thing alone",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-20T08:03:47.388Z",
+            "rating": 2,
+            "category": "Performance",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
       },
-      "rootCause": "루틴 실행 엔진의 조건 평가 지연, 클라우드 종속 자동화의 지연/타임아웃, 앱 업데이트 후 기존 루틴의 트리거-조건 매핑이 깨지는 회귀 버그.",
-      "improvementIdea": "루틴 실행 로그/히스토리를 사용자에게 노출해 실패 시점을 즉시 확인 가능하게 하고, 로컬 실행(온디바이스) 비중을 늘려 클라우드 왕복 지연을 줄임.",
-      "rank": 4
-    },
-    {
-      "category": "Device Onboarding",
-      "totalFrequency": 64,
-      "recentCount": 30,
-      "priorCount": 34,
-      "growth": 164.7058823529412,
-      "growthLabel": "+165%",
-      "last6moCount": 54,
-      "prev6moCount": 10,
-      "representative": {
-        "id": "appstore_gb_14933249900",
-        "source": "appstore",
-        "author": "Notforsales",
-        "title": "Bad as always",
-        "text": "Bad as always\nNothing happens when tapping “add device” or when trying to sign in. The screen just refreshes.This is a very old issue that hasn’t been fixed yet.I think that nobody bothers with this app anymore.",
-        "url": "https://apps.apple.com/gb/app/id1222822904",
-        "date": "2026-12-19T15:54:25.000Z",
-        "rating": 1,
-        "category": "Device Onboarding",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.",
-      "improvementIdea": "온보딩 단계별 진행률과 실패 시 구체적 원인(예: \"라우터 2.4GHz 대역 확인 필요\")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화.",
-      "rank": 5
+      "rank": 2
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 53,
-      "recentCount": 34,
-      "priorCount": 19,
-      "growth": 436.842105263158,
-      "growthLabel": "+437%",
-      "last6moCount": 47,
-      "prev6moCount": 6,
+      "totalFrequency": 365,
+      "recentCount": 199,
+      "priorCount": 166,
+      "growth": 36.8053465779804,
+      "growthLabel": "+37%",
+      "trend": "up",
       "representative": {
         "id": "play_en_ab93c790-8bed-4705-a3bd-7478e7a531ed",
         "source": "play",
@@ -160,71 +209,455 @@
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.",
-      "improvementIdea": "사용 빈도 기반 홈 화면 재구성, 핵심 태스크(기기 추가/루틴 생성/상태 확인) 중심의 단순화된 네비게이션 도입, 정기적 사용성 테스트 기반 반복 개선.",
-      "rank": 6
+      "symptomSummary": {
+        "reviewCount": 351,
+        "symptoms": [
+          {
+            "label": "화면·디자인 언급",
+            "count": 148,
+            "share": 42
+          },
+          {
+            "label": "사용이 어렵거나 복잡함",
+            "count": 136,
+            "share": 39
+          },
+          {
+            "label": "찾기·이동 어려움",
+            "count": 49,
+            "share": 14
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 79,
+            "share": 23
+          },
+          {
+            "label": "TV",
+            "count": 55,
+            "share": 16
+          },
+          {
+            "label": "세탁기·건조기",
+            "count": 18,
+            "share": 5
+          }
+        ],
+        "example": {
+          "label": "화면·디자인 언급",
+          "item": {
+            "id": "play_en_5972c809-3476-4e95-9002-9292c0e30f7b",
+            "source": "play",
+            "author": "Aqqalu Larsen",
+            "title": "",
+            "text": "UI means USER INTERFACE, predictive BS is not FOR THE USER CONTROL",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-18T14:23:19.660Z",
+            "rating": 1,
+            "category": "UX/UI",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
+      "rank": 3
+    },
+    {
+      "category": "Device Onboarding",
+      "totalFrequency": 162,
+      "recentCount": 75,
+      "priorCount": 87,
+      "growth": -4.481595277697914,
+      "growthLabel": "-4%, 뚜렷한 변화 아님",
+      "trend": "flat",
+      "representative": {
+        "id": "play_en_e0c7d5ba-8a2c-4288-811a-6f33ae0c5b96",
+        "source": "play",
+        "author": "Joe Brown",
+        "title": "",
+        "text": "all of my door locks stopped working and I cant add them back.",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-20T17:48:15.709Z",
+        "rating": 1,
+        "category": "Device Onboarding",
+        "sentiment": "negative",
+        "pain": true,
+        "occurrences": 1
+      },
+      "symptomSummary": {
+        "reviewCount": 121,
+        "symptoms": [
+          {
+            "label": "등록·추가 과정 언급",
+            "count": 106,
+            "share": 88
+          },
+          {
+            "label": "기기를 찾거나 인식하지 못함",
+            "count": 11,
+            "share": 9
+          },
+          {
+            "label": "기존 기기가 사라짐",
+            "count": 2,
+            "share": 2
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 33,
+            "share": 27
+          },
+          {
+            "label": "로그인·계정",
+            "count": 26,
+            "share": 21
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 12,
+            "share": 10
+          }
+        ],
+        "example": {
+          "label": "등록·추가 과정 언급",
+          "item": {
+            "id": "appstore_gb_14933249900",
+            "source": "appstore",
+            "author": "Notforsales",
+            "title": "Bad as always",
+            "text": "Bad as always\nNothing happens when tapping “add device” or when trying to sign in. The screen just refreshes.This is a very old issue that hasn’t been fixed yet.I think that nobody bothers with this app anymore.",
+            "url": "https://apps.apple.com/gb/app/id1222822904",
+            "date": "2026-12-19T15:54:25.000Z",
+            "rating": 1,
+            "category": "Device Onboarding",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
+      "rank": 4
+    },
+    {
+      "category": "Notification & Alert",
+      "totalFrequency": 158,
+      "recentCount": 59,
+      "priorCount": 99,
+      "growth": -26.754485575400977,
+      "growthLabel": "-27%, 뚜렷한 변화 아님",
+      "trend": "flat",
+      "representative": {
+        "id": "play_en_2413926a-879c-4853-a97b-b0c92f86fe30",
+        "source": "play",
+        "author": "Brian Bloom",
+        "title": "",
+        "text": "Of all the smart home devices I have, 9 different companies, all their apps... this one is by far the worst. Logs you out all the time, notifications are crazy inconsistent, good luck logging in if you don't use Chrome on your phone, you'll be logged in, clicking around then all of a sudden have to log in, but only to see your fridge, not to see your range. Samsung has taken everything bad about their phones and used it to make this app. I will never buy a Samsung product again.",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-22T22:28:28.949Z",
+        "rating": 1,
+        "category": "Notification & Alert",
+        "sentiment": "negative",
+        "pain": true,
+        "occurrences": 1
+      },
+      "symptomSummary": {
+        "reviewCount": 153,
+        "symptoms": [
+          {
+            "label": "광고·팝업·스팸성 알림",
+            "count": 111,
+            "share": 73
+          },
+          {
+            "label": "알림을 끌 수 없음",
+            "count": 11,
+            "share": 7
+          },
+          {
+            "label": "알림이 오지 않음",
+            "count": 5,
+            "share": 3
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 16,
+            "share": 10
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 13,
+            "share": 8
+          },
+          {
+            "label": "세탁기·건조기",
+            "count": 11,
+            "share": 7
+          }
+        ],
+        "example": {
+          "label": "광고·팝업·스팸성 알림",
+          "item": {
+            "id": "appstore_us_14933489882",
+            "source": "appstore",
+            "author": "Disappointed 477",
+            "title": "Not Working Well With Samsung Frame",
+            "text": "Not Working Well With Samsung Frame\nApp now showing a large pop-up of dates that a personal photo is uploaded to Frame TV. It  ruins the art mode experience.",
+            "url": "https://apps.apple.com/us/app/id1222822904",
+            "date": "2026-12-19T17:02:39.000Z",
+            "rating": 2,
+            "category": "Notification & Alert",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
+      "rank": 5
     },
     {
       "category": "Security & Privacy",
-      "totalFrequency": 42,
-      "recentCount": 22,
-      "priorCount": 20,
-      "growth": 229.99999999999997,
-      "growthLabel": "+230%",
-      "last6moCount": 38,
-      "prev6moCount": 4,
+      "totalFrequency": 138,
+      "recentCount": 68,
+      "priorCount": 70,
+      "growth": 6.243958363945845,
+      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "other_forum_home_assistant_3958634",
-        "source": "other_forum_home_assistant",
-        "author": "dualtronic",
-        "title": "Smartthings must be destroyed",
-        "text": "Smartthings must be destroyed\nToday marks the 15th of December. As foretold, the curse of the evil mage Samsung has descended upon the loyal followers of HAOS. All free folk must pay tribute to their new overlords in South Korea or chose the wretched burden of its cursed app that sucks away all utility (and personal data) for...",
-        "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/120",
-        "date": "2026-12-16T02:16:16.302Z",
+        "id": "play_en_ac69a308-d9df-4685-816f-ab90bdf998ea",
+        "source": "play",
+        "author": "Alo Treial",
+        "title": "",
+        "text": "so f....g annoying to use. wants so many permissions Ms. constantly offers you features and things you don't need. I just want to control my tv. I don't want all the bells and whistles. logging in and out and deleting the account is annoying as f... overall very frustrating Ng experience to set up",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-22T20:42:38.284Z",
+        "rating": 1,
         "category": "Security & Privacy",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.",
-      "improvementIdea": "권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개.",
-      "rank": 7
+      "symptomSummary": {
+        "reviewCount": 137,
+        "symptoms": [
+          {
+            "label": "개인정보 수집",
+            "count": 73,
+            "share": 53
+          },
+          {
+            "label": "과도한 권한 요구",
+            "count": 53,
+            "share": 39
+          },
+          {
+            "label": "추적·감시 우려",
+            "count": 44,
+            "share": 32
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 24,
+            "share": 18
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 12,
+            "share": 9
+          },
+          {
+            "label": "로그인·계정",
+            "count": 12,
+            "share": 9
+          }
+        ],
+        "example": {
+          "label": "개인정보 수집",
+          "item": {
+            "id": "play_en_a29d9ca4-c4f7-452a-9ed6-20d85dac716c",
+            "source": "play",
+            "author": "Andy Flynn",
+            "title": "",
+            "text": "As Samsung have decided to charge a monthly fee for SmartThings to share MY information with Home Assistant, this will be last Samsung product I will be buying. I hope it was worth it Samsung.",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-17T09:14:05.485Z",
+            "rating": 1,
+            "category": "Security & Privacy",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
+      "rank": 6
     },
     {
-      "category": "Energy Management",
-      "totalFrequency": 10,
-      "recentCount": 8,
-      "priorCount": 2,
-      "growth": 1100,
-      "growthLabel": "+1100%",
-      "last6moCount": 10,
-      "prev6moCount": 0,
+      "category": "Multi-brand Integration",
+      "totalFrequency": 137,
+      "recentCount": 76,
+      "priorCount": 61,
+      "growth": 23.209275651374274,
+      "growthLabel": "+23%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1470887",
-        "source": "smartthings_community",
-        "author": "Huib_o",
-        "title": "Grillplats driver changed after update?",
-        "text": "Grillplats driver changed after update?\n...information via Sharptools about its power consumption, so I went to the Smartthings app. There Grillplats gave this \"driver changed\" etc and was on Matter Switch but only showing on/off. switch. Maybe small bug and went back to (Mocelet?) Matter Playground. Now I saw also Current and Voltage info, which...",
-        "url": "https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/1",
-        "date": "2026-12-08T06:10:11.797Z",
-        "category": "Energy Management",
+        "id": "play_en_b6853624-db06-4402-bb62-e6e3ebfd15a0",
+        "source": "play",
+        "author": "Karl Cantera",
+        "title": "",
+        "text": "broke home assistant integration. guess i regret buying samsung smart devices",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-22T08:09:43.594Z",
+        "rating": 1,
+        "category": "Multi-brand Integration",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.",
-      "improvementIdea": "Matter/서드파티 에너지 리포팅 표준(예: Matter Electrical Energy Measurement 클러스터) 지원 기기 목록을 앱 내에 명시하고, 연동은 되지만 에너지 데이터가 없는 기기는 그 사유를 명확히 안내. AI Energy Mode 추천의 절감 효과를 실측 데이터로 검증해 신뢰도 제고.",
+      "symptomSummary": {
+        "reviewCount": 45,
+        "symptoms": [
+          {
+            "label": "호환되지 않음",
+            "count": 15,
+            "share": 33
+          },
+          {
+            "label": "Alexa",
+            "count": 11,
+            "share": 24
+          },
+          {
+            "label": "Google Home·Nest",
+            "count": 7,
+            "share": 16
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 12,
+            "share": 27
+          },
+          {
+            "label": "냉장고",
+            "count": 5,
+            "share": 11
+          },
+          {
+            "label": "조명·플러그",
+            "count": 5,
+            "share": 11
+          }
+        ],
+        "example": {
+          "label": "호환되지 않음",
+          "item": {
+            "id": "play_en_632d248f-1937-4b54-b042-c279603cfced",
+            "source": "play",
+            "author": "Waldo Calabria",
+            "title": "",
+            "text": "I cannot reinstall it, keeps saying \" not compatible with your phone \" I have Samsung s10 plus!",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-08T00:38:12.602Z",
+            "rating": 1,
+            "category": "Multi-brand Integration",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
+      "rank": 7
+    },
+    {
+      "category": "Automation & Routine",
+      "totalFrequency": 134,
+      "recentCount": 69,
+      "priorCount": 65,
+      "growth": 11.578553055356888,
+      "growthLabel": "+12%, 뚜렷한 변화 아님",
+      "trend": "flat",
+      "representative": {
+        "id": "play_en_a156ad52-2c2c-414b-b9d6-166b9182aa2a",
+        "source": "play",
+        "author": "Gytis Grigaravičius",
+        "title": "",
+        "text": "Samsung just paywalled the SmartThings API, thus my local integrations and automations now fail. Not going to pay to get access to MY devices. Samsung just lost a loyal customer.",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-21T19:43:05.590Z",
+        "rating": 1,
+        "category": "Automation & Routine",
+        "sentiment": "negative",
+        "pain": true,
+        "occurrences": 1
+      },
+      "symptomSummary": {
+        "reviewCount": 65,
+        "symptoms": [
+          {
+            "label": "설정·편집 언급",
+            "count": 17,
+            "share": 26
+          },
+          {
+            "label": "루틴·예약 실행 문제",
+            "count": 12,
+            "share": 18
+          }
+        ],
+        "conditions": [
+          {
+            "label": "에어컨",
+            "count": 11,
+            "share": 17
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 8,
+            "share": 12
+          },
+          {
+            "label": "조명·플러그",
+            "count": 6,
+            "share": 9
+          }
+        ],
+        "example": {
+          "label": "설정·편집 언급",
+          "item": {
+            "id": "play_ko_818b9199-31cb-4ed8-8470-5f9a66293709",
+            "source": "play",
+            "author": "now",
+            "title": "",
+            "text": "자동화 루틴 복사해서 새로 만들려고 하면 저장이 안됩니다 계속 임시저장만 되는데 오류같아요",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-07T02:26:06.484Z",
+            "rating": 1,
+            "category": "Automation & Routine",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
       "rank": 8
     },
     {
       "category": "AI / Voice",
-      "totalFrequency": 9,
-      "recentCount": 6,
-      "priorCount": 3,
-      "growth": 500.0000000000001,
-      "growthLabel": "+500%",
-      "last6moCount": 9,
-      "prev6moCount": 0,
+      "totalFrequency": 20,
+      "recentCount": 13,
+      "priorCount": 7,
+      "growth": 90.87326778623542,
+      "growthLabel": "+91%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
         "source": "play",
@@ -239,203 +672,220 @@
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "AI/음성 기능이 특정 지역·기기에서만 제공되어 기대와 실제 지원 범위 간 괴리가 크고, Bixby 등 음성 인식 정확도가 낮아 명령 실패가 반복됨.",
-      "improvementIdea": "AI/음성 기능의 지원 범위를 앱 내에서 명확히 안내, 음성 명령 실패 시 대체 텍스트 명령 제공, 사용자 피드백 기반 인식률 개선 루프 구축.",
+      "symptomSummary": {
+        "reviewCount": 17,
+        "symptoms": [
+          {
+            "label": "Bixby",
+            "count": 10,
+            "share": 59
+          },
+          {
+            "label": "음성 인식·마이크",
+            "count": 8,
+            "share": 47
+          },
+          {
+            "label": "Gemini",
+            "count": 2,
+            "share": 12
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 3,
+            "share": 18
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 3,
+            "share": 18
+          },
+          {
+            "label": "로그인·계정",
+            "count": 2,
+            "share": 12
+          }
+        ],
+        "example": {
+          "label": "Bixby",
+          "item": {
+            "id": "play_en_463a9e8f-a0a6-4607-8e27-98cf5ea56c6d",
+            "source": "play",
+            "author": "Kat D",
+            "title": "",
+            "text": "Trash app. Bixby sucks. Can't login. Makes me regret buying the TV. Gets one star because sometimes it does work. Just not most of the time.",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-10-14T00:14:42.240Z",
+            "rating": 2,
+            "category": "AI / Voice",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
       "rank": 9
     },
     {
-      "category": "Notification & Alert",
-      "totalFrequency": 4,
-      "recentCount": 1,
-      "priorCount": 3,
-      "growth": 0,
-      "growthLabel": "+0%",
-      "last6moCount": 4,
-      "prev6moCount": 0,
+      "category": "Energy Management",
+      "totalFrequency": 19,
+      "recentCount": 10,
+      "priorCount": 9,
+      "growth": 45.37209821164261,
+      "growthLabel": "+45%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "play_en_eb6b527c-57b3-4df6-984a-a2df7351f37d",
+        "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
         "source": "play",
-        "author": "Alan Clare",
+        "author": "jeff piper",
         "title": "",
-        "text": "didn't appreciate the push notification to \"learn how to check up on mum and dad\" poor form, poor advertising",
+        "text": "Since the latest update I can no longer click on a device and see details or remove it from smartthings etc if the device is no longer around. I have uninstalled the app, cleared the data and cache etc and it still fails. All I want to do is view the eve energy smart plugs and the power usage and other simple things and they no longer work",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-11-17T12:34:20.372Z",
+        "date": "2026-10-16T23:01:03.620Z",
         "rating": 1,
-        "category": "Notification & Alert",
+        "category": "Energy Management",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "푸시 알림 파이프라인(클라우드→FCM/APNs)의 지연, 사용자별 알림 설정과 기기 이벤트 트리거 간 매핑 오류로 알림 누락/중복 발생.",
-      "improvementIdea": "중요 알림(보안·누수·화재 등)에 대한 우선순위 큐 분리, 알림 전달 성공률 모니터링 대시보드 구축, 사용자가 알림 지연을 직접 진단할 수 있는 테스트 알림 기능 제공.",
+      "symptomSummary": {
+        "reviewCount": 15,
+        "symptoms": [
+          {
+            "label": "사용량 표시·모니터링 언급",
+            "count": 11,
+            "share": 73
+          },
+          {
+            "label": "에너지 절약 모드",
+            "count": 3,
+            "share": 20
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 4,
+            "share": 27
+          },
+          {
+            "label": "에어컨",
+            "count": 3,
+            "share": 20
+          },
+          {
+            "label": "조명·플러그",
+            "count": 2,
+            "share": 13
+          }
+        ],
+        "example": {
+          "label": "사용량 표시·모니터링 언급",
+          "item": {
+            "id": "appstore_kr_14648519057",
+            "source": "appstore",
+            "author": "아ㄴ미ㄴ여ㅇ",
+            "title": "에너지_파트너 연결 오류",
+            "text": "에너지_파트너 연결 오류\n한전 스마트 전력량계에 연결이 안됩니다.\n한전 선택-한전 연결-한전 스타크 전력량계-한전 스마트 전력량계에 연결 버튼이 안 눌림",
+            "url": "https://apps.apple.com/kr/app/id1222822904",
+            "date": "2026-10-10T05:33:41.000Z",
+            "rating": 1,
+            "category": "Energy Management",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
       "rank": 10
     }
   ],
   "spotlights": [
     {
       "category": "Energy Management",
-      "totalFrequency": 10,
-      "recentCount": 8,
-      "priorCount": 2,
-      "growth": 1100,
-      "growthLabel": "+1100%",
-      "last6moCount": 10,
-      "prev6moCount": 0,
+      "totalFrequency": 19,
+      "recentCount": 10,
+      "priorCount": 9,
+      "growth": 45.37209821164261,
+      "growthLabel": "+45%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1470887",
-        "source": "smartthings_community",
-        "author": "Huib_o",
-        "title": "Grillplats driver changed after update?",
-        "text": "Grillplats driver changed after update?\n...information via Sharptools about its power consumption, so I went to the Smartthings app. There Grillplats gave this \"driver changed\" etc and was on Matter Switch but only showing on/off. switch. Maybe small bug and went back to (Mocelet?) Matter Playground. Now I saw also Current and Voltage info, which...",
-        "url": "https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/1",
-        "date": "2026-12-08T06:10:11.797Z",
+        "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
+        "source": "play",
+        "author": "jeff piper",
+        "title": "",
+        "text": "Since the latest update I can no longer click on a device and see details or remove it from smartthings etc if the device is no longer around. I have uninstalled the app, cleared the data and cache etc and it still fails. All I want to do is view the eve energy smart plugs and the power usage and other simple things and they no longer work",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-10-16T23:01:03.620Z",
+        "rating": 1,
         "category": "Energy Management",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.",
-      "improvementIdea": "Matter/서드파티 에너지 리포팅 표준(예: Matter Electrical Energy Measurement 클러스터) 지원 기기 목록을 앱 내에 명시하고, 연동은 되지만 에너지 데이터가 없는 기기는 그 사유를 명확히 안내. AI Energy Mode 추천의 절감 효과를 실측 데이터로 검증해 신뢰도 제고.",
-      "rank": 8
+      "symptomSummary": {
+        "reviewCount": 15,
+        "symptoms": [
+          {
+            "label": "사용량 표시·모니터링 언급",
+            "count": 11,
+            "share": 73
+          },
+          {
+            "label": "에너지 절약 모드",
+            "count": 3,
+            "share": 20
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 4,
+            "share": 27
+          },
+          {
+            "label": "에어컨",
+            "count": 3,
+            "share": 20
+          },
+          {
+            "label": "조명·플러그",
+            "count": 2,
+            "share": 13
+          }
+        ],
+        "example": {
+          "label": "사용량 표시·모니터링 언급",
+          "item": {
+            "id": "appstore_kr_14648519057",
+            "source": "appstore",
+            "author": "아ㄴ미ㄴ여ㅇ",
+            "title": "에너지_파트너 연결 오류",
+            "text": "에너지_파트너 연결 오류\n한전 스마트 전력량계에 연결이 안됩니다.\n한전 선택-한전 연결-한전 스타크 전력량계-한전 스마트 전력량계에 연결 버튼이 안 눌림",
+            "url": "https://apps.apple.com/kr/app/id1222822904",
+            "date": "2026-10-10T05:33:41.000Z",
+            "rating": 1,
+            "category": "Energy Management",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
+      "rank": 10
     }
   ],
   "rising": [
     {
-      "category": "Connectivity & Reliability",
-      "totalFrequency": 338,
-      "recentCount": 147,
-      "priorCount": 191,
-      "growth": 130.89005235602096,
-      "growthLabel": "+131%",
-      "last6moCount": 280,
-      "prev6moCount": 58,
-      "representative": {
-        "id": "smartthings_community_1471685",
-        "source": "smartthings_community",
-        "author": "Naikzali_Shah",
-        "title": "Two Hubs In Same Location-Advantages?",
-        "text": "Two Hubs In Same Location-Advantages?\nIn my experience the TV hub only helps if it is filling a real Zigbee or Matter coverage gap, because it does nothing for your Z-Wave mesh. A new device joining the primary hub is not by itself a problem if the route back is stro...",
-        "url": "https://community.smartthings.com/t/two-hubs-in-same-location-advantages/314767/2",
-        "date": "2026-12-23T02:00:58.088Z",
-        "category": "Connectivity & Reliability",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.",
-      "improvementIdea": "지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공."
-    },
-    {
-      "category": "Performance",
-      "totalFrequency": 99,
-      "recentCount": 42,
-      "priorCount": 57,
-      "growth": 121.05263157894738,
-      "growthLabel": "+121%",
-      "last6moCount": 91,
-      "prev6moCount": 8,
-      "representative": {
-        "id": "appstore_us_14938582680",
-        "source": "appstore",
-        "author": "Fashion2Obsessions",
-        "title": "Never works",
-        "text": "Never works\nThis app literally has never worked in the last 6 years. My frame TV remote broke so I need to use the app… doesn’t work! Crashes constantly, gives a spinning wheel of death without any devices, says it doesn’t connect. It’s the worst!",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-20T22:03:21.000Z",
-        "rating": 1,
-        "category": "Performance",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.",
-      "improvementIdea": "초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함."
-    },
-    {
-      "category": "Multi-brand Integration",
-      "totalFrequency": 126,
-      "recentCount": 64,
-      "priorCount": 62,
-      "growth": 209.67741935483866,
-      "growthLabel": "+210%",
-      "last6moCount": 102,
-      "prev6moCount": 24,
-      "representative": {
-        "id": "smartthings_community_1471680",
-        "source": "smartthings_community",
-        "author": "gracebrown",
-        "title": "[ST Edge] YouLess LS110 / LS120 energy monitor (local): power, energy, solar return and gas, no cloud, no bridge",
-        "text": "[ST Edge] YouLess LS110 / LS120 energy monitor (local): power, energy, solar return and gas, no cloud, no bridge\n...-11-29a sounds sensible: a scan won't create a duplicate when a device with the same id or address already exists. I'd argue that skipping by address matters most, since a fixed IP is the part that stays constant if the device gets re-added later. Starting from scratch, I'm keeping https://ratethepick.com...",
-        "url": "https://community.smartthings.com/t/st-edge-youless-ls110-ls120-energy-monitor-local-power-energy-solar-return-and-gas-no-cloud-no-bridge/312512/3",
-        "date": "2026-12-22T21:58:24.560Z",
-        "category": "Multi-brand Integration",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.",
-      "improvementIdea": "Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함."
-    },
-    {
-      "category": "Automation & Routine",
-      "totalFrequency": 88,
-      "recentCount": 47,
-      "priorCount": 41,
-      "growth": 243.90243902439025,
-      "growthLabel": "+244%",
-      "last6moCount": 72,
-      "prev6moCount": 16,
-      "representative": {
-        "id": "smartthings_community_1471671",
-        "source": "smartthings_community",
-        "author": "jkp",
-        "title": "Feature Request: Allow Choosing Custom iOS Notification Sounds for SmartThings Automations",
-        "text": "Feature Request: Allow Choosing Custom iOS Notification Sounds for SmartThings Automations\nlol my bad! I could not see the full image you posted. Rebooted my phone and now I see it.",
-        "url": "https://community.smartthings.com/t/feature-request-allow-choosing-custom-ios-notification-sounds-for-smartthings-automations/307532/8",
-        "date": "2026-12-22T19:17:21.237Z",
-        "category": "Automation & Routine",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "루틴 실행 엔진의 조건 평가 지연, 클라우드 종속 자동화의 지연/타임아웃, 앱 업데이트 후 기존 루틴의 트리거-조건 매핑이 깨지는 회귀 버그.",
-      "improvementIdea": "루틴 실행 로그/히스토리를 사용자에게 노출해 실패 시점을 즉시 확인 가능하게 하고, 로컬 실행(온디바이스) 비중을 늘려 클라우드 왕복 지연을 줄임."
-    },
-    {
-      "category": "Device Onboarding",
-      "totalFrequency": 64,
-      "recentCount": 30,
-      "priorCount": 34,
-      "growth": 164.7058823529412,
-      "growthLabel": "+165%",
-      "last6moCount": 54,
-      "prev6moCount": 10,
-      "representative": {
-        "id": "appstore_gb_14933249900",
-        "source": "appstore",
-        "author": "Notforsales",
-        "title": "Bad as always",
-        "text": "Bad as always\nNothing happens when tapping “add device” or when trying to sign in. The screen just refreshes.This is a very old issue that hasn’t been fixed yet.I think that nobody bothers with this app anymore.",
-        "url": "https://apps.apple.com/gb/app/id1222822904",
-        "date": "2026-12-19T15:54:25.000Z",
-        "rating": 1,
-        "category": "Device Onboarding",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.",
-      "improvementIdea": "온보딩 단계별 진행률과 실패 시 구체적 원인(예: \"라우터 2.4GHz 대역 확인 필요\")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화."
-    },
-    {
       "category": "UX/UI",
-      "totalFrequency": 53,
-      "recentCount": 34,
-      "priorCount": 19,
-      "growth": 436.842105263158,
-      "growthLabel": "+437%",
-      "last6moCount": 47,
-      "prev6moCount": 6,
+      "totalFrequency": 365,
+      "recentCount": 199,
+      "priorCount": 166,
+      "growth": 36.8053465779804,
+      "growthLabel": "+37%",
+      "trend": "up",
       "representative": {
         "id": "play_en_ab93c790-8bed-4705-a3bd-7478e7a531ed",
         "source": "play",
@@ -450,224 +900,298 @@
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.",
-      "improvementIdea": "사용 빈도 기반 홈 화면 재구성, 핵심 태스크(기기 추가/루틴 생성/상태 확인) 중심의 단순화된 네비게이션 도입, 정기적 사용성 테스트 기반 반복 개선."
-    },
-    {
-      "category": "Security & Privacy",
-      "totalFrequency": 42,
-      "recentCount": 22,
-      "priorCount": 20,
-      "growth": 229.99999999999997,
-      "growthLabel": "+230%",
-      "last6moCount": 38,
-      "prev6moCount": 4,
-      "representative": {
-        "id": "other_forum_home_assistant_3958634",
-        "source": "other_forum_home_assistant",
-        "author": "dualtronic",
-        "title": "Smartthings must be destroyed",
-        "text": "Smartthings must be destroyed\nToday marks the 15th of December. As foretold, the curse of the evil mage Samsung has descended upon the loyal followers of HAOS. All free folk must pay tribute to their new overlords in South Korea or chose the wretched burden of its cursed app that sucks away all utility (and personal data) for...",
-        "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/120",
-        "date": "2026-12-16T02:16:16.302Z",
-        "category": "Security & Privacy",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.",
-      "improvementIdea": "권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개."
-    },
-    {
-      "category": "Energy Management",
-      "totalFrequency": 10,
-      "recentCount": 8,
-      "priorCount": 2,
-      "growth": 1100,
-      "growthLabel": "+1100%",
-      "last6moCount": 10,
-      "prev6moCount": 0,
-      "representative": {
-        "id": "smartthings_community_1470887",
-        "source": "smartthings_community",
-        "author": "Huib_o",
-        "title": "Grillplats driver changed after update?",
-        "text": "Grillplats driver changed after update?\n...information via Sharptools about its power consumption, so I went to the Smartthings app. There Grillplats gave this \"driver changed\" etc and was on Matter Switch but only showing on/off. switch. Maybe small bug and went back to (Mocelet?) Matter Playground. Now I saw also Current and Voltage info, which...",
-        "url": "https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/1",
-        "date": "2026-12-08T06:10:11.797Z",
-        "category": "Energy Management",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.",
-      "improvementIdea": "Matter/서드파티 에너지 리포팅 표준(예: Matter Electrical Energy Measurement 클러스터) 지원 기기 목록을 앱 내에 명시하고, 연동은 되지만 에너지 데이터가 없는 기기는 그 사유를 명확히 안내. AI Energy Mode 추천의 절감 효과를 실측 데이터로 검증해 신뢰도 제고."
-    },
-    {
-      "category": "AI / Voice",
-      "totalFrequency": 9,
-      "recentCount": 6,
-      "priorCount": 3,
-      "growth": 500.0000000000001,
-      "growthLabel": "+500%",
-      "last6moCount": 9,
-      "prev6moCount": 0,
-      "representative": {
-        "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
-        "source": "play",
-        "author": "Mat Q",
-        "title": "",
-        "text": "I used to be able to ask Bixby for random facts or something requires the Internet. I'm not sure if I changed settings but now it says \"I can't help you with that one.\" Edit: even more frustrated with Bixby. the same commands I always use aren't being understood.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-11-26T09:55:22.185Z",
-        "rating": 1,
-        "category": "AI / Voice",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "AI/음성 기능이 특정 지역·기기에서만 제공되어 기대와 실제 지원 범위 간 괴리가 크고, Bixby 등 음성 인식 정확도가 낮아 명령 실패가 반복됨.",
-      "improvementIdea": "AI/음성 기능의 지원 범위를 앱 내에서 명확히 안내, 음성 명령 실패 시 대체 텍스트 명령 제공, 사용자 피드백 기반 인식률 개선 루프 구축."
-    },
-    {
-      "category": "Notification & Alert",
-      "totalFrequency": 4,
-      "recentCount": 1,
-      "priorCount": 3,
-      "growth": 0,
-      "growthLabel": "+0%",
-      "last6moCount": 4,
-      "prev6moCount": 0,
-      "representative": {
-        "id": "play_en_eb6b527c-57b3-4df6-984a-a2df7351f37d",
-        "source": "play",
-        "author": "Alan Clare",
-        "title": "",
-        "text": "didn't appreciate the push notification to \"learn how to check up on mum and dad\" poor form, poor advertising",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-11-17T12:34:20.372Z",
-        "rating": 1,
-        "category": "Notification & Alert",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "푸시 알림 파이프라인(클라우드→FCM/APNs)의 지연, 사용자별 알림 설정과 기기 이벤트 트리거 간 매핑 오류로 알림 누락/중복 발생.",
-      "improvementIdea": "중요 알림(보안·누수·화재 등)에 대한 우선순위 큐 분리, 알림 전달 성공률 모니터링 대시보드 구축, 사용자가 알림 지연을 직접 진단할 수 있는 테스트 알림 기능 제공."
-    },
-    {
-      "category": "Ecosystem Management",
-      "totalFrequency": 3,
-      "recentCount": 2,
-      "priorCount": 1,
-      "growth": 500.0000000000001,
-      "growthLabel": "+500%",
-      "last6moCount": 2,
-      "prev6moCount": 1,
-      "representative": {
-        "id": "smartthings_community_1468756",
-        "source": "smartthings_community",
-        "author": "paulmike3",
-        "title": "SmartThings Android App Version 1.8.51.30 (September 2026), 1.8.52.23 (Oct) and 1.8.54.23 (Nov)",
-        "text": "SmartThings Android App Version 1.8.51.30 (September 2026), 1.8.52.23 (Oct) and 1.8.54.23 (Nov)\n54.23 update hasn't fixed anything for me. Poking around the app I noticed something very interesting in common with all the devices who's tiles do nothing and are broken: every single one of the broken devices is at the bottom of the device list in my rooms. Meaning, if I have 10 devices in a ro...",
-        "url": "https://community.smartthings.com/t/smartthings-android-app-version-1-8-51-30-september-2026-1-8-52-23-oct-and-1-8-54-23-nov/311187/169",
-        "date": "2026-11-22T05:42:02.594Z",
-        "category": "Ecosystem Management",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "rootCause": "다중 위치(Location)·다중 허브 환경에서 기기/자동화 관리 UI가 단일 가구 기준으로 설계되어 있어 확장 시 관리 복잡도가 급증.",
-      "improvementIdea": "위치·허브 간 일괄 관리(bulk actions) 기능 제공, 계층적 그룹/태그 기반 기기 관리 UI 도입, 공유 사용자 권한 관리 세분화."
+      "symptomSummary": {
+        "reviewCount": 351,
+        "symptoms": [
+          {
+            "label": "화면·디자인 언급",
+            "count": 148,
+            "share": 42
+          },
+          {
+            "label": "사용이 어렵거나 복잡함",
+            "count": 136,
+            "share": 39
+          },
+          {
+            "label": "찾기·이동 어려움",
+            "count": 49,
+            "share": 14
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 79,
+            "share": 23
+          },
+          {
+            "label": "TV",
+            "count": 55,
+            "share": 16
+          },
+          {
+            "label": "세탁기·건조기",
+            "count": 18,
+            "share": 5
+          }
+        ],
+        "example": {
+          "label": "화면·디자인 언급",
+          "item": {
+            "id": "play_en_5972c809-3476-4e95-9002-9292c0e30f7b",
+            "source": "play",
+            "author": "Aqqalu Larsen",
+            "title": "",
+            "text": "UI means USER INTERFACE, predictive BS is not FOR THE USER CONTROL",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-18T14:23:19.660Z",
+            "rating": 1,
+            "category": "UX/UI",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     }
   ],
   "declining": [],
   "allRows": [
     {
       "category": "Device Onboarding",
-      "totalFrequency": 64,
-      "recentCount": 30,
-      "priorCount": 34,
-      "growth": 164.7058823529412,
-      "growthLabel": "+165%",
-      "last6moCount": 54,
-      "prev6moCount": 10,
+      "totalFrequency": 162,
+      "recentCount": 75,
+      "priorCount": 87,
+      "growth": -4.481595277697914,
+      "growthLabel": "-4%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "appstore_gb_14933249900",
-        "source": "appstore",
-        "author": "Notforsales",
-        "title": "Bad as always",
-        "text": "Bad as always\nNothing happens when tapping “add device” or when trying to sign in. The screen just refreshes.This is a very old issue that hasn’t been fixed yet.I think that nobody bothers with this app anymore.",
-        "url": "https://apps.apple.com/gb/app/id1222822904",
-        "date": "2026-12-19T15:54:25.000Z",
+        "id": "play_en_e0c7d5ba-8a2c-4288-811a-6f33ae0c5b96",
+        "source": "play",
+        "author": "Joe Brown",
+        "title": "",
+        "text": "all of my door locks stopped working and I cant add them back.",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-20T17:48:15.709Z",
         "rating": 1,
         "category": "Device Onboarding",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "기기 등록 과정에서 발생하는 프로토콜(Wi-Fi/Zigbee/Z-Wave/Matter) 핸드셰이크 실패, 펌웨어-앱 버전 불일치, 불명확한 오류 메시지로 사용자가 실패 원인을 파악하기 어려움.",
-      "improvementIdea": "온보딩 단계별 진행률과 실패 시 구체적 원인(예: \"라우터 2.4GHz 대역 확인 필요\")을 보여주는 가이드형 UI 도입, 실패율이 높은 기기 유형에 대한 사전 호환성 체크 강화."
+      "symptomSummary": {
+        "reviewCount": 121,
+        "symptoms": [
+          {
+            "label": "등록·추가 과정 언급",
+            "count": 106,
+            "share": 88
+          },
+          {
+            "label": "기기를 찾거나 인식하지 못함",
+            "count": 11,
+            "share": 9
+          },
+          {
+            "label": "기존 기기가 사라짐",
+            "count": 2,
+            "share": 2
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 33,
+            "share": 27
+          },
+          {
+            "label": "로그인·계정",
+            "count": 26,
+            "share": 21
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 12,
+            "share": 10
+          }
+        ],
+        "example": {
+          "label": "등록·추가 과정 언급",
+          "item": {
+            "id": "appstore_gb_14933249900",
+            "source": "appstore",
+            "author": "Notforsales",
+            "title": "Bad as always",
+            "text": "Bad as always\nNothing happens when tapping “add device” or when trying to sign in. The screen just refreshes.This is a very old issue that hasn’t been fixed yet.I think that nobody bothers with this app anymore.",
+            "url": "https://apps.apple.com/gb/app/id1222822904",
+            "date": "2026-12-19T15:54:25.000Z",
+            "rating": 1,
+            "category": "Device Onboarding",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 338,
-      "recentCount": 147,
-      "priorCount": 191,
-      "growth": 130.89005235602096,
-      "growthLabel": "+131%",
-      "last6moCount": 280,
-      "prev6moCount": 58,
+      "totalFrequency": 903,
+      "recentCount": 397,
+      "priorCount": 506,
+      "growth": -11.615536805882599,
+      "growthLabel": "-12%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1471685",
-        "source": "smartthings_community",
-        "author": "Naikzali_Shah",
-        "title": "Two Hubs In Same Location-Advantages?",
-        "text": "Two Hubs In Same Location-Advantages?\nIn my experience the TV hub only helps if it is filling a real Zigbee or Matter coverage gap, because it does nothing for your Z-Wave mesh. A new device joining the primary hub is not by itself a problem if the route back is stro...",
-        "url": "https://community.smartthings.com/t/two-hubs-in-same-location-advantages/314767/2",
-        "date": "2026-12-23T02:00:58.088Z",
+        "id": "play_en_f3de5933-4f0b-43ed-b833-a85b46e15c37",
+        "source": "play",
+        "author": "wes proud",
+        "title": "",
+        "text": "Constantly disconnects the TV lights so they don't work",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-22T08:55:14.660Z",
+        "rating": 2,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.",
-      "improvementIdea": "지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공."
+      "symptomSummary": {
+        "reviewCount": 600,
+        "symptoms": [
+          {
+            "label": "연결되지 않음",
+            "count": 208,
+            "share": 35
+          },
+          {
+            "label": "연결 끊김·재연결 반복",
+            "count": 179,
+            "share": 30
+          },
+          {
+            "label": "오프라인·꺼짐으로 잘못 표시",
+            "count": 108,
+            "share": 18
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 181,
+            "share": 30
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 83,
+            "share": 14
+          },
+          {
+            "label": "Wi-Fi·공유기",
+            "count": 62,
+            "share": 10
+          }
+        ],
+        "example": {
+          "label": "연결되지 않음",
+          "item": {
+            "id": "appstore_gb_14940202843",
+            "source": "appstore",
+            "author": "Courtszie94x",
+            "title": "Never connects anymore",
+            "text": "Never connects anymore\nWas handy when I couldn’t find the tv remote but now it just doesn’t connect and irritates me\nHasn’t connected for months now",
+            "url": "https://apps.apple.com/gb/app/id1222822904",
+            "date": "2026-12-21T09:04:10.000Z",
+            "rating": 1,
+            "category": "Connectivity & Reliability",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "Automation & Routine",
-      "totalFrequency": 88,
-      "recentCount": 47,
-      "priorCount": 41,
-      "growth": 243.90243902439025,
-      "growthLabel": "+244%",
-      "last6moCount": 72,
-      "prev6moCount": 16,
+      "totalFrequency": 134,
+      "recentCount": 69,
+      "priorCount": 65,
+      "growth": 11.578553055356888,
+      "growthLabel": "+12%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1471671",
-        "source": "smartthings_community",
-        "author": "jkp",
-        "title": "Feature Request: Allow Choosing Custom iOS Notification Sounds for SmartThings Automations",
-        "text": "Feature Request: Allow Choosing Custom iOS Notification Sounds for SmartThings Automations\nlol my bad! I could not see the full image you posted. Rebooted my phone and now I see it.",
-        "url": "https://community.smartthings.com/t/feature-request-allow-choosing-custom-ios-notification-sounds-for-smartthings-automations/307532/8",
-        "date": "2026-12-22T19:17:21.237Z",
+        "id": "play_en_a156ad52-2c2c-414b-b9d6-166b9182aa2a",
+        "source": "play",
+        "author": "Gytis Grigaravičius",
+        "title": "",
+        "text": "Samsung just paywalled the SmartThings API, thus my local integrations and automations now fail. Not going to pay to get access to MY devices. Samsung just lost a loyal customer.",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-21T19:43:05.590Z",
+        "rating": 1,
         "category": "Automation & Routine",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "루틴 실행 엔진의 조건 평가 지연, 클라우드 종속 자동화의 지연/타임아웃, 앱 업데이트 후 기존 루틴의 트리거-조건 매핑이 깨지는 회귀 버그.",
-      "improvementIdea": "루틴 실행 로그/히스토리를 사용자에게 노출해 실패 시점을 즉시 확인 가능하게 하고, 로컬 실행(온디바이스) 비중을 늘려 클라우드 왕복 지연을 줄임."
+      "symptomSummary": {
+        "reviewCount": 65,
+        "symptoms": [
+          {
+            "label": "설정·편집 언급",
+            "count": 17,
+            "share": 26
+          },
+          {
+            "label": "루틴·예약 실행 문제",
+            "count": 12,
+            "share": 18
+          }
+        ],
+        "conditions": [
+          {
+            "label": "에어컨",
+            "count": 11,
+            "share": 17
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 8,
+            "share": 12
+          },
+          {
+            "label": "조명·플러그",
+            "count": 6,
+            "share": 9
+          }
+        ],
+        "example": {
+          "label": "설정·편집 언급",
+          "item": {
+            "id": "play_ko_818b9199-31cb-4ed8-8470-5f9a66293709",
+            "source": "play",
+            "author": "now",
+            "title": "",
+            "text": "자동화 루틴 복사해서 새로 만들려고 하면 저장이 안됩니다 계속 임시저장만 되는데 오류같아요",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-07T02:26:06.484Z",
+            "rating": 1,
+            "category": "Automation & Routine",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 53,
-      "recentCount": 34,
-      "priorCount": 19,
-      "growth": 436.842105263158,
-      "growthLabel": "+437%",
-      "last6moCount": 47,
-      "prev6moCount": 6,
+      "totalFrequency": 365,
+      "recentCount": 199,
+      "priorCount": 166,
+      "growth": 36.8053465779804,
+      "growthLabel": "+37%",
+      "trend": "up",
       "representative": {
         "id": "play_en_ab93c790-8bed-4705-a3bd-7478e7a531ed",
         "source": "play",
@@ -682,95 +1206,300 @@
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.",
-      "improvementIdea": "사용 빈도 기반 홈 화면 재구성, 핵심 태스크(기기 추가/루틴 생성/상태 확인) 중심의 단순화된 네비게이션 도입, 정기적 사용성 테스트 기반 반복 개선."
+      "symptomSummary": {
+        "reviewCount": 351,
+        "symptoms": [
+          {
+            "label": "화면·디자인 언급",
+            "count": 148,
+            "share": 42
+          },
+          {
+            "label": "사용이 어렵거나 복잡함",
+            "count": 136,
+            "share": 39
+          },
+          {
+            "label": "찾기·이동 어려움",
+            "count": 49,
+            "share": 14
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 79,
+            "share": 23
+          },
+          {
+            "label": "TV",
+            "count": 55,
+            "share": 16
+          },
+          {
+            "label": "세탁기·건조기",
+            "count": 18,
+            "share": 5
+          }
+        ],
+        "example": {
+          "label": "화면·디자인 언급",
+          "item": {
+            "id": "play_en_5972c809-3476-4e95-9002-9292c0e30f7b",
+            "source": "play",
+            "author": "Aqqalu Larsen",
+            "title": "",
+            "text": "UI means USER INTERFACE, predictive BS is not FOR THE USER CONTROL",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-18T14:23:19.660Z",
+            "rating": 1,
+            "category": "UX/UI",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "Multi-brand Integration",
-      "totalFrequency": 126,
-      "recentCount": 64,
-      "priorCount": 62,
-      "growth": 209.67741935483866,
-      "growthLabel": "+210%",
-      "last6moCount": 102,
-      "prev6moCount": 24,
+      "totalFrequency": 137,
+      "recentCount": 76,
+      "priorCount": 61,
+      "growth": 23.209275651374274,
+      "growthLabel": "+23%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1471680",
-        "source": "smartthings_community",
-        "author": "gracebrown",
-        "title": "[ST Edge] YouLess LS110 / LS120 energy monitor (local): power, energy, solar return and gas, no cloud, no bridge",
-        "text": "[ST Edge] YouLess LS110 / LS120 energy monitor (local): power, energy, solar return and gas, no cloud, no bridge\n...-11-29a sounds sensible: a scan won't create a duplicate when a device with the same id or address already exists. I'd argue that skipping by address matters most, since a fixed IP is the part that stays constant if the device gets re-added later. Starting from scratch, I'm keeping https://ratethepick.com...",
-        "url": "https://community.smartthings.com/t/st-edge-youless-ls110-ls120-energy-monitor-local-power-energy-solar-return-and-gas-no-cloud-no-bridge/312512/3",
-        "date": "2026-12-22T21:58:24.560Z",
+        "id": "play_en_b6853624-db06-4402-bb62-e6e3ebfd15a0",
+        "source": "play",
+        "author": "Karl Cantera",
+        "title": "",
+        "text": "broke home assistant integration. guess i regret buying samsung smart devices",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-22T08:09:43.594Z",
+        "rating": 1,
         "category": "Multi-brand Integration",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.",
-      "improvementIdea": "Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함."
+      "symptomSummary": {
+        "reviewCount": 45,
+        "symptoms": [
+          {
+            "label": "호환되지 않음",
+            "count": 15,
+            "share": 33
+          },
+          {
+            "label": "Alexa",
+            "count": 11,
+            "share": 24
+          },
+          {
+            "label": "Google Home·Nest",
+            "count": 7,
+            "share": 16
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 12,
+            "share": 27
+          },
+          {
+            "label": "냉장고",
+            "count": 5,
+            "share": 11
+          },
+          {
+            "label": "조명·플러그",
+            "count": 5,
+            "share": 11
+          }
+        ],
+        "example": {
+          "label": "호환되지 않음",
+          "item": {
+            "id": "play_en_632d248f-1937-4b54-b042-c279603cfced",
+            "source": "play",
+            "author": "Waldo Calabria",
+            "title": "",
+            "text": "I cannot reinstall it, keeps saying \" not compatible with your phone \" I have Samsung s10 plus!",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-08T00:38:12.602Z",
+            "rating": 1,
+            "category": "Multi-brand Integration",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "Notification & Alert",
-      "totalFrequency": 4,
-      "recentCount": 1,
-      "priorCount": 3,
-      "growth": 0,
-      "growthLabel": "+0%",
-      "last6moCount": 4,
-      "prev6moCount": 0,
+      "totalFrequency": 158,
+      "recentCount": 59,
+      "priorCount": 99,
+      "growth": -26.754485575400977,
+      "growthLabel": "-27%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "play_en_eb6b527c-57b3-4df6-984a-a2df7351f37d",
+        "id": "play_en_2413926a-879c-4853-a97b-b0c92f86fe30",
         "source": "play",
-        "author": "Alan Clare",
+        "author": "Brian Bloom",
         "title": "",
-        "text": "didn't appreciate the push notification to \"learn how to check up on mum and dad\" poor form, poor advertising",
+        "text": "Of all the smart home devices I have, 9 different companies, all their apps... this one is by far the worst. Logs you out all the time, notifications are crazy inconsistent, good luck logging in if you don't use Chrome on your phone, you'll be logged in, clicking around then all of a sudden have to log in, but only to see your fridge, not to see your range. Samsung has taken everything bad about their phones and used it to make this app. I will never buy a Samsung product again.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-11-17T12:34:20.372Z",
+        "date": "2026-12-22T22:28:28.949Z",
         "rating": 1,
         "category": "Notification & Alert",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "푸시 알림 파이프라인(클라우드→FCM/APNs)의 지연, 사용자별 알림 설정과 기기 이벤트 트리거 간 매핑 오류로 알림 누락/중복 발생.",
-      "improvementIdea": "중요 알림(보안·누수·화재 등)에 대한 우선순위 큐 분리, 알림 전달 성공률 모니터링 대시보드 구축, 사용자가 알림 지연을 직접 진단할 수 있는 테스트 알림 기능 제공."
+      "symptomSummary": {
+        "reviewCount": 153,
+        "symptoms": [
+          {
+            "label": "광고·팝업·스팸성 알림",
+            "count": 111,
+            "share": 73
+          },
+          {
+            "label": "알림을 끌 수 없음",
+            "count": 11,
+            "share": 7
+          },
+          {
+            "label": "알림이 오지 않음",
+            "count": 5,
+            "share": 3
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 16,
+            "share": 10
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 13,
+            "share": 8
+          },
+          {
+            "label": "세탁기·건조기",
+            "count": 11,
+            "share": 7
+          }
+        ],
+        "example": {
+          "label": "광고·팝업·스팸성 알림",
+          "item": {
+            "id": "appstore_us_14933489882",
+            "source": "appstore",
+            "author": "Disappointed 477",
+            "title": "Not Working Well With Samsung Frame",
+            "text": "Not Working Well With Samsung Frame\nApp now showing a large pop-up of dates that a personal photo is uploaded to Frame TV. It  ruins the art mode experience.",
+            "url": "https://apps.apple.com/us/app/id1222822904",
+            "date": "2026-12-19T17:02:39.000Z",
+            "rating": 2,
+            "category": "Notification & Alert",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "Performance",
-      "totalFrequency": 99,
-      "recentCount": 42,
-      "priorCount": 57,
-      "growth": 121.05263157894738,
-      "growthLabel": "+121%",
-      "last6moCount": 91,
-      "prev6moCount": 8,
+      "totalFrequency": 733,
+      "recentCount": 329,
+      "priorCount": 404,
+      "growth": 3.585380725952314,
+      "growthLabel": "+4%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "appstore_us_14938582680",
+        "id": "appstore_us_14943136280",
         "source": "appstore",
-        "author": "Fashion2Obsessions",
-        "title": "Never works",
-        "text": "Never works\nThis app literally has never worked in the last 6 years. My frame TV remote broke so I need to use the app… doesn’t work! Crashes constantly, gives a spinning wheel of death without any devices, says it doesn’t connect. It’s the worst!",
+        "author": "auserandyd",
+        "title": "Poor connection success",
+        "text": "Poor connection success\nThis app has a lot of problems. Connections fail; TV switches off when connection made; huge lag at times; impossible to add additional phones to allow control. Poor quality software.",
         "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-20T22:03:21.000Z",
-        "rating": 1,
+        "date": "2026-12-22T00:42:27.000Z",
+        "rating": 2,
         "category": "Performance",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "앱 초기 로딩 시 과도한 기기 상태 동기화, 메모리 누수로 인한 장시간 사용 시 느려짐, 백그라운드 폴링으로 인한 배터리 소모.",
-      "improvementIdea": "초기 로딩을 지연 로딩(lazy load) 방식으로 전환, 캐시 계층 도입으로 반복 호출 감소, 배터리/성능 프로파일링을 정기 회귀 테스트에 포함."
+      "symptomSummary": {
+        "reviewCount": 670,
+        "symptoms": [
+          {
+            "label": "느림",
+            "count": 236,
+            "share": 35
+          },
+          {
+            "label": "로딩이 끝나지 않음",
+            "count": 228,
+            "share": 34
+          },
+          {
+            "label": "버그·오작동",
+            "count": 128,
+            "share": 19
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 123,
+            "share": 18
+          },
+          {
+            "label": "TV",
+            "count": 75,
+            "share": 11
+          },
+          {
+            "label": "로그인·계정",
+            "count": 45,
+            "share": 7
+          }
+        ],
+        "example": {
+          "label": "느림",
+          "item": {
+            "id": "play_en_acf0d5d9-38be-4404-8450-870a6f1832a9",
+            "source": "play",
+            "author": "Thomas “Gnolley” Knowles",
+            "title": "",
+            "text": "it's slow and they're constantly pushing updates that break the remote. just leave the damn thing alone",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-20T08:03:47.388Z",
+            "rating": 2,
+            "category": "Performance",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "AI / Voice",
-      "totalFrequency": 9,
-      "recentCount": 6,
-      "priorCount": 3,
-      "growth": 500.0000000000001,
-      "growthLabel": "+500%",
-      "last6moCount": 9,
-      "prev6moCount": 0,
+      "totalFrequency": 20,
+      "recentCount": 13,
+      "priorCount": 7,
+      "growth": 90.87326778623542,
+      "growthLabel": "+91%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
         "source": "play",
@@ -785,141 +1514,416 @@
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "AI/음성 기능이 특정 지역·기기에서만 제공되어 기대와 실제 지원 범위 간 괴리가 크고, Bixby 등 음성 인식 정확도가 낮아 명령 실패가 반복됨.",
-      "improvementIdea": "AI/음성 기능의 지원 범위를 앱 내에서 명확히 안내, 음성 명령 실패 시 대체 텍스트 명령 제공, 사용자 피드백 기반 인식률 개선 루프 구축."
+      "symptomSummary": {
+        "reviewCount": 17,
+        "symptoms": [
+          {
+            "label": "Bixby",
+            "count": 10,
+            "share": 59
+          },
+          {
+            "label": "음성 인식·마이크",
+            "count": 8,
+            "share": 47
+          },
+          {
+            "label": "Gemini",
+            "count": 2,
+            "share": 12
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 3,
+            "share": 18
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 3,
+            "share": 18
+          },
+          {
+            "label": "로그인·계정",
+            "count": 2,
+            "share": 12
+          }
+        ],
+        "example": {
+          "label": "Bixby",
+          "item": {
+            "id": "play_en_463a9e8f-a0a6-4607-8e27-98cf5ea56c6d",
+            "source": "play",
+            "author": "Kat D",
+            "title": "",
+            "text": "Trash app. Bixby sucks. Can't login. Makes me regret buying the TV. Gets one star because sometimes it does work. Just not most of the time.",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-10-14T00:14:42.240Z",
+            "rating": 2,
+            "category": "AI / Voice",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "Security & Privacy",
-      "totalFrequency": 42,
-      "recentCount": 22,
-      "priorCount": 20,
-      "growth": 229.99999999999997,
-      "growthLabel": "+230%",
-      "last6moCount": 38,
-      "prev6moCount": 4,
+      "totalFrequency": 138,
+      "recentCount": 68,
+      "priorCount": 70,
+      "growth": 6.243958363945845,
+      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "other_forum_home_assistant_3958634",
-        "source": "other_forum_home_assistant",
-        "author": "dualtronic",
-        "title": "Smartthings must be destroyed",
-        "text": "Smartthings must be destroyed\nToday marks the 15th of December. As foretold, the curse of the evil mage Samsung has descended upon the loyal followers of HAOS. All free folk must pay tribute to their new overlords in South Korea or chose the wretched burden of its cursed app that sucks away all utility (and personal data) for...",
-        "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/120",
-        "date": "2026-12-16T02:16:16.302Z",
+        "id": "play_en_ac69a308-d9df-4685-816f-ab90bdf998ea",
+        "source": "play",
+        "author": "Alo Treial",
+        "title": "",
+        "text": "so f....g annoying to use. wants so many permissions Ms. constantly offers you features and things you don't need. I just want to control my tv. I don't want all the bells and whistles. logging in and out and deleting the account is annoying as f... overall very frustrating Ng experience to set up",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-22T20:42:38.284Z",
+        "rating": 1,
         "category": "Security & Privacy",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "권한 요청 시점과 사유 설명이 불충분해 사용자가 과도한 권한 요구로 인식, 보안 관련 정책 변경 공지가 앱 내에서 충분히 전달되지 않음.",
-      "improvementIdea": "권한별 사용 목적을 요청 시점에 명확히 안내(contextual permission), 보안/개인정보 설정을 별도 대시보드로 통합해 접근성 향상, 정기 보안 감사 결과 공개."
+      "symptomSummary": {
+        "reviewCount": 137,
+        "symptoms": [
+          {
+            "label": "개인정보 수집",
+            "count": 73,
+            "share": 53
+          },
+          {
+            "label": "과도한 권한 요구",
+            "count": 53,
+            "share": 39
+          },
+          {
+            "label": "추적·감시 우려",
+            "count": 44,
+            "share": 32
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 24,
+            "share": 18
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 12,
+            "share": 9
+          },
+          {
+            "label": "로그인·계정",
+            "count": 12,
+            "share": 9
+          }
+        ],
+        "example": {
+          "label": "개인정보 수집",
+          "item": {
+            "id": "play_en_a29d9ca4-c4f7-452a-9ed6-20d85dac716c",
+            "source": "play",
+            "author": "Andy Flynn",
+            "title": "",
+            "text": "As Samsung have decided to charge a monthly fee for SmartThings to share MY information with Home Assistant, this will be last Samsung product I will be buying. I hope it was worth it Samsung.",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-17T09:14:05.485Z",
+            "rating": 1,
+            "category": "Security & Privacy",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     },
     {
       "category": "Ecosystem Management",
       "totalFrequency": 3,
       "recentCount": 2,
       "priorCount": 1,
-      "growth": 500.0000000000001,
-      "growthLabel": "+500%",
-      "last6moCount": 2,
-      "prev6moCount": 1,
+      "growth": 94.08866995073895,
+      "growthLabel": "+94%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1468756",
-        "source": "smartthings_community",
-        "author": "paulmike3",
-        "title": "SmartThings Android App Version 1.8.51.30 (September 2026), 1.8.52.23 (Oct) and 1.8.54.23 (Nov)",
-        "text": "SmartThings Android App Version 1.8.51.30 (September 2026), 1.8.52.23 (Oct) and 1.8.54.23 (Nov)\n54.23 update hasn't fixed anything for me. Poking around the app I noticed something very interesting in common with all the devices who's tiles do nothing and are broken: every single one of the broken devices is at the bottom of the device list in my rooms. Meaning, if I have 10 devices in a ro...",
-        "url": "https://community.smartthings.com/t/smartthings-android-app-version-1-8-51-30-september-2026-1-8-52-23-oct-and-1-8-54-23-nov/311187/169",
-        "date": "2026-11-22T05:42:02.594Z",
+        "id": "appstore_us_14631191379",
+        "source": "appstore",
+        "author": "codrinb",
+        "title": "I never seen worse software in my life",
+        "text": "I never seen worse software in my life\nIt is absolutely unable to find devices like Samsung ACs despite being on. Also, after having moved from US to Europe and despite changing location in all Samsung sites and profiles, it won’t let me manage devices together with my partner as we show up in different regions despite having the same address. All attempts to reach Samsung support are directed to a chat where no one answers and when they answer, they don’t understand the problem and won’t provided solutions",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-10-05T16:23:57.000Z",
+        "rating": 1,
         "category": "Ecosystem Management",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "다중 위치(Location)·다중 허브 환경에서 기기/자동화 관리 UI가 단일 가구 기준으로 설계되어 있어 확장 시 관리 복잡도가 급증.",
-      "improvementIdea": "위치·허브 간 일괄 관리(bulk actions) 기능 제공, 계층적 그룹/태그 기반 기기 관리 UI 도입, 공유 사용자 권한 관리 세분화."
+      "symptomSummary": {
+        "reviewCount": 1,
+        "symptoms": [],
+        "conditions": [],
+        "example": null
+      }
     },
     {
       "category": "Energy Management",
-      "totalFrequency": 10,
-      "recentCount": 8,
-      "priorCount": 2,
-      "growth": 1100,
-      "growthLabel": "+1100%",
-      "last6moCount": 10,
-      "prev6moCount": 0,
+      "totalFrequency": 19,
+      "recentCount": 10,
+      "priorCount": 9,
+      "growth": 45.37209821164261,
+      "growthLabel": "+45%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1470887",
-        "source": "smartthings_community",
-        "author": "Huib_o",
-        "title": "Grillplats driver changed after update?",
-        "text": "Grillplats driver changed after update?\n...information via Sharptools about its power consumption, so I went to the Smartthings app. There Grillplats gave this \"driver changed\" etc and was on Matter Switch but only showing on/off. switch. Maybe small bug and went back to (Mocelet?) Matter Playground. Now I saw also Current and Voltage info, which...",
-        "url": "https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/1",
-        "date": "2026-12-08T06:10:11.797Z",
+        "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
+        "source": "play",
+        "author": "jeff piper",
+        "title": "",
+        "text": "Since the latest update I can no longer click on a device and see details or remove it from smartthings etc if the device is no longer around. I have uninstalled the app, cleared the data and cache etc and it still fails. All I want to do is view the eve energy smart plugs and the power usage and other simple things and they no longer work",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-10-16T23:01:03.620Z",
+        "rating": 1,
         "category": "Energy Management",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.",
-      "improvementIdea": "Matter/서드파티 에너지 리포팅 표준(예: Matter Electrical Energy Measurement 클러스터) 지원 기기 목록을 앱 내에 명시하고, 연동은 되지만 에너지 데이터가 없는 기기는 그 사유를 명확히 안내. AI Energy Mode 추천의 절감 효과를 실측 데이터로 검증해 신뢰도 제고."
+      "symptomSummary": {
+        "reviewCount": 15,
+        "symptoms": [
+          {
+            "label": "사용량 표시·모니터링 언급",
+            "count": 11,
+            "share": 73
+          },
+          {
+            "label": "에너지 절약 모드",
+            "count": 3,
+            "share": 20
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 4,
+            "share": 27
+          },
+          {
+            "label": "에어컨",
+            "count": 3,
+            "share": 20
+          },
+          {
+            "label": "조명·플러그",
+            "count": 2,
+            "share": 13
+          }
+        ],
+        "example": {
+          "label": "사용량 표시·모니터링 언급",
+          "item": {
+            "id": "appstore_kr_14648519057",
+            "source": "appstore",
+            "author": "아ㄴ미ㄴ여ㅇ",
+            "title": "에너지_파트너 연결 오류",
+            "text": "에너지_파트너 연결 오류\n한전 스마트 전력량계에 연결이 안됩니다.\n한전 선택-한전 연결-한전 스타크 전력량계-한전 스마트 전력량계에 연결 버튼이 안 눌림",
+            "url": "https://apps.apple.com/kr/app/id1222822904",
+            "date": "2026-10-10T05:33:41.000Z",
+            "rating": 1,
+            "category": "Energy Management",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      }
     }
   ],
   "insights": {
     "mostUrgent": {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 338,
-      "recentCount": 147,
-      "priorCount": 191,
-      "growth": 130.89005235602096,
-      "growthLabel": "+131%",
-      "last6moCount": 280,
-      "prev6moCount": 58,
+      "totalFrequency": 903,
+      "recentCount": 397,
+      "priorCount": 506,
+      "growth": -11.615536805882599,
+      "growthLabel": "-12%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1471685",
-        "source": "smartthings_community",
-        "author": "Naikzali_Shah",
-        "title": "Two Hubs In Same Location-Advantages?",
-        "text": "Two Hubs In Same Location-Advantages?\nIn my experience the TV hub only helps if it is filling a real Zigbee or Matter coverage gap, because it does nothing for your Z-Wave mesh. A new device joining the primary hub is not by itself a problem if the route back is stro...",
-        "url": "https://community.smartthings.com/t/two-hubs-in-same-location-advantages/314767/2",
-        "date": "2026-12-23T02:00:58.088Z",
+        "id": "play_en_f3de5933-4f0b-43ed-b833-a85b46e15c37",
+        "source": "play",
+        "author": "wes proud",
+        "title": "",
+        "text": "Constantly disconnects the TV lights so they don't work",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-22T08:55:14.660Z",
+        "rating": 2,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "허브-클라우드 간 세션 유지 로직 취약, 다중 홉 메시 네트워크에서의 신호 간섭, 백그라운드 재연결 로직 미흡으로 오프라인 표시가 실제 상태와 어긋남.",
-      "improvementIdea": "지수 백오프 기반 자동 재연결 로직 개선, 기기별 실시간 연결 품질 지표 제공, 오프라인 발생 시 원인(허브/기기/네트워크) 구분 진단 도구 제공.",
+      "symptomSummary": {
+        "reviewCount": 600,
+        "symptoms": [
+          {
+            "label": "연결되지 않음",
+            "count": 208,
+            "share": 35
+          },
+          {
+            "label": "연결 끊김·재연결 반복",
+            "count": 179,
+            "share": 30
+          },
+          {
+            "label": "오프라인·꺼짐으로 잘못 표시",
+            "count": 108,
+            "share": 18
+          }
+        ],
+        "conditions": [
+          {
+            "label": "TV",
+            "count": 181,
+            "share": 30
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 83,
+            "share": 14
+          },
+          {
+            "label": "Wi-Fi·공유기",
+            "count": 62,
+            "share": 10
+          }
+        ],
+        "example": {
+          "label": "연결되지 않음",
+          "item": {
+            "id": "appstore_gb_14940202843",
+            "source": "appstore",
+            "author": "Courtszie94x",
+            "title": "Never connects anymore",
+            "text": "Never connects anymore\nWas handy when I couldn’t find the tv remote but now it just doesn’t connect and irritates me\nHasn’t connected for months now",
+            "url": "https://apps.apple.com/gb/app/id1222822904",
+            "date": "2026-12-21T09:04:10.000Z",
+            "rating": 1,
+            "category": "Connectivity & Reliability",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
       "rank": 1
     },
     "second": {
-      "category": "Multi-brand Integration",
-      "totalFrequency": 126,
-      "recentCount": 64,
-      "priorCount": 62,
-      "growth": 209.67741935483866,
-      "growthLabel": "+210%",
-      "last6moCount": 102,
-      "prev6moCount": 24,
+      "category": "Performance",
+      "totalFrequency": 733,
+      "recentCount": 329,
+      "priorCount": 404,
+      "growth": 3.585380725952314,
+      "growthLabel": "+4%, 뚜렷한 변화 아님",
+      "trend": "flat",
       "representative": {
-        "id": "smartthings_community_1471680",
-        "source": "smartthings_community",
-        "author": "gracebrown",
-        "title": "[ST Edge] YouLess LS110 / LS120 energy monitor (local): power, energy, solar return and gas, no cloud, no bridge",
-        "text": "[ST Edge] YouLess LS110 / LS120 energy monitor (local): power, energy, solar return and gas, no cloud, no bridge\n...-11-29a sounds sensible: a scan won't create a duplicate when a device with the same id or address already exists. I'd argue that skipping by address matters most, since a fixed IP is the part that stays constant if the device gets re-added later. Starting from scratch, I'm keeping https://ratethepick.com...",
-        "url": "https://community.smartthings.com/t/st-edge-youless-ls110-ls120-energy-monitor-local-power-energy-solar-return-and-gas-no-cloud-no-bridge/312512/3",
-        "date": "2026-12-22T21:58:24.560Z",
-        "category": "Multi-brand Integration",
+        "id": "appstore_us_14943136280",
+        "source": "appstore",
+        "author": "auserandyd",
+        "title": "Poor connection success",
+        "text": "Poor connection success\nThis app has a lot of problems. Connections fail; TV switches off when connection made; huge lag at times; impossible to add additional phones to allow control. Poor quality software.",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-22T00:42:27.000Z",
+        "rating": 2,
+        "category": "Performance",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
-      "rootCause": "Matter 표준 지원이 기기/펌웨어별로 파편화되어 있고, 타 브랜드 기기와의 인증서/ 드라이버 호환성 검증이 SmartThings 릴리즈 주기와 어긋남.",
-      "improvementIdea": "Matter 인증 기기에 대한 호환성 매트릭스를 앱 내에서 공개하고, 주요 서드파티 브랜드와의 통합 테스트를 릴리즈 전 QA 파이프라인에 상시 포함.",
+      "symptomSummary": {
+        "reviewCount": 670,
+        "symptoms": [
+          {
+            "label": "느림",
+            "count": 236,
+            "share": 35
+          },
+          {
+            "label": "로딩이 끝나지 않음",
+            "count": 228,
+            "share": 34
+          },
+          {
+            "label": "버그·오작동",
+            "count": 128,
+            "share": 19
+          }
+        ],
+        "conditions": [
+          {
+            "label": "앱 업데이트",
+            "count": 123,
+            "share": 18
+          },
+          {
+            "label": "TV",
+            "count": 75,
+            "share": 11
+          },
+          {
+            "label": "로그인·계정",
+            "count": 45,
+            "share": 7
+          }
+        ],
+        "example": {
+          "label": "느림",
+          "item": {
+            "id": "play_en_acf0d5d9-38be-4404-8450-870a6f1832a9",
+            "source": "play",
+            "author": "Thomas “Gnolley” Knowles",
+            "title": "",
+            "text": "it's slow and they're constantly pushing updates that break the remote. just leave the damn thing alone",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-20T08:03:47.388Z",
+            "rating": 2,
+            "category": "Performance",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
       "rank": 2
     },
-    "urgentShare": 40,
-    "urgentGapToSecond": 83,
+    "urgentShare": 33,
+    "urgentGapToSecond": 68,
     "churnHits": [
+      {
+        "item": {
+          "id": "play_en_34aed2d0-6c6b-44af-b932-19d36541b7b0",
+          "source": "play",
+          "author": "Ryan Grange",
+          "title": "",
+          "text": "I shouldn't have to sign in to control something on my own network. Allowing unwanted notifications should never be a requirement for basic TV control. Do better, Samsung. I'll just go buy a generic universal remote and uninstall this app.",
+          "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+          "date": "2026-12-20T20:37:57.860Z",
+          "rating": 1,
+          "category": "Notification & Alert",
+          "sentiment": "negative",
+          "pain": true,
+          "occurrences": 1
+        }
+      },
       {
         "item": {
           "id": "other_forum_home_assistant_3959547",
@@ -933,24 +1937,39 @@
           "sentiment": "negative",
           "pain": true,
           "occurrences": 1
-        },
-        "matched": "switching to"
+        }
       },
       {
         "item": {
-          "id": "smartthings_community_1470808",
-          "source": "smartthings_community",
-          "author": "wags1",
-          "title": "[Edge] Twinkly Smart LED (LAN) SmartThings Edge Driver",
-          "text": "[Edge] Twinkly Smart LED (LAN) SmartThings Edge Driver\nThanks for this! First time I added it for some reason my Twinkly device was found and connected but kept dropping offline. I uninstalled the device and driver and started from scratch and now it seems to be working well. Not sure what the issue was. Maybe just a temporar...",
-          "url": "https://community.smartthings.com/t/edge-twinkly-smart-led-lan-smartthings-edge-driver/314471/2",
-          "date": "2026-12-06T14:32:12.069Z",
+          "id": "play_en_b6d4fcae-45a7-46e9-8df0-201462c398b4",
+          "source": "play",
+          "author": "Sonny Black",
+          "title": "",
+          "text": "used to work, not anymore. all my devices quit connecting or not found now. oh well, using the devices native app now. Sad, it will not connect to any of my Samsung TVs anymore. I guess thats a good thing, using Apple TV4k device to control them. Yes, you can uninstall this app from your phone.(Android not sure about Apple IOS)",
+          "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+          "date": "2026-11-16T14:36:46.743Z",
+          "rating": 1,
           "category": "Connectivity & Reliability",
           "sentiment": "negative",
           "pain": true,
           "occurrences": 1
-        },
-        "matched": "uninstall"
+        }
+      },
+      {
+        "item": {
+          "id": "appstore_gb_14763265439",
+          "source": "appstore",
+          "author": "daniel sultman",
+          "title": "daniel sultman",
+          "text": "daniel sultman\ni bought a tv 30 days ago not happy i can download alexa in to my samsung led 43” tv try to call for help they could help me all of them tried over the phone and access to my tv as well but not been able to download alexa i will recommend not to buy this tv they are useless i am going to return the tv on monday i will demand my refund",
+          "url": "https://apps.apple.com/gb/app/id1222822904",
+          "date": "2026-11-07T21:01:21.000Z",
+          "rating": 1,
+          "category": "Multi-brand Integration",
+          "sentiment": "negative",
+          "pain": true,
+          "occurrences": 1
+        }
       },
       {
         "item": {
@@ -965,25 +1984,56 @@
           "sentiment": "negative",
           "pain": true,
           "occurrences": 1
-        },
-        "matched": "switching to"
-      },
+        }
+      }
+    ],
+    "churnCount": 14,
+    "churnTopCategory": null,
+    "competitorHits": [
       {
         "item": {
-          "id": "play_en_13fc6d52-fe3f-4c85-8bac-8831c33cd11a",
-          "source": "play",
-          "author": "Google User",
-          "title": "",
-          "text": "absolutely horrendous, it is offline or unavailable more than it is. you have to keep uninstalling it and reinstalling your ring cameras, it keeps saying it's preparing try again later, I finally uninstalled it, just absolutely awful",
-          "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-          "date": "2026-10-21T14:07:43.905Z",
-          "rating": 1,
+          "id": "other_forum_home_assistant_3959547",
+          "source": "other_forum_home_assistant",
+          "author": "scutzi128",
+          "title": "Smartthings must be destroyed",
+          "text": "Smartthings must be destroyed\nI will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switching to Hubitat for my zigbee / zwave needs.",
+          "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123",
+          "date": "2026-12-17T16:16:33.160Z",
           "category": "Connectivity & Reliability",
           "sentiment": "negative",
           "pain": true,
           "occurrences": 1
-        },
-        "matched": "uninstall"
+        }
+      },
+      {
+        "item": {
+          "id": "smartthings_community_1466116",
+          "source": "smartthings_community",
+          "author": "Rafael_M",
+          "title": "EP SmartApp replacement for Shabbat-and-Holiday-Modes!",
+          "text": "EP SmartApp replacement for Shabbat-and-Holiday-Modes!\nYes, I haven't fully looked into the details, but it looks like Samsung is shutting down all PATs, which will naturally cause this to fail. It's very disappointing, and it's making me consider switching to Home Assistant. But if my laziness wins, I do have a plan in the works to vibe-code an edge...",
+          "url": "https://community.smartthings.com/t/ep-smartapp-replacement-for-shabbat-and-holiday-modes/255274/73",
+          "date": "2026-11-06T04:51:11.176Z",
+          "category": "Automation & Routine",
+          "sentiment": "negative",
+          "pain": true,
+          "occurrences": 1
+        }
+      },
+      {
+        "item": {
+          "id": "other_forum_home_assistant_3917479",
+          "source": "other_forum_home_assistant",
+          "author": "PCO",
+          "title": "Ultraloq Bolt Z-Wave codes only lock, won't unlock",
+          "text": "Ultraloq Bolt Z-Wave codes only lock, won't unlock\nI had the same problem last summer when I migrated my Ultraloq Bolt Z-Wave lock from SmartThings to Home Assistant. Gemini told me to use the following Yaml code under Settings &gt; Tools &gt; Actions &gt; Yaml Code for each lock code I needed to add and...",
+          "url": "https://community.home-assistant.io/t/ultraloq-bolt-z-wave-codes-only-lock-wont-unlock/1029674/2",
+          "date": "2026-10-21T04:58:31.838Z",
+          "category": "AI / Voice",
+          "sentiment": "negative",
+          "pain": true,
+          "occurrences": 1
+        }
       },
       {
         "item": {
@@ -999,164 +2049,20 @@
           "sentiment": "negative",
           "pain": true,
           "occurrences": 1
-        },
-        "matched": "switching to"
+        }
       }
     ],
-    "churnTopCategory": "Connectivity & Reliability",
-    "competitorHits": [
-      {
-        "item": {
-          "id": "play_en_0db7f95e-2247-4fd8-ba37-72fbe557c805",
-          "source": "play",
-          "author": "Gabriel Lausen",
-          "title": "",
-          "text": "Garbage app from a greedy company. I have many Samsung appliances and devices in my house. I've had all connected to my local Home Assistant set up for almost 2 years with no issue. As of Dec 15, Samsung has decided that if I choose not to use cloud providers for home control, Google Home, Alexa, Apple, then i must pay a monthly fee to use my devices in an automated home. I have purchased my last Samsung device and will now work on selling the garbage I have.",
-          "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-          "date": "2026-12-21T05:56:47.404Z",
-          "rating": 1,
-          "category": "Multi-brand Integration",
-          "sentiment": "negative",
-          "pain": true,
-          "occurrences": 1
-        },
-        "matched": "home assistant"
-      },
-      {
-        "item": {
-          "id": "appstore_us_14929839638",
-          "source": "appstore",
-          "author": "Expat133",
-          "title": "Paywall for API is theft",
-          "text": "Paywall for API is theft\nJust bought all new Samsung appliances for my home specifically to use with home assistant automations and now they want $4.99 per month. I plan to return 3 ACs, dishwasher, washer dryer and Refrigerator; and then file consumer complaints",
-          "url": "https://apps.apple.com/us/app/id1222822904",
-          "date": "2026-12-18T20:10:50.000Z",
-          "rating": 1,
-          "category": "Automation & Routine",
-          "sentiment": "negative",
-          "pain": true,
-          "occurrences": 1
-        },
-        "matched": "home assistant"
-      },
-      {
-        "item": {
-          "id": "other_forum_home_assistant_3959547",
-          "source": "other_forum_home_assistant",
-          "author": "scutzi128",
-          "title": "Smartthings must be destroyed",
-          "text": "Smartthings must be destroyed\nI will never ever buy anything Samsung again after this and my horrible experience with the icemaker in my fridge. What a horrible company. Doing what I should have done awhile ago and switching to Hubitat for my zigbee / zwave needs.",
-          "url": "https://community.home-assistant.io/t/smartthings-must-be-destroyed/1015128/123",
-          "date": "2026-12-17T16:16:33.160Z",
-          "category": "Connectivity & Reliability",
-          "sentiment": "negative",
-          "pain": true,
-          "occurrences": 1
-        },
-        "matched": "hubitat"
-      },
-      {
-        "item": {
-          "id": "smartthings_community_1471197",
-          "source": "smartthings_community",
-          "author": "Peter-M",
-          "title": "Changes to the SmartThings integration for Home Assistant: what’s happening and what you need to do",
-          "text": "Changes to the SmartThings integration for Home Assistant: what’s happening and what you need to do\nNo way to run the ST hub for Zigbee - Matter/Thread does work. Given how much better my assorted Zigbee devices work in Zigbee2MQTT than they did in ST, you won't look back.",
-          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942/73",
-          "date": "2026-12-13T20:40:42.971Z",
-          "category": "Multi-brand Integration",
-          "sentiment": "negative",
-          "pain": true,
-          "occurrences": 1
-        },
-        "matched": "home assistant"
-      },
-      {
-        "item": {
-          "id": "smartthings_community_1471099",
-          "source": "smartthings_community",
-          "author": "Andreas_Roedl",
-          "title": "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way",
-          "text": "Aqara G350 and SmartThings: Matter Cameras Have Come a Long Way\nOf course you can do that (with my driver)! You can set waypoints (presets) in the camera view and use them in routines. Screenshot_20261211_223514_SmartThings Screenshot_20261211_223752_SmartThings No need for SharpTools - another cloud dependency… Here is the GitHub issue that I have created tw...",
-          "url": "https://community.smartthings.com/t/aqara-g350-and-smartthings-matter-cameras-have-come-a-long-way/310676/25",
-          "date": "2026-12-11T21:39:05.397Z",
-          "category": "Automation & Routine",
-          "sentiment": "negative",
-          "pain": true,
-          "occurrences": 1
-        },
-        "matched": "aqara"
-      }
-    ],
-    "mentionedCompetitors": [
-      "Home Assistant",
-      "Hubitat",
-      "Aqara"
-    ],
-    "competitorTopCategory": "Multi-brand Integration",
+    "competitorLossCount": 4,
+    "competitorMentionCount": 47,
     "nextReleasePriority": [
       {
-        "category": "Energy Management",
-        "totalFrequency": 10,
-        "recentCount": 8,
-        "priorCount": 2,
-        "growth": 1100,
-        "growthLabel": "+1100%",
-        "last6moCount": 10,
-        "prev6moCount": 0,
-        "representative": {
-          "id": "smartthings_community_1470887",
-          "source": "smartthings_community",
-          "author": "Huib_o",
-          "title": "Grillplats driver changed after update?",
-          "text": "Grillplats driver changed after update?\n...information via Sharptools about its power consumption, so I went to the Smartthings app. There Grillplats gave this \"driver changed\" etc and was on Matter Switch but only showing on/off. switch. Maybe small bug and went back to (Mocelet?) Matter Playground. Now I saw also Current and Voltage info, which...",
-          "url": "https://community.smartthings.com/t/grillplats-driver-changed-after-update/314507/1",
-          "date": "2026-12-08T06:10:11.797Z",
-          "category": "Energy Management",
-          "sentiment": "negative",
-          "pain": true,
-          "occurrences": 1
-        },
-        "rootCause": "SmartThings Energy의 상세 에너지 데이터가 삼성 자체 기기 위주로만 제공되어 서드파티 기기(스마트 플러그 등)는 연동은 되어도 에너지 모니터링 항목이 누락되거나 Energy 화면에 기기 자체가 표시되지 않는 경우가 있음.",
-        "improvementIdea": "Matter/서드파티 에너지 리포팅 표준(예: Matter Electrical Energy Measurement 클러스터) 지원 기기 목록을 앱 내에 명시하고, 연동은 되지만 에너지 데이터가 없는 기기는 그 사유를 명확히 안내. AI Energy Mode 추천의 절감 효과를 실측 데이터로 검증해 신뢰도 제고.",
-        "rank": 8
-      },
-      {
-        "category": "AI / Voice",
-        "totalFrequency": 9,
-        "recentCount": 6,
-        "priorCount": 3,
-        "growth": 500.0000000000001,
-        "growthLabel": "+500%",
-        "last6moCount": 9,
-        "prev6moCount": 0,
-        "representative": {
-          "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
-          "source": "play",
-          "author": "Mat Q",
-          "title": "",
-          "text": "I used to be able to ask Bixby for random facts or something requires the Internet. I'm not sure if I changed settings but now it says \"I can't help you with that one.\" Edit: even more frustrated with Bixby. the same commands I always use aren't being understood.",
-          "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-          "date": "2026-11-26T09:55:22.185Z",
-          "rating": 1,
-          "category": "AI / Voice",
-          "sentiment": "negative",
-          "pain": true,
-          "occurrences": 1
-        },
-        "rootCause": "AI/음성 기능이 특정 지역·기기에서만 제공되어 기대와 실제 지원 범위 간 괴리가 크고, Bixby 등 음성 인식 정확도가 낮아 명령 실패가 반복됨.",
-        "improvementIdea": "AI/음성 기능의 지원 범위를 앱 내에서 명확히 안내, 음성 명령 실패 시 대체 텍스트 명령 제공, 사용자 피드백 기반 인식률 개선 루프 구축.",
-        "rank": 9
-      },
-      {
         "category": "UX/UI",
-        "totalFrequency": 53,
-        "recentCount": 34,
-        "priorCount": 19,
-        "growth": 436.842105263158,
-        "growthLabel": "+437%",
-        "last6moCount": 47,
-        "prev6moCount": 6,
+        "totalFrequency": 365,
+        "recentCount": 199,
+        "priorCount": 166,
+        "growth": 36.8053465779804,
+        "growthLabel": "+37%",
+        "trend": "up",
         "representative": {
           "id": "play_en_ab93c790-8bed-4705-a3bd-7478e7a531ed",
           "source": "play",
@@ -1171,18 +2077,70 @@
           "pain": true,
           "occurrences": 1
         },
-        "rootCause": "기능이 누적되며 정보 구조(IA)가 복잡해졌고, 기기 관리·자동화·모니터링 기능이 하나의 화면 계층에 혼재되어 사용자가 원하는 기능을 찾기 어려움.",
-        "improvementIdea": "사용 빈도 기반 홈 화면 재구성, 핵심 태스크(기기 추가/루틴 생성/상태 확인) 중심의 단순화된 네비게이션 도입, 정기적 사용성 테스트 기반 반복 개선.",
-        "rank": 6
+        "symptomSummary": {
+          "reviewCount": 351,
+          "symptoms": [
+            {
+              "label": "화면·디자인 언급",
+              "count": 148,
+              "share": 42
+            },
+            {
+              "label": "사용이 어렵거나 복잡함",
+              "count": 136,
+              "share": 39
+            },
+            {
+              "label": "찾기·이동 어려움",
+              "count": 49,
+              "share": 14
+            }
+          ],
+          "conditions": [
+            {
+              "label": "앱 업데이트",
+              "count": 79,
+              "share": 23
+            },
+            {
+              "label": "TV",
+              "count": 55,
+              "share": 16
+            },
+            {
+              "label": "세탁기·건조기",
+              "count": 18,
+              "share": 5
+            }
+          ],
+          "example": {
+            "label": "화면·디자인 언급",
+            "item": {
+              "id": "play_en_5972c809-3476-4e95-9002-9292c0e30f7b",
+              "source": "play",
+              "author": "Aqqalu Larsen",
+              "title": "",
+              "text": "UI means USER INTERFACE, predictive BS is not FOR THE USER CONTROL",
+              "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+              "date": "2026-12-18T14:23:19.660Z",
+              "rating": 1,
+              "category": "UX/UI",
+              "sentiment": "negative",
+              "pain": true,
+              "occurrences": 1
+            }
+          }
+        },
+        "rank": 3
       }
     ],
-    "totalPainItems": 836
+    "totalPainItems": 2772
   },
   "executiveSummary": [
-    "최근 12개월간 SmartThings 앱 관련 부정 VOC 836건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 147건(+131%)으로 나타났다.",
-    "\"Multi-brand Integration\" 역시 상위 Pain Point로, 사용자 경험 저하가 지속되고 있어 함께 우선 대응이 필요하다.",
-    "일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(5건)하여 이탈 위험 신호가 관측된다.",
-    "Home Assistant, Hubitat, Aqara 등 경쟁/대체 플랫폼 대비 열위가 언급된 VOC가 5건 확인되어 경쟁력 저하 신호로 관리가 필요하다.",
-    "차기 릴리즈에서는 Energy Management, AI / Voice, UX/UI 항목을 우선 검토 대상으로 제안한다."
+    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2772건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 397건(수집량 보정 증감률 -12%, 뚜렷한 변화 아님)으로 나타났다.",
+    "2위는 \"Performance\"로 12개월 누적 733건, 최근 3개월 329건(수집량 보정 증감률 +4%, 뚜렷한 변화 아님)이다.",
+    "일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(14건)하여 이탈 위험 신호가 관측된다.",
+    "경쟁/대체 플랫폼이 언급된 부정 VOC는 47건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.",
+    "차기 릴리즈에서는 수집량을 보정해도 증가가 뚜렷한 UX/UI 항목을 우선 검토 대상으로 제안한다."
   ]
 }
