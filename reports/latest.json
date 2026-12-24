@@ -1,17 +1,17 @@
 {
   "sourceCounts": {
-    "smartthings_community": 1617,
+    "smartthings_community": 1624,
+    "play": 7515,
     "other_forum_home_assistant": 292,
-    "play": 7476,
-    "appstore": 3085
+    "appstore": 3088
   },
   "limitations": {
     "forumCount": 597,
-    "uncategorizedCount": 3256,
+    "uncategorizedCount": 3270,
     "uncoveredTopics": [
       {
         "label": "로그인·계정",
-        "count": 275
+        "count": 277
       },
       {
         "label": "광고·리뷰 요청",
@@ -19,46 +19,46 @@
       },
       {
         "label": "API 유료화·구독",
-        "count": 98
+        "count": 99
       }
     ],
-    "recentMonthlyVolume": 1977,
-    "priorMonthlyVolume": 713
+    "recentMonthlyVolume": 1983,
+    "priorMonthlyVolume": 717
   },
-  "generatedAt": "2026-12-24T02:50:45.445Z",
-  "windowStart": "2025-12-24T02:50:45.445Z",
-  "recentStart": "2026-09-24T02:50:45.445Z",
-  "totalPainItems": 2772,
-  "totalRawItems": 12470,
+  "generatedAt": "2026-12-24T23:27:03.558Z",
+  "windowStart": "2025-12-24T23:27:03.558Z",
+  "recentStart": "2026-09-24T23:27:03.558Z",
+  "totalPainItems": 2776,
+  "totalRawItems": 12519,
   "top10": [
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 903,
-      "recentCount": 397,
-      "priorCount": 506,
-      "growth": -11.615536805882599,
+      "totalFrequency": 905,
+      "recentCount": 396,
+      "priorCount": 509,
+      "growth": -12.306494351682906,
       "growthLabel": "-12%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_f3de5933-4f0b-43ed-b833-a85b46e15c37",
+        "id": "play_en_ad04c411-f4cd-41f7-b0ef-39e58f48045b",
         "source": "play",
-        "author": "wes proud",
+        "author": "Susan Shuman",
         "title": "",
-        "text": "Constantly disconnects the TV lights so they don't work",
+        "text": "Could not connect to my 2 new smart TVs.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-22T08:55:14.660Z",
-        "rating": 2,
+        "date": "2026-12-23T04:06:23.109Z",
+        "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 600,
+        "reviewCount": 601,
         "symptoms": [
           {
             "label": "연결되지 않음",
-            "count": 208,
+            "count": 209,
             "share": 35
           },
           {
@@ -75,7 +75,7 @@
         "conditions": [
           {
             "label": "TV",
-            "count": 181,
+            "count": 182,
             "share": 30
           },
           {
@@ -114,7 +114,7 @@
       "totalFrequency": 733,
       "recentCount": 329,
       "priorCount": 404,
-      "growth": 3.585380725952314,
+      "growth": 3.9090126245470147,
       "growthLabel": "+4%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
@@ -189,20 +189,20 @@
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 365,
-      "recentCount": 199,
+      "totalFrequency": 367,
+      "recentCount": 201,
       "priorCount": 166,
-      "growth": 36.8053465779804,
-      "growthLabel": "+37%",
+      "growth": 38.60908726123271,
+      "growthLabel": "+39%",
       "trend": "up",
       "representative": {
-        "id": "play_en_ab93c790-8bed-4705-a3bd-7478e7a531ed",
+        "id": "play_en_3cc19141-3ef7-45b8-a9d0-0df7cfa19462",
         "source": "play",
-        "author": "Cemlyn Price",
+        "author": "Sarkar Utra",
         "title": "",
-        "text": "Clunky and barely useable, I've had to download it purely because Samsung removed the API access for a product I've already paid for. I won't be buying any more Samsung products if they're just going to ask to pay a subscription for features",
+        "text": "this a wrost app i ever seen. this app can't find my samsung smart tv",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-19T08:24:47.753Z",
+        "date": "2026-12-23T17:26:24.464Z",
         "rating": 1,
         "category": "UX/UI",
         "sentiment": "negative",
@@ -210,7 +210,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 351,
+        "reviewCount": 353,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
@@ -219,12 +219,12 @@
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 136,
+            "count": 137,
             "share": 39
           },
           {
             "label": "찾기·이동 어려움",
-            "count": 49,
+            "count": 50,
             "share": 14
           }
         ],
@@ -232,11 +232,11 @@
           {
             "label": "앱 업데이트",
             "count": 79,
-            "share": 23
+            "share": 22
           },
           {
             "label": "TV",
-            "count": 55,
+            "count": 56,
             "share": 16
           },
           {
@@ -268,10 +268,10 @@
     {
       "category": "Device Onboarding",
       "totalFrequency": 162,
-      "recentCount": 75,
-      "priorCount": 87,
-      "growth": -4.481595277697914,
-      "growthLabel": "-4%, 뚜렷한 변화 아님",
+      "recentCount": 74,
+      "priorCount": 88,
+      "growth": -6.250380677606504,
+      "growthLabel": "-6%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_e0c7d5ba-8a2c-4288-811a-6f33ae0c5b96",
@@ -348,7 +348,7 @@
       "totalFrequency": 158,
       "recentCount": 59,
       "priorCount": 99,
-      "growth": -26.754485575400977,
+      "growth": -26.576216185741607,
       "growthLabel": "-27%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
@@ -423,20 +423,20 @@
     },
     {
       "category": "Security & Privacy",
-      "totalFrequency": 138,
-      "recentCount": 68,
+      "totalFrequency": 139,
+      "recentCount": 69,
       "priorCount": 70,
-      "growth": 6.243958363945845,
-      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "growth": 8.16588922313608,
+      "growthLabel": "+8%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_ac69a308-d9df-4685-816f-ab90bdf998ea",
+        "id": "play_en_35461c9b-0bf7-48ef-ad3a-1127306f8c61",
         "source": "play",
-        "author": "Alo Treial",
+        "author": "anthony smith",
         "title": "",
-        "text": "so f....g annoying to use. wants so many permissions Ms. constantly offers you features and things you don't need. I just want to control my tv. I don't want all the bells and whistles. logging in and out and deleting the account is annoying as f... overall very frustrating Ng experience to set up",
+        "text": "I have to give tracking permissions I don't want to for the thing to work.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-22T20:42:38.284Z",
+        "date": "2026-12-23T11:10:27.230Z",
         "rating": 1,
         "category": "Security & Privacy",
         "sentiment": "negative",
@@ -444,7 +444,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 137,
+        "reviewCount": 138,
         "symptoms": [
           {
             "label": "개인정보 수집",
@@ -453,20 +453,20 @@
           },
           {
             "label": "과도한 권한 요구",
-            "count": 53,
+            "count": 54,
             "share": 39
           },
           {
             "label": "추적·감시 우려",
-            "count": 44,
-            "share": 32
+            "count": 45,
+            "share": 33
           }
         ],
         "conditions": [
           {
             "label": "TV",
             "count": 24,
-            "share": 18
+            "share": 17
           },
           {
             "label": "앱 업데이트",
@@ -502,10 +502,10 @@
     {
       "category": "Multi-brand Integration",
       "totalFrequency": 137,
-      "recentCount": 76,
-      "priorCount": 61,
-      "growth": 23.209275651374274,
-      "growthLabel": "+23%, 뚜렷한 변화 아님",
+      "recentCount": 75,
+      "priorCount": 62,
+      "growth": 19.660783453768317,
+      "growthLabel": "+20%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_b6853624-db06-4402-bb62-e6e3ebfd15a0",
@@ -579,11 +579,11 @@
     },
     {
       "category": "Automation & Routine",
-      "totalFrequency": 134,
+      "totalFrequency": 133,
       "recentCount": 69,
-      "priorCount": 65,
-      "growth": 11.578553055356888,
-      "growthLabel": "+12%, 뚜렷한 변화 아님",
+      "priorCount": 64,
+      "growth": 13.583105321827404,
+      "growthLabel": "+14%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_a156ad52-2c2c-414b-b9d6-166b9182aa2a",
@@ -655,8 +655,8 @@
       "totalFrequency": 20,
       "recentCount": 13,
       "priorCount": 7,
-      "growth": 90.87326778623542,
-      "growthLabel": "+91%, 뚜렷한 변화 아님",
+      "growth": 91.77687785048757,
+      "growthLabel": "+92%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
@@ -733,8 +733,8 @@
       "totalFrequency": 19,
       "recentCount": 10,
       "priorCount": 9,
-      "growth": 45.37209821164261,
-      "growthLabel": "+45%, 뚜렷한 변화 아님",
+      "growth": 45.70874734354804,
+      "growthLabel": "+46%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -808,8 +808,8 @@
       "totalFrequency": 19,
       "recentCount": 10,
       "priorCount": 9,
-      "growth": 45.37209821164261,
-      "growthLabel": "+45%, 뚜렷한 변화 아님",
+      "growth": 45.70874734354804,
+      "growthLabel": "+46%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -880,20 +880,20 @@
   "rising": [
     {
       "category": "UX/UI",
-      "totalFrequency": 365,
-      "recentCount": 199,
+      "totalFrequency": 367,
+      "recentCount": 201,
       "priorCount": 166,
-      "growth": 36.8053465779804,
-      "growthLabel": "+37%",
+      "growth": 38.60908726123271,
+      "growthLabel": "+39%",
       "trend": "up",
       "representative": {
-        "id": "play_en_ab93c790-8bed-4705-a3bd-7478e7a531ed",
+        "id": "play_en_3cc19141-3ef7-45b8-a9d0-0df7cfa19462",
         "source": "play",
-        "author": "Cemlyn Price",
+        "author": "Sarkar Utra",
         "title": "",
-        "text": "Clunky and barely useable, I've had to download it purely because Samsung removed the API access for a product I've already paid for. I won't be buying any more Samsung products if they're just going to ask to pay a subscription for features",
+        "text": "this a wrost app i ever seen. this app can't find my samsung smart tv",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-19T08:24:47.753Z",
+        "date": "2026-12-23T17:26:24.464Z",
         "rating": 1,
         "category": "UX/UI",
         "sentiment": "negative",
@@ -901,7 +901,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 351,
+        "reviewCount": 353,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
@@ -910,12 +910,12 @@
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 136,
+            "count": 137,
             "share": 39
           },
           {
             "label": "찾기·이동 어려움",
-            "count": 49,
+            "count": 50,
             "share": 14
           }
         ],
@@ -923,11 +923,11 @@
           {
             "label": "앱 업데이트",
             "count": 79,
-            "share": 23
+            "share": 22
           },
           {
             "label": "TV",
-            "count": 55,
+            "count": 56,
             "share": 16
           },
           {
@@ -961,10 +961,10 @@
     {
       "category": "Device Onboarding",
       "totalFrequency": 162,
-      "recentCount": 75,
-      "priorCount": 87,
-      "growth": -4.481595277697914,
-      "growthLabel": "-4%, 뚜렷한 변화 아님",
+      "recentCount": 74,
+      "priorCount": 88,
+      "growth": -6.250380677606504,
+      "growthLabel": "-6%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_e0c7d5ba-8a2c-4288-811a-6f33ae0c5b96",
@@ -1037,32 +1037,32 @@
     },
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 903,
-      "recentCount": 397,
-      "priorCount": 506,
-      "growth": -11.615536805882599,
+      "totalFrequency": 905,
+      "recentCount": 396,
+      "priorCount": 509,
+      "growth": -12.306494351682906,
       "growthLabel": "-12%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_f3de5933-4f0b-43ed-b833-a85b46e15c37",
+        "id": "play_en_ad04c411-f4cd-41f7-b0ef-39e58f48045b",
         "source": "play",
-        "author": "wes proud",
+        "author": "Susan Shuman",
         "title": "",
-        "text": "Constantly disconnects the TV lights so they don't work",
+        "text": "Could not connect to my 2 new smart TVs.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-22T08:55:14.660Z",
-        "rating": 2,
+        "date": "2026-12-23T04:06:23.109Z",
+        "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 600,
+        "reviewCount": 601,
         "symptoms": [
           {
             "label": "연결되지 않음",
-            "count": 208,
+            "count": 209,
             "share": 35
           },
           {
@@ -1079,7 +1079,7 @@
         "conditions": [
           {
             "label": "TV",
-            "count": 181,
+            "count": 182,
             "share": 30
           },
           {
@@ -1114,11 +1114,11 @@
     },
     {
       "category": "Automation & Routine",
-      "totalFrequency": 134,
+      "totalFrequency": 133,
       "recentCount": 69,
-      "priorCount": 65,
-      "growth": 11.578553055356888,
-      "growthLabel": "+12%, 뚜렷한 변화 아님",
+      "priorCount": 64,
+      "growth": 13.583105321827404,
+      "growthLabel": "+14%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_a156ad52-2c2c-414b-b9d6-166b9182aa2a",
@@ -1186,20 +1186,20 @@
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 365,
-      "recentCount": 199,
+      "totalFrequency": 367,
+      "recentCount": 201,
       "priorCount": 166,
-      "growth": 36.8053465779804,
-      "growthLabel": "+37%",
+      "growth": 38.60908726123271,
+      "growthLabel": "+39%",
       "trend": "up",
       "representative": {
-        "id": "play_en_ab93c790-8bed-4705-a3bd-7478e7a531ed",
+        "id": "play_en_3cc19141-3ef7-45b8-a9d0-0df7cfa19462",
         "source": "play",
-        "author": "Cemlyn Price",
+        "author": "Sarkar Utra",
         "title": "",
-        "text": "Clunky and barely useable, I've had to download it purely because Samsung removed the API access for a product I've already paid for. I won't be buying any more Samsung products if they're just going to ask to pay a subscription for features",
+        "text": "this a wrost app i ever seen. this app can't find my samsung smart tv",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-19T08:24:47.753Z",
+        "date": "2026-12-23T17:26:24.464Z",
         "rating": 1,
         "category": "UX/UI",
         "sentiment": "negative",
@@ -1207,7 +1207,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 351,
+        "reviewCount": 353,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
@@ -1216,12 +1216,12 @@
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 136,
+            "count": 137,
             "share": 39
           },
           {
             "label": "찾기·이동 어려움",
-            "count": 49,
+            "count": 50,
             "share": 14
           }
         ],
@@ -1229,11 +1229,11 @@
           {
             "label": "앱 업데이트",
             "count": 79,
-            "share": 23
+            "share": 22
           },
           {
             "label": "TV",
-            "count": 55,
+            "count": 56,
             "share": 16
           },
           {
@@ -1264,10 +1264,10 @@
     {
       "category": "Multi-brand Integration",
       "totalFrequency": 137,
-      "recentCount": 76,
-      "priorCount": 61,
-      "growth": 23.209275651374274,
-      "growthLabel": "+23%, 뚜렷한 변화 아님",
+      "recentCount": 75,
+      "priorCount": 62,
+      "growth": 19.660783453768317,
+      "growthLabel": "+20%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_b6853624-db06-4402-bb62-e6e3ebfd15a0",
@@ -1343,7 +1343,7 @@
       "totalFrequency": 158,
       "recentCount": 59,
       "priorCount": 99,
-      "growth": -26.754485575400977,
+      "growth": -26.576216185741607,
       "growthLabel": "-27%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
@@ -1420,7 +1420,7 @@
       "totalFrequency": 733,
       "recentCount": 329,
       "priorCount": 404,
-      "growth": 3.585380725952314,
+      "growth": 3.9090126245470147,
       "growthLabel": "+4%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
@@ -1497,8 +1497,8 @@
       "totalFrequency": 20,
       "recentCount": 13,
       "priorCount": 7,
-      "growth": 90.87326778623542,
-      "growthLabel": "+91%, 뚜렷한 변화 아님",
+      "growth": 91.77687785048757,
+      "growthLabel": "+92%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
@@ -1571,20 +1571,20 @@
     },
     {
       "category": "Security & Privacy",
-      "totalFrequency": 138,
-      "recentCount": 68,
+      "totalFrequency": 139,
+      "recentCount": 69,
       "priorCount": 70,
-      "growth": 6.243958363945845,
-      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "growth": 8.16588922313608,
+      "growthLabel": "+8%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_ac69a308-d9df-4685-816f-ab90bdf998ea",
+        "id": "play_en_35461c9b-0bf7-48ef-ad3a-1127306f8c61",
         "source": "play",
-        "author": "Alo Treial",
+        "author": "anthony smith",
         "title": "",
-        "text": "so f....g annoying to use. wants so many permissions Ms. constantly offers you features and things you don't need. I just want to control my tv. I don't want all the bells and whistles. logging in and out and deleting the account is annoying as f... overall very frustrating Ng experience to set up",
+        "text": "I have to give tracking permissions I don't want to for the thing to work.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-22T20:42:38.284Z",
+        "date": "2026-12-23T11:10:27.230Z",
         "rating": 1,
         "category": "Security & Privacy",
         "sentiment": "negative",
@@ -1592,7 +1592,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 137,
+        "reviewCount": 138,
         "symptoms": [
           {
             "label": "개인정보 수집",
@@ -1601,20 +1601,20 @@
           },
           {
             "label": "과도한 권한 요구",
-            "count": 53,
+            "count": 54,
             "share": 39
           },
           {
             "label": "추적·감시 우려",
-            "count": 44,
-            "share": 32
+            "count": 45,
+            "share": 33
           }
         ],
         "conditions": [
           {
             "label": "TV",
             "count": 24,
-            "share": 18
+            "share": 17
           },
           {
             "label": "앱 업데이트",
@@ -1651,7 +1651,7 @@
       "totalFrequency": 3,
       "recentCount": 2,
       "priorCount": 1,
-      "growth": 94.08866995073895,
+      "growth": 93.87254901960785,
       "growthLabel": "+94%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
@@ -1680,8 +1680,8 @@
       "totalFrequency": 19,
       "recentCount": 10,
       "priorCount": 9,
-      "growth": 45.37209821164261,
-      "growthLabel": "+45%, 뚜렷한 변화 아님",
+      "growth": 45.70874734354804,
+      "growthLabel": "+46%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -1751,32 +1751,32 @@
   "insights": {
     "mostUrgent": {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 903,
-      "recentCount": 397,
-      "priorCount": 506,
-      "growth": -11.615536805882599,
+      "totalFrequency": 905,
+      "recentCount": 396,
+      "priorCount": 509,
+      "growth": -12.306494351682906,
       "growthLabel": "-12%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_f3de5933-4f0b-43ed-b833-a85b46e15c37",
+        "id": "play_en_ad04c411-f4cd-41f7-b0ef-39e58f48045b",
         "source": "play",
-        "author": "wes proud",
+        "author": "Susan Shuman",
         "title": "",
-        "text": "Constantly disconnects the TV lights so they don't work",
+        "text": "Could not connect to my 2 new smart TVs.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-22T08:55:14.660Z",
-        "rating": 2,
+        "date": "2026-12-23T04:06:23.109Z",
+        "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 600,
+        "reviewCount": 601,
         "symptoms": [
           {
             "label": "연결되지 않음",
-            "count": 208,
+            "count": 209,
             "share": 35
           },
           {
@@ -1793,7 +1793,7 @@
         "conditions": [
           {
             "label": "TV",
-            "count": 181,
+            "count": 182,
             "share": 30
           },
           {
@@ -1832,7 +1832,7 @@
       "totalFrequency": 733,
       "recentCount": 329,
       "priorCount": 404,
-      "growth": 3.585380725952314,
+      "growth": 3.9090126245470147,
       "growthLabel": "+4%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
@@ -1906,7 +1906,7 @@
       "rank": 2
     },
     "urgentShare": 33,
-    "urgentGapToSecond": 68,
+    "urgentGapToSecond": 67,
     "churnHits": [
       {
         "item": {
@@ -2057,20 +2057,20 @@
     "nextReleasePriority": [
       {
         "category": "UX/UI",
-        "totalFrequency": 365,
-        "recentCount": 199,
+        "totalFrequency": 367,
+        "recentCount": 201,
         "priorCount": 166,
-        "growth": 36.8053465779804,
-        "growthLabel": "+37%",
+        "growth": 38.60908726123271,
+        "growthLabel": "+39%",
         "trend": "up",
         "representative": {
-          "id": "play_en_ab93c790-8bed-4705-a3bd-7478e7a531ed",
+          "id": "play_en_3cc19141-3ef7-45b8-a9d0-0df7cfa19462",
           "source": "play",
-          "author": "Cemlyn Price",
+          "author": "Sarkar Utra",
           "title": "",
-          "text": "Clunky and barely useable, I've had to download it purely because Samsung removed the API access for a product I've already paid for. I won't be buying any more Samsung products if they're just going to ask to pay a subscription for features",
+          "text": "this a wrost app i ever seen. this app can't find my samsung smart tv",
           "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-          "date": "2026-12-19T08:24:47.753Z",
+          "date": "2026-12-23T17:26:24.464Z",
           "rating": 1,
           "category": "UX/UI",
           "sentiment": "negative",
@@ -2078,7 +2078,7 @@
           "occurrences": 1
         },
         "symptomSummary": {
-          "reviewCount": 351,
+          "reviewCount": 353,
           "symptoms": [
             {
               "label": "화면·디자인 언급",
@@ -2087,12 +2087,12 @@
             },
             {
               "label": "사용이 어렵거나 복잡함",
-              "count": 136,
+              "count": 137,
               "share": 39
             },
             {
               "label": "찾기·이동 어려움",
-              "count": 49,
+              "count": 50,
               "share": 14
             }
           ],
@@ -2100,11 +2100,11 @@
             {
               "label": "앱 업데이트",
               "count": 79,
-              "share": 23
+              "share": 22
             },
             {
               "label": "TV",
-              "count": 55,
+              "count": 56,
               "share": 16
             },
             {
@@ -2134,10 +2134,10 @@
         "rank": 3
       }
     ],
-    "totalPainItems": 2772
+    "totalPainItems": 2776
   },
   "executiveSummary": [
-    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2772건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 397건(수집량 보정 증감률 -12%, 뚜렷한 변화 아님)으로 나타났다.",
+    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2776건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 396건(수집량 보정 증감률 -12%, 뚜렷한 변화 아님)으로 나타났다.",
     "2위는 \"Performance\"로 12개월 누적 733건, 최근 3개월 329건(수집량 보정 증감률 +4%, 뚜렷한 변화 아님)이다.",
     "일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(14건)하여 이탈 위험 신호가 관측된다.",
     "경쟁/대체 플랫폼이 언급된 부정 VOC는 47건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.",
