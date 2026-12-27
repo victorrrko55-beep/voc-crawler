@@ -1,52 +1,52 @@
 {
   "sourceCounts": {
-    "smartthings_community": 1637,
-    "other_forum_home_assistant": 298,
-    "play": 7589,
-    "appstore": 3107
+    "play": 7634,
+    "smartthings_community": 1641,
+    "appstore": 3112,
+    "other_forum_home_assistant": 298
   },
   "limitations": {
-    "forumCount": 600,
-    "uncategorizedCount": 3294,
+    "forumCount": 599,
+    "uncategorizedCount": 3316,
     "uncoveredTopics": [
       {
         "label": "로그인·계정",
-        "count": 279
+        "count": 282
       },
       {
         "label": "광고·리뷰 요청",
-        "count": 236
+        "count": 238
       },
       {
         "label": "API 유료화·구독",
-        "count": 100
+        "count": 103
       }
     ],
-    "recentMonthlyVolume": 1989,
-    "priorMonthlyVolume": 727
+    "recentMonthlyVolume": 1991,
+    "priorMonthlyVolume": 733
   },
-  "generatedAt": "2026-12-26T22:45:13.749Z",
-  "windowStart": "2025-12-26T22:45:13.749Z",
-  "recentStart": "2026-09-26T22:45:13.749Z",
-  "totalPainItems": 2797,
-  "totalRawItems": 12631,
+  "generatedAt": "2026-12-27T22:51:09.799Z",
+  "windowStart": "2025-12-27T22:51:09.799Z",
+  "recentStart": "2026-09-27T22:51:09.799Z",
+  "totalPainItems": 2805,
+  "totalRawItems": 12685,
   "top10": [
     {
       "category": "Connectivity & Reliability",
       "totalFrequency": 911,
-      "recentCount": 398,
-      "priorCount": 513,
-      "growth": -12.42708924963617,
-      "growthLabel": "-12%",
+      "recentCount": 396,
+      "priorCount": 515,
+      "growth": -12.766774542497227,
+      "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "play_en_c104722b-6e5a-47f1-9134-e81786ca65ec",
-        "source": "play",
-        "author": "Dipika Rathi",
-        "title": "",
-        "text": "change the name to dumbthings because connection only takes so much time.still not able to connect.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T17:56:55.207Z",
+        "id": "appstore_kr_14959197833",
+        "source": "appstore",
+        "author": "ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ ㅡㅡㅡ",
+        "title": "최악",
+        "text": "최악\n로봇청소기 연결해서 쓰는데 답답해 미치겠어요. 맵 등록해두면 뭐합니까? 몇 번 잘 되다가 바로 인식 못하는데요 ㅡㅡ 덕분에 크리스마스 주말 아침부터 위치 인식 못하는 로봇청소기 + 어플 때문에 세시간 넘게 가구 다 올려 놓고 시간만 버리고 있네요. 어플 개선좀 하세요.",
+        "url": "https://apps.apple.com/kr/app/id1222822904",
+        "date": "2026-12-26T02:32:14.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -85,21 +85,21 @@
           },
           {
             "label": "Wi-Fi·공유기",
-            "count": 62,
+            "count": 61,
             "share": 10
           }
         ],
         "example": {
           "label": "연결되지 않음",
           "item": {
-            "id": "appstore_us_14954454803",
-            "source": "appstore",
-            "author": "Juan Trippe",
-            "title": "Can’t connect to tv",
-            "text": "Can’t connect to tv\nCan’t get this app to work.",
-            "url": "https://apps.apple.com/us/app/id1222822904",
-            "date": "2026-12-24T20:09:55.000Z",
-            "rating": 2,
+            "id": "play_en_c104722b-6e5a-47f1-9134-e81786ca65ec",
+            "source": "play",
+            "author": "Dipika Rathi",
+            "title": "",
+            "text": "change the name to dumbthings because connection only takes so much time.still not able to connect.",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-25T17:56:55.207Z",
+            "rating": 1,
             "category": "Connectivity & Reliability",
             "sentiment": "negative",
             "pain": true,
@@ -111,20 +111,20 @@
     },
     {
       "category": "Performance",
-      "totalFrequency": 738,
-      "recentCount": 330,
-      "priorCount": 408,
-      "growth": 4.247797938648623,
-      "growthLabel": "+4%, 뚜렷한 변화 아님",
+      "totalFrequency": 741,
+      "recentCount": 332,
+      "priorCount": 409,
+      "growth": 5.779325231302823,
+      "growthLabel": "+6%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_054fb511-bc9e-4304-86fe-d0b15dd54618",
-        "source": "play",
-        "author": "Aimane Elgnaoui",
-        "title": "",
-        "text": "I have 5 different smart apps all of them are working smoothly... but this one OMG, crashing, network unavailable, my cameras are always out of service... how am I supposed to watch my dogs when I am away ? that's the only reason that made me buy a camera in the 1st place. i don't recommend at all . new update : I tried to send an error report and guess what !! I can't send it .",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T21:56:52.516Z",
+        "id": "appstore_us_14961095882",
+        "source": "appstore",
+        "author": "JugoNy315",
+        "title": "No other option",
+        "text": "No other option\nFreezes all the time delay on everything",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-26T14:26:00.000Z",
         "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
@@ -132,7 +132,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 675,
+        "reviewCount": 679,
         "symptoms": [
           {
             "label": "느림",
@@ -146,7 +146,7 @@
           },
           {
             "label": "버그·오작동",
-            "count": 129,
+            "count": 130,
             "share": 19
           }
         ],
@@ -158,7 +158,7 @@
           },
           {
             "label": "TV",
-            "count": 76,
+            "count": 77,
             "share": 11
           },
           {
@@ -189,20 +189,20 @@
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 372,
-      "recentCount": 205,
-      "priorCount": 167,
-      "growth": 42.58189402857824,
+      "totalFrequency": 375,
+      "recentCount": 206,
+      "priorCount": 169,
+      "growth": 42.884302963189015,
       "growthLabel": "+43%",
       "trend": "up",
       "representative": {
-        "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+        "id": "play_en_9f85a1d5-4966-4bfb-9fff-e1abf022a48e",
         "source": "play",
-        "author": "Marko D (Marko)",
+        "author": "Mark Selkee",
         "title": "",
-        "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+        "text": "Sucks hard wish it worked better clunky POS.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-24T13:32:12.424Z",
+        "date": "2026-12-26T00:34:33.366Z",
         "rating": 2,
         "category": "UX/UI",
         "sentiment": "negative",
@@ -210,16 +210,16 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 358,
+        "reviewCount": 361,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
-            "count": 152,
-            "share": 42
+            "count": 154,
+            "share": 43
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 139,
+            "count": 140,
             "share": 39
           },
           {
@@ -248,13 +248,13 @@
         "example": {
           "label": "화면·디자인 언급",
           "item": {
-            "id": "appstore_us_14952654602",
-            "source": "appstore",
-            "author": "gt5458c",
-            "title": "Vastly overdone",
-            "text": "Vastly overdone\nI want to control my appliance, not struggle through a terrible user interface to have Samsung take over every aspect of my life.",
-            "url": "https://apps.apple.com/us/app/id1222822904",
-            "date": "2026-12-24T10:39:05.000Z",
+            "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+            "source": "play",
+            "author": "Marko D (Marko)",
+            "title": "",
+            "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-24T13:32:12.424Z",
             "rating": 2,
             "category": "UX/UI",
             "sentiment": "negative",
@@ -267,11 +267,11 @@
     },
     {
       "category": "Device Onboarding",
-      "totalFrequency": 163,
-      "recentCount": 73,
-      "priorCount": 90,
-      "growth": -9.246852626211377,
-      "growthLabel": "-9%, 뚜렷한 변화 아님",
+      "totalFrequency": 164,
+      "recentCount": 72,
+      "priorCount": 92,
+      "growth": -12.527340089531913,
+      "growthLabel": "-13%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_us_14954033580",
@@ -288,11 +288,11 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 122,
+        "reviewCount": 123,
         "symptoms": [
           {
             "label": "등록·추가 과정 언급",
-            "count": 107,
+            "count": 108,
             "share": 88
           },
           {
@@ -346,10 +346,10 @@
     {
       "category": "Notification & Alert",
       "totalFrequency": 160,
-      "recentCount": 61,
-      "priorCount": 99,
-      "growth": -23.219286002011174,
-      "growthLabel": "-23%, 뚜렷한 변화 아님",
+      "recentCount": 60,
+      "priorCount": 100,
+      "growth": -24.413181484349987,
+      "growthLabel": "-24%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_gb_14949806957",
@@ -423,20 +423,20 @@
     },
     {
       "category": "Security & Privacy",
-      "totalFrequency": 140,
-      "recentCount": 68,
+      "totalFrequency": 141,
+      "recentCount": 69,
       "priorCount": 72,
-      "growth": 4.858378331259616,
-      "growthLabel": "+5%, 뚜렷한 변화 아님",
+      "growth": 7.320584946305098,
+      "growthLabel": "+7%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_da239fbe-9135-454a-bb05-a3e2b5209b73",
+        "id": "play_en_6653f35d-2c30-4f94-b207-47fc97e2f58c",
         "source": "play",
-        "author": "Arin McKenna",
+        "author": "Fred Hajji",
         "title": "",
-        "text": "it keeps interfering with my TV viewing without my permission.",
+        "text": "you are invading our privacy in our home. you are braking the LAW",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T08:06:00.521Z",
+        "date": "2026-12-26T12:44:05.785Z",
         "rating": 1,
         "category": "Security & Privacy",
         "sentiment": "negative",
@@ -444,17 +444,17 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 139,
+        "reviewCount": 140,
         "symptoms": [
           {
             "label": "개인정보 수집",
-            "count": 73,
+            "count": 74,
             "share": 53
           },
           {
             "label": "과도한 권한 요구",
             "count": 55,
-            "share": 40
+            "share": 39
           },
           {
             "label": "추적·감시 우려",
@@ -502,10 +502,10 @@
     {
       "category": "Multi-brand Integration",
       "totalFrequency": 138,
-      "recentCount": 73,
-      "priorCount": 65,
-      "growth": 10.762475214367218,
-      "growthLabel": "+11%, 뚜렷한 변화 아님",
+      "recentCount": 72,
+      "priorCount": 66,
+      "growth": 7.632951539886612,
+      "growthLabel": "+8%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_2e2e4962-bcdc-49d9-a167-91d5da977106",
@@ -580,10 +580,10 @@
     {
       "category": "Automation & Routine",
       "totalFrequency": 133,
-      "recentCount": 69,
-      "priorCount": 64,
-      "growth": 13.71657244511284,
-      "growthLabel": "+14%, 뚜렷한 변화 아님",
+      "recentCount": 68,
+      "priorCount": 65,
+      "growth": 10.474712930909536,
+      "growthLabel": "+10%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_a156ad52-2c2c-414b-b9d6-166b9182aa2a",
@@ -655,8 +655,8 @@
       "totalFrequency": 20,
       "recentCount": 13,
       "priorCount": 7,
-      "growth": 93.01503659358849,
-      "growthLabel": "+93%, 뚜렷한 변화 아님",
+      "growth": 94.55658086618416,
+      "growthLabel": "+95%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
@@ -733,8 +733,8 @@
       "totalFrequency": 19,
       "recentCount": 9,
       "priorCount": 10,
-      "growth": 21.451677877207608,
-      "growthLabel": "+21%, 뚜렷한 변화 아님",
+      "growth": 22.643742657028177,
+      "growthLabel": "+23%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -808,8 +808,8 @@
       "totalFrequency": 19,
       "recentCount": 9,
       "priorCount": 10,
-      "growth": 21.451677877207608,
-      "growthLabel": "+21%, 뚜렷한 변화 아님",
+      "growth": 22.643742657028177,
+      "growthLabel": "+23%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -880,20 +880,20 @@
   "rising": [
     {
       "category": "UX/UI",
-      "totalFrequency": 372,
-      "recentCount": 205,
-      "priorCount": 167,
-      "growth": 42.58189402857824,
+      "totalFrequency": 375,
+      "recentCount": 206,
+      "priorCount": 169,
+      "growth": 42.884302963189015,
       "growthLabel": "+43%",
       "trend": "up",
       "representative": {
-        "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+        "id": "play_en_9f85a1d5-4966-4bfb-9fff-e1abf022a48e",
         "source": "play",
-        "author": "Marko D (Marko)",
+        "author": "Mark Selkee",
         "title": "",
-        "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+        "text": "Sucks hard wish it worked better clunky POS.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-24T13:32:12.424Z",
+        "date": "2026-12-26T00:34:33.366Z",
         "rating": 2,
         "category": "UX/UI",
         "sentiment": "negative",
@@ -901,16 +901,16 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 358,
+        "reviewCount": 361,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
-            "count": 152,
-            "share": 42
+            "count": 154,
+            "share": 43
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 139,
+            "count": 140,
             "share": 39
           },
           {
@@ -939,13 +939,13 @@
         "example": {
           "label": "화면·디자인 언급",
           "item": {
-            "id": "appstore_us_14952654602",
-            "source": "appstore",
-            "author": "gt5458c",
-            "title": "Vastly overdone",
-            "text": "Vastly overdone\nI want to control my appliance, not struggle through a terrible user interface to have Samsung take over every aspect of my life.",
-            "url": "https://apps.apple.com/us/app/id1222822904",
-            "date": "2026-12-24T10:39:05.000Z",
+            "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+            "source": "play",
+            "author": "Marko D (Marko)",
+            "title": "",
+            "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-24T13:32:12.424Z",
             "rating": 2,
             "category": "UX/UI",
             "sentiment": "negative",
@@ -960,19 +960,19 @@
     {
       "category": "Connectivity & Reliability",
       "totalFrequency": 911,
-      "recentCount": 398,
-      "priorCount": 513,
-      "growth": -12.42708924963617,
-      "growthLabel": "-12%",
+      "recentCount": 396,
+      "priorCount": 515,
+      "growth": -12.766774542497227,
+      "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "play_en_c104722b-6e5a-47f1-9134-e81786ca65ec",
-        "source": "play",
-        "author": "Dipika Rathi",
-        "title": "",
-        "text": "change the name to dumbthings because connection only takes so much time.still not able to connect.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T17:56:55.207Z",
+        "id": "appstore_kr_14959197833",
+        "source": "appstore",
+        "author": "ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ ㅡㅡㅡ",
+        "title": "최악",
+        "text": "최악\n로봇청소기 연결해서 쓰는데 답답해 미치겠어요. 맵 등록해두면 뭐합니까? 몇 번 잘 되다가 바로 인식 못하는데요 ㅡㅡ 덕분에 크리스마스 주말 아침부터 위치 인식 못하는 로봇청소기 + 어플 때문에 세시간 넘게 가구 다 올려 놓고 시간만 버리고 있네요. 어플 개선좀 하세요.",
+        "url": "https://apps.apple.com/kr/app/id1222822904",
+        "date": "2026-12-26T02:32:14.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -1011,21 +1011,21 @@
           },
           {
             "label": "Wi-Fi·공유기",
-            "count": 62,
+            "count": 61,
             "share": 10
           }
         ],
         "example": {
           "label": "연결되지 않음",
           "item": {
-            "id": "appstore_us_14954454803",
-            "source": "appstore",
-            "author": "Juan Trippe",
-            "title": "Can’t connect to tv",
-            "text": "Can’t connect to tv\nCan’t get this app to work.",
-            "url": "https://apps.apple.com/us/app/id1222822904",
-            "date": "2026-12-24T20:09:55.000Z",
-            "rating": 2,
+            "id": "play_en_c104722b-6e5a-47f1-9134-e81786ca65ec",
+            "source": "play",
+            "author": "Dipika Rathi",
+            "title": "",
+            "text": "change the name to dumbthings because connection only takes so much time.still not able to connect.",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-25T17:56:55.207Z",
+            "rating": 1,
             "category": "Connectivity & Reliability",
             "sentiment": "negative",
             "pain": true,
@@ -1038,11 +1038,11 @@
   "allRows": [
     {
       "category": "Device Onboarding",
-      "totalFrequency": 163,
-      "recentCount": 73,
-      "priorCount": 90,
-      "growth": -9.246852626211377,
-      "growthLabel": "-9%, 뚜렷한 변화 아님",
+      "totalFrequency": 164,
+      "recentCount": 72,
+      "priorCount": 92,
+      "growth": -12.527340089531913,
+      "growthLabel": "-13%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_us_14954033580",
@@ -1059,11 +1059,11 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 122,
+        "reviewCount": 123,
         "symptoms": [
           {
             "label": "등록·추가 과정 언급",
-            "count": 107,
+            "count": 108,
             "share": 88
           },
           {
@@ -1116,19 +1116,19 @@
     {
       "category": "Connectivity & Reliability",
       "totalFrequency": 911,
-      "recentCount": 398,
-      "priorCount": 513,
-      "growth": -12.42708924963617,
-      "growthLabel": "-12%",
+      "recentCount": 396,
+      "priorCount": 515,
+      "growth": -12.766774542497227,
+      "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "play_en_c104722b-6e5a-47f1-9134-e81786ca65ec",
-        "source": "play",
-        "author": "Dipika Rathi",
-        "title": "",
-        "text": "change the name to dumbthings because connection only takes so much time.still not able to connect.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T17:56:55.207Z",
+        "id": "appstore_kr_14959197833",
+        "source": "appstore",
+        "author": "ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ ㅡㅡㅡ",
+        "title": "최악",
+        "text": "최악\n로봇청소기 연결해서 쓰는데 답답해 미치겠어요. 맵 등록해두면 뭐합니까? 몇 번 잘 되다가 바로 인식 못하는데요 ㅡㅡ 덕분에 크리스마스 주말 아침부터 위치 인식 못하는 로봇청소기 + 어플 때문에 세시간 넘게 가구 다 올려 놓고 시간만 버리고 있네요. 어플 개선좀 하세요.",
+        "url": "https://apps.apple.com/kr/app/id1222822904",
+        "date": "2026-12-26T02:32:14.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -1167,21 +1167,21 @@
           },
           {
             "label": "Wi-Fi·공유기",
-            "count": 62,
+            "count": 61,
             "share": 10
           }
         ],
         "example": {
           "label": "연결되지 않음",
           "item": {
-            "id": "appstore_us_14954454803",
-            "source": "appstore",
-            "author": "Juan Trippe",
-            "title": "Can’t connect to tv",
-            "text": "Can’t connect to tv\nCan’t get this app to work.",
-            "url": "https://apps.apple.com/us/app/id1222822904",
-            "date": "2026-12-24T20:09:55.000Z",
-            "rating": 2,
+            "id": "play_en_c104722b-6e5a-47f1-9134-e81786ca65ec",
+            "source": "play",
+            "author": "Dipika Rathi",
+            "title": "",
+            "text": "change the name to dumbthings because connection only takes so much time.still not able to connect.",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-25T17:56:55.207Z",
+            "rating": 1,
             "category": "Connectivity & Reliability",
             "sentiment": "negative",
             "pain": true,
@@ -1193,10 +1193,10 @@
     {
       "category": "Automation & Routine",
       "totalFrequency": 133,
-      "recentCount": 69,
-      "priorCount": 64,
-      "growth": 13.71657244511284,
-      "growthLabel": "+14%, 뚜렷한 변화 아님",
+      "recentCount": 68,
+      "priorCount": 65,
+      "growth": 10.474712930909536,
+      "growthLabel": "+10%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_a156ad52-2c2c-414b-b9d6-166b9182aa2a",
@@ -1264,20 +1264,20 @@
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 372,
-      "recentCount": 205,
-      "priorCount": 167,
-      "growth": 42.58189402857824,
+      "totalFrequency": 375,
+      "recentCount": 206,
+      "priorCount": 169,
+      "growth": 42.884302963189015,
       "growthLabel": "+43%",
       "trend": "up",
       "representative": {
-        "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+        "id": "play_en_9f85a1d5-4966-4bfb-9fff-e1abf022a48e",
         "source": "play",
-        "author": "Marko D (Marko)",
+        "author": "Mark Selkee",
         "title": "",
-        "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+        "text": "Sucks hard wish it worked better clunky POS.",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-24T13:32:12.424Z",
+        "date": "2026-12-26T00:34:33.366Z",
         "rating": 2,
         "category": "UX/UI",
         "sentiment": "negative",
@@ -1285,16 +1285,16 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 358,
+        "reviewCount": 361,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
-            "count": 152,
-            "share": 42
+            "count": 154,
+            "share": 43
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 139,
+            "count": 140,
             "share": 39
           },
           {
@@ -1323,13 +1323,13 @@
         "example": {
           "label": "화면·디자인 언급",
           "item": {
-            "id": "appstore_us_14952654602",
-            "source": "appstore",
-            "author": "gt5458c",
-            "title": "Vastly overdone",
-            "text": "Vastly overdone\nI want to control my appliance, not struggle through a terrible user interface to have Samsung take over every aspect of my life.",
-            "url": "https://apps.apple.com/us/app/id1222822904",
-            "date": "2026-12-24T10:39:05.000Z",
+            "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+            "source": "play",
+            "author": "Marko D (Marko)",
+            "title": "",
+            "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-24T13:32:12.424Z",
             "rating": 2,
             "category": "UX/UI",
             "sentiment": "negative",
@@ -1342,10 +1342,10 @@
     {
       "category": "Multi-brand Integration",
       "totalFrequency": 138,
-      "recentCount": 73,
-      "priorCount": 65,
-      "growth": 10.762475214367218,
-      "growthLabel": "+11%, 뚜렷한 변화 아님",
+      "recentCount": 72,
+      "priorCount": 66,
+      "growth": 7.632951539886612,
+      "growthLabel": "+8%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_2e2e4962-bcdc-49d9-a167-91d5da977106",
@@ -1419,10 +1419,10 @@
     {
       "category": "Notification & Alert",
       "totalFrequency": 160,
-      "recentCount": 61,
-      "priorCount": 99,
-      "growth": -23.219286002011174,
-      "growthLabel": "-23%, 뚜렷한 변화 아님",
+      "recentCount": 60,
+      "priorCount": 100,
+      "growth": -24.413181484349987,
+      "growthLabel": "-24%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_gb_14949806957",
@@ -1495,20 +1495,20 @@
     },
     {
       "category": "Performance",
-      "totalFrequency": 738,
-      "recentCount": 330,
-      "priorCount": 408,
-      "growth": 4.247797938648623,
-      "growthLabel": "+4%, 뚜렷한 변화 아님",
+      "totalFrequency": 741,
+      "recentCount": 332,
+      "priorCount": 409,
+      "growth": 5.779325231302823,
+      "growthLabel": "+6%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_054fb511-bc9e-4304-86fe-d0b15dd54618",
-        "source": "play",
-        "author": "Aimane Elgnaoui",
-        "title": "",
-        "text": "I have 5 different smart apps all of them are working smoothly... but this one OMG, crashing, network unavailable, my cameras are always out of service... how am I supposed to watch my dogs when I am away ? that's the only reason that made me buy a camera in the 1st place. i don't recommend at all . new update : I tried to send an error report and guess what !! I can't send it .",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T21:56:52.516Z",
+        "id": "appstore_us_14961095882",
+        "source": "appstore",
+        "author": "JugoNy315",
+        "title": "No other option",
+        "text": "No other option\nFreezes all the time delay on everything",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-26T14:26:00.000Z",
         "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
@@ -1516,7 +1516,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 675,
+        "reviewCount": 679,
         "symptoms": [
           {
             "label": "느림",
@@ -1530,7 +1530,7 @@
           },
           {
             "label": "버그·오작동",
-            "count": 129,
+            "count": 130,
             "share": 19
           }
         ],
@@ -1542,7 +1542,7 @@
           },
           {
             "label": "TV",
-            "count": 76,
+            "count": 77,
             "share": 11
           },
           {
@@ -1575,8 +1575,8 @@
       "totalFrequency": 20,
       "recentCount": 13,
       "priorCount": 7,
-      "growth": 93.01503659358849,
-      "growthLabel": "+93%, 뚜렷한 변화 아님",
+      "growth": 94.55658086618416,
+      "growthLabel": "+95%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
@@ -1649,20 +1649,20 @@
     },
     {
       "category": "Security & Privacy",
-      "totalFrequency": 140,
-      "recentCount": 68,
+      "totalFrequency": 141,
+      "recentCount": 69,
       "priorCount": 72,
-      "growth": 4.858378331259616,
-      "growthLabel": "+5%, 뚜렷한 변화 아님",
+      "growth": 7.320584946305098,
+      "growthLabel": "+7%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_da239fbe-9135-454a-bb05-a3e2b5209b73",
+        "id": "play_en_6653f35d-2c30-4f94-b207-47fc97e2f58c",
         "source": "play",
-        "author": "Arin McKenna",
+        "author": "Fred Hajji",
         "title": "",
-        "text": "it keeps interfering with my TV viewing without my permission.",
+        "text": "you are invading our privacy in our home. you are braking the LAW",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T08:06:00.521Z",
+        "date": "2026-12-26T12:44:05.785Z",
         "rating": 1,
         "category": "Security & Privacy",
         "sentiment": "negative",
@@ -1670,17 +1670,17 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 139,
+        "reviewCount": 140,
         "symptoms": [
           {
             "label": "개인정보 수집",
-            "count": 73,
+            "count": 74,
             "share": 53
           },
           {
             "label": "과도한 권한 요구",
             "count": 55,
-            "share": 40
+            "share": 39
           },
           {
             "label": "추적·감시 우려",
@@ -1729,7 +1729,7 @@
       "totalFrequency": 3,
       "recentCount": 2,
       "priorCount": 1,
-      "growth": 92.24242424242424,
+      "growth": 91.54589371980677,
       "growthLabel": "+92%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
@@ -1758,8 +1758,8 @@
       "totalFrequency": 19,
       "recentCount": 9,
       "priorCount": 10,
-      "growth": 21.451677877207608,
-      "growthLabel": "+21%, 뚜렷한 변화 아님",
+      "growth": 22.643742657028177,
+      "growthLabel": "+23%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -1830,19 +1830,19 @@
     "mostUrgent": {
       "category": "Connectivity & Reliability",
       "totalFrequency": 911,
-      "recentCount": 398,
-      "priorCount": 513,
-      "growth": -12.42708924963617,
-      "growthLabel": "-12%",
+      "recentCount": 396,
+      "priorCount": 515,
+      "growth": -12.766774542497227,
+      "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "play_en_c104722b-6e5a-47f1-9134-e81786ca65ec",
-        "source": "play",
-        "author": "Dipika Rathi",
-        "title": "",
-        "text": "change the name to dumbthings because connection only takes so much time.still not able to connect.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T17:56:55.207Z",
+        "id": "appstore_kr_14959197833",
+        "source": "appstore",
+        "author": "ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ ㅡㅡㅡ",
+        "title": "최악",
+        "text": "최악\n로봇청소기 연결해서 쓰는데 답답해 미치겠어요. 맵 등록해두면 뭐합니까? 몇 번 잘 되다가 바로 인식 못하는데요 ㅡㅡ 덕분에 크리스마스 주말 아침부터 위치 인식 못하는 로봇청소기 + 어플 때문에 세시간 넘게 가구 다 올려 놓고 시간만 버리고 있네요. 어플 개선좀 하세요.",
+        "url": "https://apps.apple.com/kr/app/id1222822904",
+        "date": "2026-12-26T02:32:14.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -1881,21 +1881,21 @@
           },
           {
             "label": "Wi-Fi·공유기",
-            "count": 62,
+            "count": 61,
             "share": 10
           }
         ],
         "example": {
           "label": "연결되지 않음",
           "item": {
-            "id": "appstore_us_14954454803",
-            "source": "appstore",
-            "author": "Juan Trippe",
-            "title": "Can’t connect to tv",
-            "text": "Can’t connect to tv\nCan’t get this app to work.",
-            "url": "https://apps.apple.com/us/app/id1222822904",
-            "date": "2026-12-24T20:09:55.000Z",
-            "rating": 2,
+            "id": "play_en_c104722b-6e5a-47f1-9134-e81786ca65ec",
+            "source": "play",
+            "author": "Dipika Rathi",
+            "title": "",
+            "text": "change the name to dumbthings because connection only takes so much time.still not able to connect.",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-25T17:56:55.207Z",
+            "rating": 1,
             "category": "Connectivity & Reliability",
             "sentiment": "negative",
             "pain": true,
@@ -1907,20 +1907,20 @@
     },
     "second": {
       "category": "Performance",
-      "totalFrequency": 738,
-      "recentCount": 330,
-      "priorCount": 408,
-      "growth": 4.247797938648623,
-      "growthLabel": "+4%, 뚜렷한 변화 아님",
+      "totalFrequency": 741,
+      "recentCount": 332,
+      "priorCount": 409,
+      "growth": 5.779325231302823,
+      "growthLabel": "+6%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_054fb511-bc9e-4304-86fe-d0b15dd54618",
-        "source": "play",
-        "author": "Aimane Elgnaoui",
-        "title": "",
-        "text": "I have 5 different smart apps all of them are working smoothly... but this one OMG, crashing, network unavailable, my cameras are always out of service... how am I supposed to watch my dogs when I am away ? that's the only reason that made me buy a camera in the 1st place. i don't recommend at all . new update : I tried to send an error report and guess what !! I can't send it .",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-25T21:56:52.516Z",
+        "id": "appstore_us_14961095882",
+        "source": "appstore",
+        "author": "JugoNy315",
+        "title": "No other option",
+        "text": "No other option\nFreezes all the time delay on everything",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-26T14:26:00.000Z",
         "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
@@ -1928,7 +1928,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 675,
+        "reviewCount": 679,
         "symptoms": [
           {
             "label": "느림",
@@ -1942,7 +1942,7 @@
           },
           {
             "label": "버그·오작동",
-            "count": 129,
+            "count": 130,
             "share": 19
           }
         ],
@@ -1954,7 +1954,7 @@
           },
           {
             "label": "TV",
-            "count": 76,
+            "count": 77,
             "share": 11
           },
           {
@@ -1983,8 +1983,8 @@
       },
       "rank": 2
     },
-    "urgentShare": 33,
-    "urgentGapToSecond": 68,
+    "urgentShare": 32,
+    "urgentGapToSecond": 64,
     "churnHits": [
       {
         "item": {
@@ -2135,20 +2135,20 @@
     "nextReleasePriority": [
       {
         "category": "UX/UI",
-        "totalFrequency": 372,
-        "recentCount": 205,
-        "priorCount": 167,
-        "growth": 42.58189402857824,
+        "totalFrequency": 375,
+        "recentCount": 206,
+        "priorCount": 169,
+        "growth": 42.884302963189015,
         "growthLabel": "+43%",
         "trend": "up",
         "representative": {
-          "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+          "id": "play_en_9f85a1d5-4966-4bfb-9fff-e1abf022a48e",
           "source": "play",
-          "author": "Marko D (Marko)",
+          "author": "Mark Selkee",
           "title": "",
-          "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+          "text": "Sucks hard wish it worked better clunky POS.",
           "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-          "date": "2026-12-24T13:32:12.424Z",
+          "date": "2026-12-26T00:34:33.366Z",
           "rating": 2,
           "category": "UX/UI",
           "sentiment": "negative",
@@ -2156,16 +2156,16 @@
           "occurrences": 1
         },
         "symptomSummary": {
-          "reviewCount": 358,
+          "reviewCount": 361,
           "symptoms": [
             {
               "label": "화면·디자인 언급",
-              "count": 152,
-              "share": 42
+              "count": 154,
+              "share": 43
             },
             {
               "label": "사용이 어렵거나 복잡함",
-              "count": 139,
+              "count": 140,
               "share": 39
             },
             {
@@ -2194,13 +2194,13 @@
           "example": {
             "label": "화면·디자인 언급",
             "item": {
-              "id": "appstore_us_14952654602",
-              "source": "appstore",
-              "author": "gt5458c",
-              "title": "Vastly overdone",
-              "text": "Vastly overdone\nI want to control my appliance, not struggle through a terrible user interface to have Samsung take over every aspect of my life.",
-              "url": "https://apps.apple.com/us/app/id1222822904",
-              "date": "2026-12-24T10:39:05.000Z",
+              "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+              "source": "play",
+              "author": "Marko D (Marko)",
+              "title": "",
+              "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+              "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+              "date": "2026-12-24T13:32:12.424Z",
               "rating": 2,
               "category": "UX/UI",
               "sentiment": "negative",
@@ -2212,11 +2212,11 @@
         "rank": 3
       }
     ],
-    "totalPainItems": 2797
+    "totalPainItems": 2805
   },
   "executiveSummary": [
-    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2797건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 398건(수집량 보정 증감률 -12%)으로 나타났다.",
-    "2위는 \"Performance\"로 12개월 누적 738건, 최근 3개월 330건(수집량 보정 증감률 +4%, 뚜렷한 변화 아님)이다.",
+    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2805건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 396건(수집량 보정 증감률 -13%)으로 나타났다.",
+    "2위는 \"Performance\"로 12개월 누적 741건, 최근 3개월 332건(수집량 보정 증감률 +6%, 뚜렷한 변화 아님)이다.",
     "일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(14건)하여 이탈 위험 신호가 관측된다.",
     "경쟁/대체 플랫폼이 언급된 부정 VOC는 47건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.",
     "차기 릴리즈에서는 수집량을 보정해도 증가가 뚜렷한 UX/UI 항목을 우선 검토 대상으로 제안한다."
