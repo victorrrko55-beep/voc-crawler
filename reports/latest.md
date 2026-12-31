@@ -1,35 +1,35 @@
 # Victor's VoC Crawler
 
-- 생성 시각: 2026-12-30 09:29 KST
-- 분석 기간: 2025-12-30 ~ 2026-12-30 (최근 12개월)
-- 최근 구간: 2026-09-30 ~ 2026-12-30 (최근 3개월) vs 이전 9개월
-- 분석 대상 부정 VOC: 2824건 (전체 수집 VOC 12817건 중)
+- 생성 시각: 2026-12-31 09:26 KST
+- 분석 기간: 2025-12-31 ~ 2026-12-31 (최근 12개월)
+- 최근 구간: 2026-10-01 ~ 2026-12-31 (최근 3개월) vs 이전 9개월
+- 분석 대상 부정 VOC: 2833건 (전체 수집 VOC 12862건 중)
 
 ## Notice
 
 이 리포트의 수치를 볼 때 참고할 사항입니다.
 
 - **판정 기준 변경(2026-12-24):** 별점과 한국어 표현을 판정에 반영하면서 부정 VOC 건수가 크게 늘었습니다(같은 12월 23일 데이터 기준 836건 → 2,757건). 불만이 급증한 것이 아니며, 이전 리포트의 건수·순위·증가율과 직접 비교할 수 없습니다.
-- **게시판 글 판정:** 분석 대상 2,824건 중 604건은 게시판 글입니다. 질문·조언·불만이 섞여 있어 키워드 방식으로는 구분이 정확하지 않습니다(2026-12-24 표본 60건 검증에서 불만 판정이 맞은 비율 35%).
-- **집계에서 빠진 불만:** 불만으로 판정됐지만 해당하는 카테고리가 없는 3,350건은 이 리포트의 건수와 순위에 포함되지 않았습니다. 주요 주제: 로그인·계정 282건, 광고·리뷰 요청 240건, API 유료화·구독 106건(중복 포함).
+- **게시판 글 판정:** 분석 대상 2,833건 중 606건은 게시판 글입니다. 질문·조언·불만이 섞여 있어 키워드 방식으로는 구분이 정확하지 않습니다(2026-12-24 표본 60건 검증에서 불만 판정이 맞은 비율 35%).
+- **집계에서 빠진 불만:** 불만으로 판정됐지만 해당하는 카테고리가 없는 3,362건은 이 리포트의 건수와 순위에 포함되지 않았습니다. 주요 주제: 로그인·계정 283건, 광고·리뷰 요청 241건, API 유료화·구독 108건(중복 포함).
 - **주요 증상·조건:** 앱마켓의 불만 리뷰에서 해당 표현이 나온 건수이며, 한 리뷰가 여러 항목에 셀 수 있습니다. 함께 언급되었다는 뜻일 뿐 원인으로 확인된 것은 아닙니다.
-- **증감률:** 월평균 수집량이 이전 9개월 744건, 최근 3개월 1,999건으로 달라, 증감률은 사이트별 수집량을 보정한 값입니다. 건수 자체의 증감이 아니라 수집된 글에서 차지하는 비중의 변화이며, 우연한 변동 범위일 수 있으면 "뚜렷한 변화 아님"으로 표시합니다.
+- **증감률:** 월평균 수집량이 이전 9개월 750건, 최근 3개월 1,995건으로 달라, 증감률은 사이트별 수집량을 보정한 값입니다. 건수 자체의 증감이 아니라 수집된 글에서 차지하는 비중의 변화이며, 우연한 변동 범위일 수 있으면 "뚜렷한 변화 아님"으로 표시합니다.
 
 ## Executive Summary
 
-- 최근 12개월간 SmartThings 앱 관련 부정 VOC 2824건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 398건(수집량 보정 증감률 -14%)으로 나타났다.
-- 2위는 "Performance"로 12개월 누적 743건, 최근 3개월 326건(수집량 보정 증감률 +2%, 뚜렷한 변화 아님)이다.
+- 최근 12개월간 SmartThings 앱 관련 부정 VOC 2833건을 분석한 결과, 가장 시급한 Pain Point는 "Connectivity & Reliability"이며 최근 3개월 발생 빈도가 398건(수집량 보정 증감률 -13%)으로 나타났다.
+- 2위는 "Performance"로 12개월 누적 745건, 최근 3개월 329건(수집량 보정 증감률 +5%, 뚜렷한 변화 아님)이다.
 - 일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(14건)하여 이탈 위험 신호가 관측된다.
-- 경쟁/대체 플랫폼이 언급된 부정 VOC는 51건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.
+- 경쟁/대체 플랫폼이 언급된 부정 VOC는 52건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.
 - 차기 릴리즈에서는 수집량을 보정해도 증가가 뚜렷한 UX/UI 항목을 우선 검토 대상으로 제안한다.
 
 ## PM Insight
 
 ### 가장 시급한 개선 과제
 
-**Connectivity & Reliability** — 최근 3개월 398건(수집량 보정 증감률 -14%), 12개월 누적 922건으로 전체 부정 VOC의 33%를 차지, 2위(Performance, 최근 3개월 326건)보다 72건 더 많음.
+**Connectivity & Reliability** — 최근 3개월 398건(수집량 보정 증감률 -13%), 12개월 누적 925건으로 전체 부정 VOC의 33%를 차지, 2위(Performance, 최근 3개월 329건)보다 69건 더 많음.
 
-- 주요 증상 (VOC 집계, 앱마켓 610건 기준): 연결되지 않음 214건(35%), 연결 끊김·재연결 반복 178건(29%), 오프라인·꺼짐으로 잘못 표시 111건(18%)
+- 주요 증상 (VOC 집계, 앱마켓 612건 기준): 연결되지 않음 215건(35%), 연결 끊김·재연결 반복 179건(29%), 오프라인·꺼짐으로 잘못 표시 112건(18%)
 - 함께 언급된 조건: TV 186건(30%), 앱 업데이트 84건(14%), Wi-Fi·공유기 62건(10%)
 - "연결되지 않음" 사례: "Usually i cannot connect to my own samsung smart tv and i don't know why!!" — play, 2026-12-28 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 
@@ -45,7 +45,7 @@
 
 ### 경쟁 플랫폼 언급 현황
 
-- 경쟁/대체 플랫폼 언급: 51건 (연동 문의, 사용법 등 단순 언급 포함)
+- 경쟁/대체 플랫폼 언급: 52건 (연동 문의, 사용법 등 단순 언급 포함)
 - 이 중 SmartThings의 열위 또는 해당 플랫폼으로의 전환을 직접 표현: 4건
 
 열위·전환을 표현한 VOC:
@@ -59,19 +59,19 @@
 
 수집량을 보정해도 증가가 뚜렷한 카테고리를 차기 릴리즈 검토 우선순위로 제안합니다:
 
-1. **UX/UI** (+45%) — 주요 증상: 화면·디자인 언급 153건(42%), 사용이 어렵거나 복잡함 143건(39%), 찾기·이동 어려움 52건(14%)
+1. **UX/UI** (+42%) — 주요 증상: 화면·디자인 언급 153건(42%), 사용이 어렵거나 복잡함 143건(39%), 찾기·이동 어려움 52건(14%)
 
 ## 신규 증가 이슈
 
 수집량을 보정했을 때 최근 3개월 비중이 이전 9개월보다 뚜렷하게 늘어난 카테고리입니다.
 
-- **UX/UI**: +45% (최근 3개월 207건 / 이전 9개월 171건)
+- **UX/UI**: +42% (최근 3개월 205건 / 이전 9개월 174건)
 
 ## 감소 이슈
 
 수집량을 보정했을 때 최근 3개월 비중이 이전 9개월보다 뚜렷하게 줄어든 카테고리입니다.
 
-- **Connectivity & Reliability**: -14% (최근 3개월 398건 / 이전 9개월 524건)
+- **Connectivity & Reliability**: -13% (최근 3개월 398건 / 이전 9개월 527건)
 
 ## Top 10 Pain Points
 
@@ -79,11 +79,11 @@
 
 - 순위: 1
 - 카테고리: Connectivity & Reliability
-- 발생 빈도: 922건 (최근 3개월 398건 / 이전 9개월 524건)
-- 증감률(수집량 보정): -14%
-- 대표 VOC: "Garbage app Worst app I’ve ever been forced to download to work my “smart” tv. This app is anything but smart, delayed inputs, constantly telling me it’s offline when it isn’t, the list goes on. I’d rather slam shut a wi…" — appstore, 2026-12-28 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 수집량을 보정하면 최근 3개월 비중이 이전 대비 -14% 줄었으며, 'Connectivity & Reliability' 관련 부정 VOC가 총 922건 누적됨.
-- 주요 증상 (VOC 집계, 앱마켓 610건 기준): 연결되지 않음 214건(35%), 연결 끊김·재연결 반복 178건(29%), 오프라인·꺼짐으로 잘못 표시 111건(18%)
+- 발생 빈도: 925건 (최근 3개월 398건 / 이전 9개월 527건)
+- 증감률(수집량 보정): -13%
+- 대표 VOC: "Rubbish Keeps crashing and won’t connect my photos." — appstore, 2026-12-29 ([원문](https://apps.apple.com/gb/app/id1222822904))
+- Pain Point 요약: 수집량을 보정하면 최근 3개월 비중이 이전 대비 -13% 줄었으며, 'Connectivity & Reliability' 관련 부정 VOC가 총 925건 누적됨.
+- 주요 증상 (VOC 집계, 앱마켓 612건 기준): 연결되지 않음 215건(35%), 연결 끊김·재연결 반복 179건(29%), 오프라인·꺼짐으로 잘못 표시 112건(18%)
 - 함께 언급된 조건: TV 186건(30%), 앱 업데이트 84건(14%), Wi-Fi·공유기 62건(10%)
 - "연결되지 않음" 사례: "Usually i cannot connect to my own samsung smart tv and i don't know why!!" — play, 2026-12-28 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 
@@ -91,22 +91,22 @@
 
 - 순위: 2
 - 카테고리: Performance
-- 발생 빈도: 743건 (최근 3개월 326건 / 이전 9개월 417건)
-- 증감률(수집량 보정): +2%, 뚜렷한 변화 아님
-- 대표 VOC: "No other option Freezes all the time delay on everything" — appstore, 2026-12-26 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Performance' 관련 부정 VOC가 총 743건 누적됨.
-- 주요 증상 (VOC 집계, 앱마켓 681건 기준): 느림 239건(35%), 로딩이 끝나지 않음 229건(34%), 버그·오작동 131건(19%)
-- 함께 언급된 조건: 앱 업데이트 124건(18%), TV 77건(11%), 로그인·계정 45건(7%)
+- 발생 빈도: 745건 (최근 3개월 329건 / 이전 9개월 416건)
+- 증감률(수집량 보정): +5%, 뚜렷한 변화 아님
+- 대표 VOC: "too much permission and too many glitches" — play, 2026-12-30 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Performance' 관련 부정 VOC가 총 745건 누적됨.
+- 주요 증상 (VOC 집계, 앱마켓 684건 기준): 느림 239건(35%), 로딩이 끝나지 않음 230건(34%), 버그·오작동 135건(20%)
+- 함께 언급된 조건: 앱 업데이트 123건(18%), TV 78건(11%), 로그인·계정 45건(7%)
 - "느림" 사례: "Nice alternative but The access to the remote to mute sound, change volume etc. can be slow and awkward." — appstore, 2026-12-28 ([원문](https://apps.apple.com/us/app/id1222822904))
 
 ### 3. UX/UI
 
 - 순위: 3
 - 카테고리: UX/UI
-- 발생 빈도: 378건 (최근 3개월 207건 / 이전 9개월 171건)
-- 증감률(수집량 보정): +45%
+- 발생 빈도: 379건 (최근 3개월 205건 / 이전 9개월 174건)
+- 증감률(수집량 보정): +42%
 - 대표 VOC: "TV remote part of the app sucks, Discover Ambient Mode ad is shown instead of up/down/right/left navigation arrows! are you insane? have you actually used it? each time I have to click on Show More to use the bloody remo…" — play, 2026-12-29 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 수집량을 보정해도 최근 3개월 비중이 이전 대비 +45% 늘었으며, 'UX/UI' 관련 부정 VOC가 총 378건 누적됨.
+- Pain Point 요약: 수집량을 보정해도 최근 3개월 비중이 이전 대비 +42% 늘었으며, 'UX/UI' 관련 부정 VOC가 총 379건 누적됨.
 - 주요 증상 (VOC 집계, 앱마켓 364건 기준): 화면·디자인 언급 153건(42%), 사용이 어렵거나 복잡함 143건(39%), 찾기·이동 어려움 52건(14%)
 - 함께 언급된 조건: 앱 업데이트 79건(22%), TV 59건(16%), 세탁기·건조기 18건(5%)
 - "화면·디자인 언급" 사례: "terrible UI. very difficult to find things. I'm always using Google to find out how to find something" — play, 2026-12-24 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
@@ -115,12 +115,12 @@
 
 - 순위: 4
 - 카테고리: Device Onboarding
-- 발생 빈도: 164건 (최근 3개월 68건 / 이전 9개월 96건)
-- 증감률(수집량 보정): -19%, 뚜렷한 변화 아님
-- 대표 VOC: "Too personal They desperately want you to set up two-step verification, and they want to have your phone number so they can use it for security and other purposes. I don’t trust these people at all. You could use authent…" — appstore, 2026-12-25 ([원문](https://apps.apple.com/us/app/id1222822904))
-- Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Device Onboarding' 관련 부정 VOC가 총 164건 누적됨.
-- 주요 증상 (VOC 집계, 앱마켓 123건 기준): 등록·추가 과정 언급 108건(88%), 기기를 찾거나 인식하지 못함 11건(9%), 기존 기기가 사라짐 2건(2%)
-- 함께 언급된 조건: TV 33건(27%), 로그인·계정 26건(21%), 앱 업데이트 12건(10%)
+- 발생 빈도: 165건 (최근 3개월 68건 / 이전 9개월 97건)
+- 증감률(수집량 보정): -20%, 뚜렷한 변화 아님
+- 대표 VOC: "Awful Every time it resets the connection to my Samsung TV. I have to delete the device in the app, and re-add it. And even after that it's not guaranteed to work at all." — appstore, 2026-12-29 ([원문](https://apps.apple.com/us/app/id1222822904))
+- Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Device Onboarding' 관련 부정 VOC가 총 165건 누적됨.
+- 주요 증상 (VOC 집계, 앱마켓 124건 기준): 등록·추가 과정 언급 109건(88%), 기기를 찾거나 인식하지 못함 11건(9%), 기존 기기가 사라짐 2건(2%)
+- 함께 언급된 조건: TV 34건(27%), 로그인·계정 26건(21%), 앱 업데이트 12건(10%)
 - "등록·추가 과정 언급" 사례: "all of my door locks stopped working and I cant add them back." — play, 2026-12-21 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 
 ### 5. Notification & Alert
@@ -128,7 +128,7 @@
 - 순위: 5
 - 카테고리: Notification & Alert
 - 발생 빈도: 160건 (최근 3개월 59건 / 이전 9개월 101건)
-- 증감률(수집량 보정): -26%, 뚜렷한 변화 아님
+- 증감률(수집량 보정): -25%, 뚜렷한 변화 아님
 - 대표 VOC: "Notifications stopped working Since the new update, my Samsung tv no longer sends notifications and a pop up from my Tapo doorbell camera when motion happens. All notifications are still on. But no pop happens anymore, I…" — appstore, 2026-12-24 ([원문](https://apps.apple.com/gb/app/id1222822904))
 - Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Notification & Alert' 관련 부정 VOC가 총 160건 누적됨.
 - 주요 증상 (VOC 집계, 앱마켓 155건 기준): 광고·팝업·스팸성 알림 113건(73%), 알림을 끌 수 없음 11건(7%), 알림이 오지 않음 5건(3%)
@@ -139,8 +139,8 @@
 
 - 순위: 6
 - 카테고리: Security & Privacy
-- 발생 빈도: 141건 (최근 3개월 69건 / 이전 9개월 72건)
-- 증감률(수집량 보정): +9%, 뚜렷한 변화 아님
+- 발생 빈도: 141건 (최근 3개월 68건 / 이전 9개월 73건)
+- 증감률(수집량 보정): +7%, 뚜렷한 변화 아님
 - 대표 VOC: "you are invading our privacy in our home. you are braking the LAW" — play, 2026-12-26 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 - Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Security & Privacy' 관련 부정 VOC가 총 141건 누적됨.
 - 주요 증상 (VOC 집계, 앱마켓 140건 기준): 개인정보 수집 74건(53%), 과도한 권한 요구 55건(39%), 추적·감시 우려 45건(32%)
@@ -152,7 +152,7 @@
 - 순위: 7
 - 카테고리: Multi-brand Integration
 - 발생 빈도: 139건 (최근 3개월 73건 / 이전 9개월 66건)
-- 증감률(수집량 보정): +9%, 뚜렷한 변화 아님
+- 증감률(수집량 보정): +10%, 뚜렷한 변화 아님
 - 대표 VOC: "can't install. says device not compatible" — play, 2026-12-29 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 - Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Multi-brand Integration' 관련 부정 VOC가 총 139건 누적됨.
 - 주요 증상 (VOC 집계, 앱마켓 47건 기준): 호환되지 않음 16건(34%), Alexa 12건(26%), Google Home·Nest 7건(15%)
@@ -163,11 +163,11 @@
 
 - 순위: 8
 - 카테고리: Automation & Routine
-- 발생 빈도: 135건 (최근 3개월 70건 / 이전 9개월 65건)
-- 증감률(수집량 보정): +14%, 뚜렷한 변화 아님
-- 대표 VOC: "Samsung forcing us to pay $4.99 a month so that those of us using Home Assistant can bridge HA to SmartThings is actually going to make me remove all my Z-Wave devices entirely from SmartThings and ditch their proprietar…" — play, 2026-12-29 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
-- Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Automation & Routine' 관련 부정 VOC가 총 135건 누적됨.
-- 주요 증상 (VOC 집계, 앱마켓 67건 기준): 설정·편집 언급 17건(25%), 루틴·예약 실행 문제 12건(18%)
+- 발생 빈도: 137건 (최근 3개월 71건 / 이전 9개월 66건)
+- 증감률(수집량 보정): +15%, 뚜렷한 변화 아님
+- 대표 VOC: "어제부터 로봇청소기가 예약시간에 청소가 안되요 청소한다는 알림은 오는데 실행은 안되고 삼성싱스 직접 눌러야 청소가 되는데 이것도 싱스에서는 반응이 늦네요" — play, 2026-12-29 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
+- Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Automation & Routine' 관련 부정 VOC가 총 137건 누적됨.
+- 주요 증상 (VOC 집계, 앱마켓 68건 기준): 설정·편집 언급 17건(25%), 루틴·예약 실행 문제 13건(19%)
 - 함께 언급된 조건: 에어컨 11건(16%), 앱 업데이트 8건(12%), 조명·플러그 6건(9%)
 - "설정·편집 언급" 사례: "자동화 루틴 복사해서 새로 만들려고 하면 저장이 안됩니다 계속 임시저장만 되는데 오류같아요" — play, 2026-12-07 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 
@@ -176,7 +176,7 @@
 - 순위: 9
 - 카테고리: AI / Voice
 - 발생 빈도: 20건 (최근 3개월 13건 / 이전 9개월 7건)
-- 증감률(수집량 보정): +97%, 뚜렷한 변화 아님
+- 증감률(수집량 보정): +99%, 뚜렷한 변화 아님
 - 대표 VOC: "I used to be able to ask Bixby for random facts or something requires the Internet. I'm not sure if I changed settings but now it says "I can't help you with that one." Edit: even more frustrated with Bixby. the same com…" — play, 2026-11-26 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 - Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'AI / Voice' 관련 부정 VOC가 총 20건 누적됨.
 - 주요 증상 (VOC 집계, 앱마켓 17건 기준): Bixby 10건(59%), 음성 인식·마이크 8건(47%), Gemini 2건(12%)
@@ -187,8 +187,8 @@
 
 - 순위: 10
 - 카테고리: Energy Management
-- 발생 빈도: 19건 (최근 3개월 9건 / 이전 9개월 10건)
-- 증감률(수집량 보정): +24%, 뚜렷한 변화 아님
+- 발생 빈도: 19건 (최근 3개월 8건 / 이전 9개월 11건)
+- 증감률(수집량 보정): +3%, 뚜렷한 변화 아님
 - 대표 VOC: "Since the latest update I can no longer click on a device and see details or remove it from smartthings etc if the device is no longer around. I have uninstalled the app, cleared the data and cache etc and it still fails…" — play, 2026-10-17 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 - Pain Point 요약: 수집량을 보정하면 이전 9개월과 뚜렷한 차이가 없으며, 'Energy Management' 관련 부정 VOC가 총 19건 누적됨.
 - 주요 증상 (VOC 집계, 앱마켓 15건 기준): 사용량 표시·모니터링 언급 11건(73%), 에너지 절약 모드 3건(20%)
@@ -201,8 +201,8 @@
 
 ### Energy Management
 
-- 발생 빈도: 19건 (최근 3개월 9건 / 이전 9개월 10건)
-- 증감률(수집량 보정): +24%, 뚜렷한 변화 아님
+- 발생 빈도: 19건 (최근 3개월 8건 / 이전 9개월 11건)
+- 증감률(수집량 보정): +3%, 뚜렷한 변화 아님
 - 대표 VOC: "Since the latest update I can no longer click on a device and see details or remove it from smartthings etc if the device is no longer around. I have uninstalled the app, cleared the data and cache etc and it still fails…" — play, 2026-10-17 ([원문](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect))
 - 주요 증상 (VOC 집계, 앱마켓 15건 기준): 사용량 표시·모니터링 언급 11건(73%), 에너지 절약 모드 3건(20%)
 - 함께 언급된 조건: 앱 업데이트 4건(27%), 에어컨 3건(20%), 조명·플러그 2건(13%)
@@ -213,9 +213,9 @@
 ## Sources
 
 - Reddit r/smartthings — [https://www.reddit.com/r/smartthings/](https://www.reddit.com/r/smartthings/) (**수집 0건, 이 리포트에 반영된 데이터 없음**)
-- SmartThings Community — [https://community.smartthings.com](https://community.smartthings.com) (수집 1,660건)
-- Home Assistant Community (기타 스마트홈 포럼) — [https://community.home-assistant.io](https://community.home-assistant.io) (수집 302건)
-- Apple App Store (SmartThings) — [https://apps.apple.com/us/app/id1222822904](https://apps.apple.com/us/app/id1222822904) (수집 3,140건)
-- Google Play Store (SmartThings) — [https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect) (수집 7,715건)
+- SmartThings Community — [https://community.smartthings.com](https://community.smartthings.com) (수집 1,666건)
+- Home Assistant Community (기타 스마트홈 포럼) — [https://community.home-assistant.io](https://community.home-assistant.io) (수집 305건)
+- Apple App Store (SmartThings) — [https://apps.apple.com/us/app/id1222822904](https://apps.apple.com/us/app/id1222822904) (수집 3,145건)
+- Google Play Store (SmartThings) — [https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect](https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect) (수집 7,746건)
 - Trustpilot — [https://www.trustpilot.com/review/www.smartthings.com](https://www.trustpilot.com/review/www.smartthings.com) (현재 비활성 소스)
 - Samsung Community — [https://community.samsung.com](https://community.samsung.com) (현재 비활성 소스)

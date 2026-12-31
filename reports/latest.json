@@ -1,52 +1,52 @@
 {
   "sourceCounts": {
-    "other_forum_home_assistant": 302,
-    "smartthings_community": 1660,
-    "play": 7715,
-    "appstore": 3140
+    "other_forum_home_assistant": 305,
+    "smartthings_community": 1666,
+    "play": 7746,
+    "appstore": 3145
   },
   "limitations": {
-    "forumCount": 604,
-    "uncategorizedCount": 3350,
+    "forumCount": 606,
+    "uncategorizedCount": 3362,
     "uncoveredTopics": [
       {
         "label": "로그인·계정",
-        "count": 282
+        "count": 283
       },
       {
         "label": "광고·리뷰 요청",
-        "count": 240
+        "count": 241
       },
       {
         "label": "API 유료화·구독",
-        "count": 106
+        "count": 108
       }
     ],
-    "recentMonthlyVolume": 1999,
-    "priorMonthlyVolume": 744
+    "recentMonthlyVolume": 1995,
+    "priorMonthlyVolume": 750
   },
-  "generatedAt": "2026-12-30T00:29:45.614Z",
-  "windowStart": "2025-12-30T00:29:45.614Z",
-  "recentStart": "2026-09-30T00:29:45.614Z",
-  "totalPainItems": 2824,
-  "totalRawItems": 12817,
+  "generatedAt": "2026-12-31T00:26:52.366Z",
+  "windowStart": "2025-12-31T00:26:52.366Z",
+  "recentStart": "2026-10-01T00:26:52.366Z",
+  "totalPainItems": 2833,
+  "totalRawItems": 12862,
   "top10": [
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 922,
+      "totalFrequency": 925,
       "recentCount": 398,
-      "priorCount": 524,
-      "growth": -13.513893902923579,
-      "growthLabel": "-14%",
+      "priorCount": 527,
+      "growth": -13.147497907848626,
+      "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "appstore_us_14968567857",
+        "id": "appstore_gb_14970245096",
         "source": "appstore",
-        "author": "TBone989898",
-        "title": "Garbage app",
-        "text": "Garbage app\nWorst app I’ve ever been forced to download to work my “smart” tv. This app is anything but smart, delayed inputs, constantly telling me it’s offline when it isn’t, the list goes on. I’d rather slam shut a window on my balls than be forced to use this app.",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-28T09:33:50.000Z",
+        "author": "wwqqwwqqwwqqq",
+        "title": "Rubbish",
+        "text": "Rubbish\nKeeps crashing and won’t connect my photos.",
+        "url": "https://apps.apple.com/gb/app/id1222822904",
+        "date": "2026-12-28T17:42:57.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -54,21 +54,21 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 610,
+        "reviewCount": 612,
         "symptoms": [
           {
             "label": "연결되지 않음",
-            "count": 214,
+            "count": 215,
             "share": 35
           },
           {
             "label": "연결 끊김·재연결 반복",
-            "count": 178,
+            "count": 179,
             "share": 29
           },
           {
             "label": "오프라인·꺼짐으로 잘못 표시",
-            "count": 111,
+            "count": 112,
             "share": 18
           }
         ],
@@ -111,20 +111,20 @@
     },
     {
       "category": "Performance",
-      "totalFrequency": 743,
-      "recentCount": 326,
-      "priorCount": 417,
-      "growth": 2.180999489031543,
-      "growthLabel": "+2%, 뚜렷한 변화 아님",
+      "totalFrequency": 745,
+      "recentCount": 329,
+      "priorCount": 416,
+      "growth": 4.732867633774318,
+      "growthLabel": "+5%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14961095882",
-        "source": "appstore",
-        "author": "JugoNy315",
-        "title": "No other option",
-        "text": "No other option\nFreezes all the time delay on everything",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-26T14:26:00.000Z",
+        "id": "play_en_775a7023-f36e-4dd7-904d-3447b0e48df1",
+        "source": "play",
+        "author": "You Know",
+        "title": "",
+        "text": "too much permission and too many glitches",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-29T22:58:07.715Z",
         "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
@@ -132,7 +132,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 681,
+        "reviewCount": 684,
         "symptoms": [
           {
             "label": "느림",
@@ -141,24 +141,24 @@
           },
           {
             "label": "로딩이 끝나지 않음",
-            "count": 229,
+            "count": 230,
             "share": 34
           },
           {
             "label": "버그·오작동",
-            "count": 131,
-            "share": 19
+            "count": 135,
+            "share": 20
           }
         ],
         "conditions": [
           {
             "label": "앱 업데이트",
-            "count": 124,
+            "count": 123,
             "share": 18
           },
           {
             "label": "TV",
-            "count": 77,
+            "count": 78,
             "share": 11
           },
           {
@@ -189,11 +189,11 @@
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 378,
-      "recentCount": 207,
-      "priorCount": 171,
-      "growth": 44.56186423458573,
-      "growthLabel": "+45%",
+      "totalFrequency": 379,
+      "recentCount": 205,
+      "priorCount": 174,
+      "growth": 42.46172410175686,
+      "growthLabel": "+42%",
       "trend": "up",
       "representative": {
         "id": "play_en_5aba533e-700b-412a-a5a2-0109222c9c8c",
@@ -267,32 +267,32 @@
     },
     {
       "category": "Device Onboarding",
-      "totalFrequency": 164,
+      "totalFrequency": 165,
       "recentCount": 68,
-      "priorCount": 96,
-      "growth": -19.40848914885571,
-      "growthLabel": "-19%, 뚜렷한 변화 아님",
+      "priorCount": 97,
+      "growth": -19.53361298361881,
+      "growthLabel": "-20%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14954033580",
+        "id": "appstore_us_14972435319",
         "source": "appstore",
-        "author": "thissucks222333",
-        "title": "Too personal",
-        "text": "Too personal\nThey desperately want you to set up two-step verification, and they want to have your phone number so they can use it for security and other purposes. I don’t trust these people at all. You could use authenticator applications instead of people’s personal phone numbers. I know this is just a tactic to get my phone number and to get more data from me.",
+        "author": "VlaVyK",
+        "title": "Awful",
+        "text": "Awful\nEvery time it resets the connection to my Samsung TV. I have to delete the device in the app, and re-add it. And even after that it's not guaranteed to work at all.",
         "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-24T17:40:46.000Z",
-        "rating": 1,
+        "date": "2026-12-29T06:12:37.000Z",
+        "rating": 2,
         "category": "Device Onboarding",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 123,
+        "reviewCount": 124,
         "symptoms": [
           {
             "label": "등록·추가 과정 언급",
-            "count": 108,
+            "count": 109,
             "share": 88
           },
           {
@@ -309,7 +309,7 @@
         "conditions": [
           {
             "label": "TV",
-            "count": 33,
+            "count": 34,
             "share": 27
           },
           {
@@ -348,8 +348,8 @@
       "totalFrequency": 160,
       "recentCount": 59,
       "priorCount": 101,
-      "growth": -25.78887226151336,
-      "growthLabel": "-26%, 뚜렷한 변화 아님",
+      "growth": -24.982565168416926,
+      "growthLabel": "-25%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_gb_14949806957",
@@ -424,10 +424,10 @@
     {
       "category": "Security & Privacy",
       "totalFrequency": 141,
-      "recentCount": 69,
-      "priorCount": 72,
-      "growth": 8.838001526725424,
-      "growthLabel": "+9%, 뚜렷한 변화 아님",
+      "recentCount": 68,
+      "priorCount": 73,
+      "growth": 6.677681639386002,
+      "growthLabel": "+7%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_6653f35d-2c30-4f94-b207-47fc97e2f58c",
@@ -504,8 +504,8 @@
       "totalFrequency": 139,
       "recentCount": 73,
       "priorCount": 66,
-      "growth": 9.268695455340659,
-      "growthLabel": "+9%, 뚜렷한 변화 아님",
+      "growth": 10.261944002772339,
+      "growthLabel": "+10%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_eb881d70-7f8b-40ee-9347-86f27fafd2f6",
@@ -579,28 +579,28 @@
     },
     {
       "category": "Automation & Routine",
-      "totalFrequency": 135,
-      "recentCount": 70,
-      "priorCount": 65,
-      "growth": 14.206555358762806,
-      "growthLabel": "+14%, 뚜렷한 변화 아님",
+      "totalFrequency": 137,
+      "recentCount": 71,
+      "priorCount": 66,
+      "growth": 14.970843140812718,
+      "growthLabel": "+15%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_3f581013-aba4-4667-b071-755630880e4d",
+        "id": "play_ko_b5783519-c5ce-4422-9566-8de2e6c2daa0",
         "source": "play",
-        "author": "Perry Myers",
+        "author": "신은경",
         "title": "",
-        "text": "Samsung forcing us to pay $4.99 a month so that those of us using Home Assistant can bridge HA to SmartThings is actually going to make me remove all my Z-Wave devices entirely from SmartThings and ditch their proprietary cloud first ecosystem. I've used SmartThings for a decade or so, but shortly will no longer be. My recommendation to anyone looking to do Home automation would be to avoid cloud only convivence as it locks you in and causes problems in the long run. Google Home just as bad.",
+        "text": "어제부터 로봇청소기가 예약시간에 청소가 안되요 청소한다는 알림은 오는데 실행은 안되고 삼성싱스 직접 눌러야 청소가 되는데 이것도 싱스에서는 반응이 늦네요",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-28T18:45:23.645Z",
-        "rating": 1,
+        "date": "2026-12-29T01:14:17.134Z",
+        "rating": 2,
         "category": "Automation & Routine",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 67,
+        "reviewCount": 68,
         "symptoms": [
           {
             "label": "설정·편집 언급",
@@ -609,8 +609,8 @@
           },
           {
             "label": "루틴·예약 실행 문제",
-            "count": 12,
-            "share": 18
+            "count": 13,
+            "share": 19
           }
         ],
         "conditions": [
@@ -655,8 +655,8 @@
       "totalFrequency": 20,
       "recentCount": 13,
       "priorCount": 7,
-      "growth": 97.3082125039218,
-      "growthLabel": "+97%, 뚜렷한 변화 아님",
+      "growth": 99.28176418881192,
+      "growthLabel": "+99%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
@@ -731,10 +731,10 @@
     {
       "category": "Energy Management",
       "totalFrequency": 19,
-      "recentCount": 9,
-      "priorCount": 10,
-      "growth": 23.96815489758344,
-      "growthLabel": "+24%, 뚜렷한 변화 아님",
+      "recentCount": 8,
+      "priorCount": 11,
+      "growth": 2.8003503903895277,
+      "growthLabel": "+3%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -806,10 +806,10 @@
     {
       "category": "Energy Management",
       "totalFrequency": 19,
-      "recentCount": 9,
-      "priorCount": 10,
-      "growth": 23.96815489758344,
-      "growthLabel": "+24%, 뚜렷한 변화 아님",
+      "recentCount": 8,
+      "priorCount": 11,
+      "growth": 2.8003503903895277,
+      "growthLabel": "+3%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -880,11 +880,11 @@
   "rising": [
     {
       "category": "UX/UI",
-      "totalFrequency": 378,
-      "recentCount": 207,
-      "priorCount": 171,
-      "growth": 44.56186423458573,
-      "growthLabel": "+45%",
+      "totalFrequency": 379,
+      "recentCount": 205,
+      "priorCount": 174,
+      "growth": 42.46172410175686,
+      "growthLabel": "+42%",
       "trend": "up",
       "representative": {
         "id": "play_en_5aba533e-700b-412a-a5a2-0109222c9c8c",
@@ -959,20 +959,20 @@
   "declining": [
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 922,
+      "totalFrequency": 925,
       "recentCount": 398,
-      "priorCount": 524,
-      "growth": -13.513893902923579,
-      "growthLabel": "-14%",
+      "priorCount": 527,
+      "growth": -13.147497907848626,
+      "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "appstore_us_14968567857",
+        "id": "appstore_gb_14970245096",
         "source": "appstore",
-        "author": "TBone989898",
-        "title": "Garbage app",
-        "text": "Garbage app\nWorst app I’ve ever been forced to download to work my “smart” tv. This app is anything but smart, delayed inputs, constantly telling me it’s offline when it isn’t, the list goes on. I’d rather slam shut a window on my balls than be forced to use this app.",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-28T09:33:50.000Z",
+        "author": "wwqqwwqqwwqqq",
+        "title": "Rubbish",
+        "text": "Rubbish\nKeeps crashing and won’t connect my photos.",
+        "url": "https://apps.apple.com/gb/app/id1222822904",
+        "date": "2026-12-28T17:42:57.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -980,21 +980,21 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 610,
+        "reviewCount": 612,
         "symptoms": [
           {
             "label": "연결되지 않음",
-            "count": 214,
+            "count": 215,
             "share": 35
           },
           {
             "label": "연결 끊김·재연결 반복",
-            "count": 178,
+            "count": 179,
             "share": 29
           },
           {
             "label": "오프라인·꺼짐으로 잘못 표시",
-            "count": 111,
+            "count": 112,
             "share": 18
           }
         ],
@@ -1038,32 +1038,32 @@
   "allRows": [
     {
       "category": "Device Onboarding",
-      "totalFrequency": 164,
+      "totalFrequency": 165,
       "recentCount": 68,
-      "priorCount": 96,
-      "growth": -19.40848914885571,
-      "growthLabel": "-19%, 뚜렷한 변화 아님",
+      "priorCount": 97,
+      "growth": -19.53361298361881,
+      "growthLabel": "-20%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14954033580",
+        "id": "appstore_us_14972435319",
         "source": "appstore",
-        "author": "thissucks222333",
-        "title": "Too personal",
-        "text": "Too personal\nThey desperately want you to set up two-step verification, and they want to have your phone number so they can use it for security and other purposes. I don’t trust these people at all. You could use authenticator applications instead of people’s personal phone numbers. I know this is just a tactic to get my phone number and to get more data from me.",
+        "author": "VlaVyK",
+        "title": "Awful",
+        "text": "Awful\nEvery time it resets the connection to my Samsung TV. I have to delete the device in the app, and re-add it. And even after that it's not guaranteed to work at all.",
         "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-24T17:40:46.000Z",
-        "rating": 1,
+        "date": "2026-12-29T06:12:37.000Z",
+        "rating": 2,
         "category": "Device Onboarding",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 123,
+        "reviewCount": 124,
         "symptoms": [
           {
             "label": "등록·추가 과정 언급",
-            "count": 108,
+            "count": 109,
             "share": 88
           },
           {
@@ -1080,7 +1080,7 @@
         "conditions": [
           {
             "label": "TV",
-            "count": 33,
+            "count": 34,
             "share": 27
           },
           {
@@ -1115,20 +1115,20 @@
     },
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 922,
+      "totalFrequency": 925,
       "recentCount": 398,
-      "priorCount": 524,
-      "growth": -13.513893902923579,
-      "growthLabel": "-14%",
+      "priorCount": 527,
+      "growth": -13.147497907848626,
+      "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "appstore_us_14968567857",
+        "id": "appstore_gb_14970245096",
         "source": "appstore",
-        "author": "TBone989898",
-        "title": "Garbage app",
-        "text": "Garbage app\nWorst app I’ve ever been forced to download to work my “smart” tv. This app is anything but smart, delayed inputs, constantly telling me it’s offline when it isn’t, the list goes on. I’d rather slam shut a window on my balls than be forced to use this app.",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-28T09:33:50.000Z",
+        "author": "wwqqwwqqwwqqq",
+        "title": "Rubbish",
+        "text": "Rubbish\nKeeps crashing and won’t connect my photos.",
+        "url": "https://apps.apple.com/gb/app/id1222822904",
+        "date": "2026-12-28T17:42:57.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -1136,21 +1136,21 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 610,
+        "reviewCount": 612,
         "symptoms": [
           {
             "label": "연결되지 않음",
-            "count": 214,
+            "count": 215,
             "share": 35
           },
           {
             "label": "연결 끊김·재연결 반복",
-            "count": 178,
+            "count": 179,
             "share": 29
           },
           {
             "label": "오프라인·꺼짐으로 잘못 표시",
-            "count": 111,
+            "count": 112,
             "share": 18
           }
         ],
@@ -1192,28 +1192,28 @@
     },
     {
       "category": "Automation & Routine",
-      "totalFrequency": 135,
-      "recentCount": 70,
-      "priorCount": 65,
-      "growth": 14.206555358762806,
-      "growthLabel": "+14%, 뚜렷한 변화 아님",
+      "totalFrequency": 137,
+      "recentCount": 71,
+      "priorCount": 66,
+      "growth": 14.970843140812718,
+      "growthLabel": "+15%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "play_en_3f581013-aba4-4667-b071-755630880e4d",
+        "id": "play_ko_b5783519-c5ce-4422-9566-8de2e6c2daa0",
         "source": "play",
-        "author": "Perry Myers",
+        "author": "신은경",
         "title": "",
-        "text": "Samsung forcing us to pay $4.99 a month so that those of us using Home Assistant can bridge HA to SmartThings is actually going to make me remove all my Z-Wave devices entirely from SmartThings and ditch their proprietary cloud first ecosystem. I've used SmartThings for a decade or so, but shortly will no longer be. My recommendation to anyone looking to do Home automation would be to avoid cloud only convivence as it locks you in and causes problems in the long run. Google Home just as bad.",
+        "text": "어제부터 로봇청소기가 예약시간에 청소가 안되요 청소한다는 알림은 오는데 실행은 안되고 삼성싱스 직접 눌러야 청소가 되는데 이것도 싱스에서는 반응이 늦네요",
         "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-28T18:45:23.645Z",
-        "rating": 1,
+        "date": "2026-12-29T01:14:17.134Z",
+        "rating": 2,
         "category": "Automation & Routine",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 67,
+        "reviewCount": 68,
         "symptoms": [
           {
             "label": "설정·편집 언급",
@@ -1222,8 +1222,8 @@
           },
           {
             "label": "루틴·예약 실행 문제",
-            "count": 12,
-            "share": 18
+            "count": 13,
+            "share": 19
           }
         ],
         "conditions": [
@@ -1264,11 +1264,11 @@
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 378,
-      "recentCount": 207,
-      "priorCount": 171,
-      "growth": 44.56186423458573,
-      "growthLabel": "+45%",
+      "totalFrequency": 379,
+      "recentCount": 205,
+      "priorCount": 174,
+      "growth": 42.46172410175686,
+      "growthLabel": "+42%",
       "trend": "up",
       "representative": {
         "id": "play_en_5aba533e-700b-412a-a5a2-0109222c9c8c",
@@ -1344,8 +1344,8 @@
       "totalFrequency": 139,
       "recentCount": 73,
       "priorCount": 66,
-      "growth": 9.268695455340659,
-      "growthLabel": "+9%, 뚜렷한 변화 아님",
+      "growth": 10.261944002772339,
+      "growthLabel": "+10%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_eb881d70-7f8b-40ee-9347-86f27fafd2f6",
@@ -1421,8 +1421,8 @@
       "totalFrequency": 160,
       "recentCount": 59,
       "priorCount": 101,
-      "growth": -25.78887226151336,
-      "growthLabel": "-26%, 뚜렷한 변화 아님",
+      "growth": -24.982565168416926,
+      "growthLabel": "-25%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_gb_14949806957",
@@ -1495,20 +1495,20 @@
     },
     {
       "category": "Performance",
-      "totalFrequency": 743,
-      "recentCount": 326,
-      "priorCount": 417,
-      "growth": 2.180999489031543,
-      "growthLabel": "+2%, 뚜렷한 변화 아님",
+      "totalFrequency": 745,
+      "recentCount": 329,
+      "priorCount": 416,
+      "growth": 4.732867633774318,
+      "growthLabel": "+5%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14961095882",
-        "source": "appstore",
-        "author": "JugoNy315",
-        "title": "No other option",
-        "text": "No other option\nFreezes all the time delay on everything",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-26T14:26:00.000Z",
+        "id": "play_en_775a7023-f36e-4dd7-904d-3447b0e48df1",
+        "source": "play",
+        "author": "You Know",
+        "title": "",
+        "text": "too much permission and too many glitches",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-29T22:58:07.715Z",
         "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
@@ -1516,7 +1516,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 681,
+        "reviewCount": 684,
         "symptoms": [
           {
             "label": "느림",
@@ -1525,24 +1525,24 @@
           },
           {
             "label": "로딩이 끝나지 않음",
-            "count": 229,
+            "count": 230,
             "share": 34
           },
           {
             "label": "버그·오작동",
-            "count": 131,
-            "share": 19
+            "count": 135,
+            "share": 20
           }
         ],
         "conditions": [
           {
             "label": "앱 업데이트",
-            "count": 124,
+            "count": 123,
             "share": 18
           },
           {
             "label": "TV",
-            "count": 77,
+            "count": 78,
             "share": 11
           },
           {
@@ -1575,8 +1575,8 @@
       "totalFrequency": 20,
       "recentCount": 13,
       "priorCount": 7,
-      "growth": 97.3082125039218,
-      "growthLabel": "+97%, 뚜렷한 변화 아님",
+      "growth": 99.28176418881192,
+      "growthLabel": "+99%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
@@ -1650,10 +1650,10 @@
     {
       "category": "Security & Privacy",
       "totalFrequency": 141,
-      "recentCount": 69,
-      "priorCount": 72,
-      "growth": 8.838001526725424,
-      "growthLabel": "+9%, 뚜렷한 변화 아님",
+      "recentCount": 68,
+      "priorCount": 73,
+      "growth": 6.677681639386002,
+      "growthLabel": "+7%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_6653f35d-2c30-4f94-b207-47fc97e2f58c",
@@ -1729,8 +1729,8 @@
       "totalFrequency": 3,
       "recentCount": 2,
       "priorCount": 1,
-      "growth": 90.47619047619047,
-      "growthLabel": "+90%, 뚜렷한 변화 아님",
+      "growth": 92.13349225268178,
+      "growthLabel": "+92%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_us_14631191379",
@@ -1756,10 +1756,10 @@
     {
       "category": "Energy Management",
       "totalFrequency": 19,
-      "recentCount": 9,
-      "priorCount": 10,
-      "growth": 23.96815489758344,
-      "growthLabel": "+24%, 뚜렷한 변화 아님",
+      "recentCount": 8,
+      "priorCount": 11,
+      "growth": 2.8003503903895277,
+      "growthLabel": "+3%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -1829,20 +1829,20 @@
   "insights": {
     "mostUrgent": {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 922,
+      "totalFrequency": 925,
       "recentCount": 398,
-      "priorCount": 524,
-      "growth": -13.513893902923579,
-      "growthLabel": "-14%",
+      "priorCount": 527,
+      "growth": -13.147497907848626,
+      "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "appstore_us_14968567857",
+        "id": "appstore_gb_14970245096",
         "source": "appstore",
-        "author": "TBone989898",
-        "title": "Garbage app",
-        "text": "Garbage app\nWorst app I’ve ever been forced to download to work my “smart” tv. This app is anything but smart, delayed inputs, constantly telling me it’s offline when it isn’t, the list goes on. I’d rather slam shut a window on my balls than be forced to use this app.",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-28T09:33:50.000Z",
+        "author": "wwqqwwqqwwqqq",
+        "title": "Rubbish",
+        "text": "Rubbish\nKeeps crashing and won’t connect my photos.",
+        "url": "https://apps.apple.com/gb/app/id1222822904",
+        "date": "2026-12-28T17:42:57.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -1850,21 +1850,21 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 610,
+        "reviewCount": 612,
         "symptoms": [
           {
             "label": "연결되지 않음",
-            "count": 214,
+            "count": 215,
             "share": 35
           },
           {
             "label": "연결 끊김·재연결 반복",
-            "count": 178,
+            "count": 179,
             "share": 29
           },
           {
             "label": "오프라인·꺼짐으로 잘못 표시",
-            "count": 111,
+            "count": 112,
             "share": 18
           }
         ],
@@ -1907,20 +1907,20 @@
     },
     "second": {
       "category": "Performance",
-      "totalFrequency": 743,
-      "recentCount": 326,
-      "priorCount": 417,
-      "growth": 2.180999489031543,
-      "growthLabel": "+2%, 뚜렷한 변화 아님",
+      "totalFrequency": 745,
+      "recentCount": 329,
+      "priorCount": 416,
+      "growth": 4.732867633774318,
+      "growthLabel": "+5%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14961095882",
-        "source": "appstore",
-        "author": "JugoNy315",
-        "title": "No other option",
-        "text": "No other option\nFreezes all the time delay on everything",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-26T14:26:00.000Z",
+        "id": "play_en_775a7023-f36e-4dd7-904d-3447b0e48df1",
+        "source": "play",
+        "author": "You Know",
+        "title": "",
+        "text": "too much permission and too many glitches",
+        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+        "date": "2026-12-29T22:58:07.715Z",
         "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
@@ -1928,7 +1928,7 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 681,
+        "reviewCount": 684,
         "symptoms": [
           {
             "label": "느림",
@@ -1937,24 +1937,24 @@
           },
           {
             "label": "로딩이 끝나지 않음",
-            "count": 229,
+            "count": 230,
             "share": 34
           },
           {
             "label": "버그·오작동",
-            "count": 131,
-            "share": 19
+            "count": 135,
+            "share": 20
           }
         ],
         "conditions": [
           {
             "label": "앱 업데이트",
-            "count": 124,
+            "count": 123,
             "share": 18
           },
           {
             "label": "TV",
-            "count": 77,
+            "count": 78,
             "share": 11
           },
           {
@@ -1984,7 +1984,7 @@
       "rank": 2
     },
     "urgentShare": 33,
-    "urgentGapToSecond": 72,
+    "urgentGapToSecond": 69,
     "churnHits": [
       {
         "item": {
@@ -2131,15 +2131,15 @@
       }
     ],
     "competitorLossCount": 4,
-    "competitorMentionCount": 51,
+    "competitorMentionCount": 52,
     "nextReleasePriority": [
       {
         "category": "UX/UI",
-        "totalFrequency": 378,
-        "recentCount": 207,
-        "priorCount": 171,
-        "growth": 44.56186423458573,
-        "growthLabel": "+45%",
+        "totalFrequency": 379,
+        "recentCount": 205,
+        "priorCount": 174,
+        "growth": 42.46172410175686,
+        "growthLabel": "+42%",
         "trend": "up",
         "representative": {
           "id": "play_en_5aba533e-700b-412a-a5a2-0109222c9c8c",
@@ -2212,13 +2212,13 @@
         "rank": 3
       }
     ],
-    "totalPainItems": 2824
+    "totalPainItems": 2833
   },
   "executiveSummary": [
-    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2824건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 398건(수집량 보정 증감률 -14%)으로 나타났다.",
-    "2위는 \"Performance\"로 12개월 누적 743건, 최근 3개월 326건(수집량 보정 증감률 +2%, 뚜렷한 변화 아님)이다.",
+    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2833건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 398건(수집량 보정 증감률 -13%)으로 나타났다.",
+    "2위는 \"Performance\"로 12개월 누적 745건, 최근 3개월 329건(수집량 보정 증감률 +5%, 뚜렷한 변화 아님)이다.",
     "일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(14건)하여 이탈 위험 신호가 관측된다.",
-    "경쟁/대체 플랫폼이 언급된 부정 VOC는 51건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.",
+    "경쟁/대체 플랫폼이 언급된 부정 VOC는 52건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.",
     "차기 릴리즈에서는 수집량을 보정해도 증가가 뚜렷한 UX/UI 항목을 우선 검토 대상으로 제안한다."
   ]
 }
