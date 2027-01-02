@@ -1,17 +1,17 @@
 {
   "sourceCounts": {
-    "smartthings_community": 1690,
-    "other_forum_home_assistant": 306,
-    "play": 7769,
-    "appstore": 3155
+    "smartthings_community": 1697,
+    "other_forum_home_assistant": 307,
+    "appstore": 3167,
+    "play": 7795
   },
   "limitations": {
-    "forumCount": 613,
-    "uncategorizedCount": 3370,
+    "forumCount": 616,
+    "uncategorizedCount": 3383,
     "uncoveredTopics": [
       {
         "label": "로그인·계정",
-        "count": 284
+        "count": 285
       },
       {
         "label": "광고·리뷰 요청",
@@ -22,31 +22,31 @@
         "count": 110
       }
     ],
-    "recentMonthlyVolume": 2017,
-    "priorMonthlyVolume": 749
+    "recentMonthlyVolume": 2010,
+    "priorMonthlyVolume": 757
   },
-  "generatedAt": "2027-01-01T00:23:30.809Z",
-  "windowStart": "2026-01-01T00:23:30.809Z",
-  "recentStart": "2026-10-01T00:23:30.809Z",
-  "totalPainItems": 2850,
-  "totalRawItems": 12920,
+  "generatedAt": "2027-01-02T00:39:24.325Z",
+  "windowStart": "2026-01-02T00:39:24.325Z",
+  "recentStart": "2026-10-02T00:39:24.325Z",
+  "totalPainItems": 2861,
+  "totalRawItems": 12966,
   "top10": [
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 932,
-      "recentCount": 405,
-      "priorCount": 527,
-      "growth": -13.026943130963286,
+      "totalFrequency": 934,
+      "recentCount": 404,
+      "priorCount": 530,
+      "growth": -12.639760313246951,
       "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "play_en_0969a22f-b0ab-44a3-af91-0de6633f4349",
-        "source": "play",
-        "author": "Anders Lejon",
-        "title": "",
-        "text": "Keeps disconnecting from my device, changed to Home Assistant integration that worked perfectly but Samsung started to charge monthly for access to SmartThings. Luckily my device supported local ip control so I could completely migrate without having to rely on a paid subscription to get the same functionality as the app/but more reliable.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-30T08:33:52.818Z",
+        "id": "appstore_us_14980160400",
+        "source": "appstore",
+        "author": "Tomland",
+        "title": "Worthless",
+        "text": "Worthless\nOne would expect the same people who produce hi-tech appliances would be able to make an app that works. Nope. App continuously can’t find the TV (“offline”), when in fact it is clearly connected to my internet. No amount of restarting, reconnecting, or tribal dancing will connect the app to its “smart” TV. Samsung should rename themselves to Samsucks and end the charade.",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T00:16:34.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -63,19 +63,19 @@
           },
           {
             "label": "연결 끊김·재연결 반복",
-            "count": 181,
-            "share": 29
+            "count": 182,
+            "share": 30
           },
           {
             "label": "오프라인·꺼짐으로 잘못 표시",
-            "count": 112,
+            "count": 113,
             "share": 18
           }
         ],
         "conditions": [
           {
             "label": "TV",
-            "count": 186,
+            "count": 187,
             "share": 30
           },
           {
@@ -111,28 +111,28 @@
     },
     {
       "category": "Performance",
-      "totalFrequency": 751,
-      "recentCount": 336,
-      "priorCount": 415,
-      "growth": 5.85590220607124,
-      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "totalFrequency": 752,
+      "recentCount": 331,
+      "priorCount": 421,
+      "growth": 4.720846265307688,
+      "growthLabel": "+5%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14978658137",
+        "id": "appstore_us_14981492001",
         "source": "appstore",
-        "author": "Camillis pizza",
-        "title": "A bit slow",
-        "text": "A bit slow\nThe app is slow and if I leave it temporarily to do something it does not pick up where it left off. Instead it goes back to the Home Screen almost immediately when you only briefly leave the app. It doesn’t make sense for the remote control to take so long to load.",
+        "author": "Adey",
+        "title": "Never loads",
+        "text": "Never loads\nApp is so glitchy - I can never load the devices.",
         "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-30T16:26:47.000Z",
-        "rating": 2,
+        "date": "2026-12-31T08:47:15.000Z",
+        "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 689,
+        "reviewCount": 690,
         "symptoms": [
           {
             "label": "느림",
@@ -141,12 +141,12 @@
           },
           {
             "label": "로딩이 끝나지 않음",
-            "count": 232,
+            "count": 233,
             "share": 34
           },
           {
             "label": "버그·오작동",
-            "count": 137,
+            "count": 138,
             "share": 20
           }
         ],
@@ -189,37 +189,37 @@
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 381,
-      "recentCount": 207,
-      "priorCount": 174,
-      "growth": 42.45303856297329,
-      "growthLabel": "+42%",
+      "totalFrequency": 384,
+      "recentCount": 205,
+      "priorCount": 179,
+      "growth": 39.54112209332439,
+      "growthLabel": "+40%",
       "trend": "up",
       "representative": {
-        "id": "play_en_dc8f1bef-942d-4a26-8e74-e3b66de295e0",
-        "source": "play",
-        "author": "Phil",
-        "title": "",
-        "text": "You don't need my exact location to set up wifi on a new TV. Terrible UX",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-30T19:58:29.240Z",
-        "rating": 1,
+        "id": "appstore_us_14982242841",
+        "source": "appstore",
+        "author": "Caymanman",
+        "title": "Built to make you pay",
+        "text": "Built to make you pay\nIt is purposely designed to not work very well unless you pay for a subscription. It does most things if you work your way through the menu, but it is definitely no Apple product! Generally poorly designed and clunky.",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T12:50:18.000Z",
+        "rating": 2,
         "category": "UX/UI",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 366,
+        "reviewCount": 369,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
-            "count": 154,
+            "count": 155,
             "share": 42
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 143,
+            "count": 145,
             "share": 39
           },
           {
@@ -231,13 +231,13 @@
         "conditions": [
           {
             "label": "앱 업데이트",
-            "count": 79,
+            "count": 80,
             "share": 22
           },
           {
             "label": "TV",
-            "count": 60,
-            "share": 16
+            "count": 61,
+            "share": 17
           },
           {
             "label": "세탁기·건조기",
@@ -248,14 +248,14 @@
         "example": {
           "label": "화면·디자인 언급",
           "item": {
-            "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+            "id": "play_en_dc8f1bef-942d-4a26-8e74-e3b66de295e0",
             "source": "play",
-            "author": "Marko D (Marko)",
+            "author": "Phil",
             "title": "",
-            "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+            "text": "You don't need my exact location to set up wifi on a new TV. Terrible UX",
             "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-            "date": "2026-12-24T13:32:12.424Z",
-            "rating": 2,
+            "date": "2026-12-30T19:58:29.240Z",
+            "rating": 1,
             "category": "UX/UI",
             "sentiment": "negative",
             "pain": true,
@@ -267,32 +267,32 @@
     },
     {
       "category": "Device Onboarding",
-      "totalFrequency": 165,
-      "recentCount": 68,
-      "priorCount": 97,
-      "growth": -20.609643259945386,
-      "growthLabel": "-21%, 뚜렷한 변화 아님",
+      "totalFrequency": 167,
+      "recentCount": 69,
+      "priorCount": 98,
+      "growth": -18.78637298353064,
+      "growthLabel": "-19%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14972435319",
+        "id": "appstore_gb_14981592765",
         "source": "appstore",
-        "author": "VlaVyK",
-        "title": "Awful",
-        "text": "Awful\nEvery time it resets the connection to my Samsung TV. I have to delete the device in the app, and re-add it. And even after that it's not guaranteed to work at all.",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-29T06:12:37.000Z",
-        "rating": 2,
+        "author": "Em12378",
+        "title": "Frustrating, hassling and inconvenient",
+        "text": "Frustrating, hassling and inconvenient\nGenuinely the most hassling installation process ever. I bought this TV thinking it would be like any other smart TV that you just go to settings and connect the WIFI that way, its a multiple step process that you should be able to opt out of because i genuinely don’t care to use my phone to control my TV. I’m not old by any means but setting up an account, typing multiple pins and wifi is not easy nor convenient as it says when it repeatedly tells you something went wrong.",
+        "url": "https://apps.apple.com/gb/app/id1222822904",
+        "date": "2026-12-31T09:25:00.000Z",
+        "rating": 1,
         "category": "Device Onboarding",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 124,
+        "reviewCount": 126,
         "symptoms": [
           {
             "label": "등록·추가 과정 언급",
-            "count": 109,
+            "count": 111,
             "share": 88
           },
           {
@@ -309,12 +309,12 @@
         "conditions": [
           {
             "label": "TV",
-            "count": 34,
-            "share": 27
+            "count": 36,
+            "share": 29
           },
           {
             "label": "로그인·계정",
-            "count": 26,
+            "count": 27,
             "share": 21
           },
           {
@@ -326,13 +326,13 @@
         "example": {
           "label": "등록·추가 과정 언급",
           "item": {
-            "id": "play_en_e0c7d5ba-8a2c-4288-811a-6f33ae0c5b96",
-            "source": "play",
-            "author": "Joe Brown",
-            "title": "",
-            "text": "all of my door locks stopped working and I cant add them back.",
-            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-            "date": "2026-12-20T17:48:15.709Z",
+            "id": "appstore_gb_14980869543",
+            "source": "appstore",
+            "author": "James dallimore",
+            "title": "Smart things",
+            "text": "Smart things\nHate the fact I even had to download an app to watch tv, what’s wrong with just using the control?! What a waste of time and energy and frustration to set up",
+            "url": "https://apps.apple.com/gb/app/id1222822904",
+            "date": "2026-12-31T04:31:19.000Z",
             "rating": 1,
             "category": "Device Onboarding",
             "sentiment": "negative",
@@ -348,8 +348,8 @@
       "totalFrequency": 160,
       "recentCount": 59,
       "priorCount": 101,
-      "growth": -25.766054120545512,
-      "growthLabel": "-26%, 뚜렷한 변화 아님",
+      "growth": -24.634321507066804,
+      "growthLabel": "-25%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_gb_14949806957",
@@ -422,12 +422,85 @@
       "rank": 5
     },
     {
+      "category": "Automation & Routine",
+      "totalFrequency": 141,
+      "recentCount": 75,
+      "priorCount": 66,
+      "growth": 20.325076153962264,
+      "growthLabel": "+20%, 뚜렷한 변화 아님",
+      "trend": "flat",
+      "representative": {
+        "id": "appstore_us_14982102573",
+        "source": "appstore",
+        "author": "Alex 0FL",
+        "title": "Ads in their apps",
+        "text": "Ads in their apps\nAny company putting ads in their automation apps app gets 1 star",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T12:11:06.000Z",
+        "rating": 1,
+        "category": "Automation & Routine",
+        "sentiment": "negative",
+        "pain": true,
+        "occurrences": 1
+      },
+      "symptomSummary": {
+        "reviewCount": 71,
+        "symptoms": [
+          {
+            "label": "설정·편집 언급",
+            "count": 17,
+            "share": 24
+          },
+          {
+            "label": "루틴·예약 실행 문제",
+            "count": 13,
+            "share": 18
+          }
+        ],
+        "conditions": [
+          {
+            "label": "에어컨",
+            "count": 11,
+            "share": 15
+          },
+          {
+            "label": "앱 업데이트",
+            "count": 8,
+            "share": 11
+          },
+          {
+            "label": "조명·플러그",
+            "count": 6,
+            "share": 8
+          }
+        ],
+        "example": {
+          "label": "설정·편집 언급",
+          "item": {
+            "id": "play_ko_818b9199-31cb-4ed8-8470-5f9a66293709",
+            "source": "play",
+            "author": "now",
+            "title": "",
+            "text": "자동화 루틴 복사해서 새로 만들려고 하면 저장이 안됩니다 계속 임시저장만 되는데 오류같아요",
+            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+            "date": "2026-12-07T02:26:06.484Z",
+            "rating": 1,
+            "category": "Automation & Routine",
+            "sentiment": "negative",
+            "pain": true,
+            "occurrences": 1
+          }
+        }
+      },
+      "rank": 6
+    },
+    {
       "category": "Security & Privacy",
       "totalFrequency": 141,
       "recentCount": 68,
       "priorCount": 73,
-      "growth": 5.7498813649213165,
-      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "growth": 7.1969091140855035,
+      "growthLabel": "+7%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_6653f35d-2c30-4f94-b207-47fc97e2f58c",
@@ -497,88 +570,15 @@
           }
         }
       },
-      "rank": 6
-    },
-    {
-      "category": "Automation & Routine",
-      "totalFrequency": 139,
-      "recentCount": 73,
-      "priorCount": 66,
-      "growth": 15.941583553596761,
-      "growthLabel": "+16%, 뚜렷한 변화 아님",
-      "trend": "flat",
-      "representative": {
-        "id": "appstore_gb_14974666700",
-        "source": "appstore",
-        "author": "David Cousins",
-        "title": "Beware",
-        "text": "Beware\nSamsung is now charging you to access your own devices if you want to use home automation software like Home Assistant. So if you’re thinking about buying an expensive Samsung appliance just think about what feature they’ll disable and put behind a paywall next before you make that purchase.",
-        "url": "https://apps.apple.com/gb/app/id1222822904",
-        "date": "2026-12-29T17:56:47.000Z",
-        "rating": 1,
-        "category": "Automation & Routine",
-        "sentiment": "negative",
-        "pain": true,
-        "occurrences": 1
-      },
-      "symptomSummary": {
-        "reviewCount": 69,
-        "symptoms": [
-          {
-            "label": "설정·편집 언급",
-            "count": 17,
-            "share": 25
-          },
-          {
-            "label": "루틴·예약 실행 문제",
-            "count": 13,
-            "share": 19
-          }
-        ],
-        "conditions": [
-          {
-            "label": "에어컨",
-            "count": 11,
-            "share": 16
-          },
-          {
-            "label": "앱 업데이트",
-            "count": 8,
-            "share": 12
-          },
-          {
-            "label": "조명·플러그",
-            "count": 6,
-            "share": 9
-          }
-        ],
-        "example": {
-          "label": "설정·편집 언급",
-          "item": {
-            "id": "play_ko_818b9199-31cb-4ed8-8470-5f9a66293709",
-            "source": "play",
-            "author": "now",
-            "title": "",
-            "text": "자동화 루틴 복사해서 새로 만들려고 하면 저장이 안됩니다 계속 임시저장만 되는데 오류같아요",
-            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-            "date": "2026-12-07T02:26:06.484Z",
-            "rating": 1,
-            "category": "Automation & Routine",
-            "sentiment": "negative",
-            "pain": true,
-            "occurrences": 1
-          }
-        }
-      },
       "rank": 7
     },
     {
       "category": "Multi-brand Integration",
-      "totalFrequency": 139,
-      "recentCount": 73,
+      "totalFrequency": 140,
+      "recentCount": 74,
       "priorCount": 66,
-      "growth": 7.851700158468078,
-      "growthLabel": "+8%, 뚜렷한 변화 아님",
+      "growth": 10.308007831994171,
+      "growthLabel": "+10%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_eb881d70-7f8b-40ee-9347-86f27fafd2f6",
@@ -655,8 +655,8 @@
       "totalFrequency": 20,
       "recentCount": 13,
       "priorCount": 7,
-      "growth": 97.01519330952443,
-      "growthLabel": "+97%, 뚜렷한 변화 아님",
+      "growth": 100.88416402235904,
+      "growthLabel": "+101%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
@@ -733,8 +733,8 @@
       "totalFrequency": 19,
       "recentCount": 8,
       "priorCount": 11,
-      "growth": 1.773284228724492,
-      "growthLabel": "+2%, 뚜렷한 변화 아님",
+      "growth": 3.5391714163863552,
+      "growthLabel": "+4%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -808,8 +808,8 @@
       "totalFrequency": 19,
       "recentCount": 8,
       "priorCount": 11,
-      "growth": 1.773284228724492,
-      "growthLabel": "+2%, 뚜렷한 변화 아님",
+      "growth": 3.5391714163863552,
+      "growthLabel": "+4%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -880,37 +880,37 @@
   "rising": [
     {
       "category": "UX/UI",
-      "totalFrequency": 381,
-      "recentCount": 207,
-      "priorCount": 174,
-      "growth": 42.45303856297329,
-      "growthLabel": "+42%",
+      "totalFrequency": 384,
+      "recentCount": 205,
+      "priorCount": 179,
+      "growth": 39.54112209332439,
+      "growthLabel": "+40%",
       "trend": "up",
       "representative": {
-        "id": "play_en_dc8f1bef-942d-4a26-8e74-e3b66de295e0",
-        "source": "play",
-        "author": "Phil",
-        "title": "",
-        "text": "You don't need my exact location to set up wifi on a new TV. Terrible UX",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-30T19:58:29.240Z",
-        "rating": 1,
+        "id": "appstore_us_14982242841",
+        "source": "appstore",
+        "author": "Caymanman",
+        "title": "Built to make you pay",
+        "text": "Built to make you pay\nIt is purposely designed to not work very well unless you pay for a subscription. It does most things if you work your way through the menu, but it is definitely no Apple product! Generally poorly designed and clunky.",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T12:50:18.000Z",
+        "rating": 2,
         "category": "UX/UI",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 366,
+        "reviewCount": 369,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
-            "count": 154,
+            "count": 155,
             "share": 42
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 143,
+            "count": 145,
             "share": 39
           },
           {
@@ -922,13 +922,13 @@
         "conditions": [
           {
             "label": "앱 업데이트",
-            "count": 79,
+            "count": 80,
             "share": 22
           },
           {
             "label": "TV",
-            "count": 60,
-            "share": 16
+            "count": 61,
+            "share": 17
           },
           {
             "label": "세탁기·건조기",
@@ -939,14 +939,14 @@
         "example": {
           "label": "화면·디자인 언급",
           "item": {
-            "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+            "id": "play_en_dc8f1bef-942d-4a26-8e74-e3b66de295e0",
             "source": "play",
-            "author": "Marko D (Marko)",
+            "author": "Phil",
             "title": "",
-            "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+            "text": "You don't need my exact location to set up wifi on a new TV. Terrible UX",
             "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-            "date": "2026-12-24T13:32:12.424Z",
-            "rating": 2,
+            "date": "2026-12-30T19:58:29.240Z",
+            "rating": 1,
             "category": "UX/UI",
             "sentiment": "negative",
             "pain": true,
@@ -959,20 +959,20 @@
   "declining": [
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 932,
-      "recentCount": 405,
-      "priorCount": 527,
-      "growth": -13.026943130963286,
+      "totalFrequency": 934,
+      "recentCount": 404,
+      "priorCount": 530,
+      "growth": -12.639760313246951,
       "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "play_en_0969a22f-b0ab-44a3-af91-0de6633f4349",
-        "source": "play",
-        "author": "Anders Lejon",
-        "title": "",
-        "text": "Keeps disconnecting from my device, changed to Home Assistant integration that worked perfectly but Samsung started to charge monthly for access to SmartThings. Luckily my device supported local ip control so I could completely migrate without having to rely on a paid subscription to get the same functionality as the app/but more reliable.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-30T08:33:52.818Z",
+        "id": "appstore_us_14980160400",
+        "source": "appstore",
+        "author": "Tomland",
+        "title": "Worthless",
+        "text": "Worthless\nOne would expect the same people who produce hi-tech appliances would be able to make an app that works. Nope. App continuously can’t find the TV (“offline”), when in fact it is clearly connected to my internet. No amount of restarting, reconnecting, or tribal dancing will connect the app to its “smart” TV. Samsung should rename themselves to Samsucks and end the charade.",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T00:16:34.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -989,19 +989,19 @@
           },
           {
             "label": "연결 끊김·재연결 반복",
-            "count": 181,
-            "share": 29
+            "count": 182,
+            "share": 30
           },
           {
             "label": "오프라인·꺼짐으로 잘못 표시",
-            "count": 112,
+            "count": 113,
             "share": 18
           }
         ],
         "conditions": [
           {
             "label": "TV",
-            "count": 186,
+            "count": 187,
             "share": 30
           },
           {
@@ -1038,32 +1038,32 @@
   "allRows": [
     {
       "category": "Device Onboarding",
-      "totalFrequency": 165,
-      "recentCount": 68,
-      "priorCount": 97,
-      "growth": -20.609643259945386,
-      "growthLabel": "-21%, 뚜렷한 변화 아님",
+      "totalFrequency": 167,
+      "recentCount": 69,
+      "priorCount": 98,
+      "growth": -18.78637298353064,
+      "growthLabel": "-19%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14972435319",
+        "id": "appstore_gb_14981592765",
         "source": "appstore",
-        "author": "VlaVyK",
-        "title": "Awful",
-        "text": "Awful\nEvery time it resets the connection to my Samsung TV. I have to delete the device in the app, and re-add it. And even after that it's not guaranteed to work at all.",
-        "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-29T06:12:37.000Z",
-        "rating": 2,
+        "author": "Em12378",
+        "title": "Frustrating, hassling and inconvenient",
+        "text": "Frustrating, hassling and inconvenient\nGenuinely the most hassling installation process ever. I bought this TV thinking it would be like any other smart TV that you just go to settings and connect the WIFI that way, its a multiple step process that you should be able to opt out of because i genuinely don’t care to use my phone to control my TV. I’m not old by any means but setting up an account, typing multiple pins and wifi is not easy nor convenient as it says when it repeatedly tells you something went wrong.",
+        "url": "https://apps.apple.com/gb/app/id1222822904",
+        "date": "2026-12-31T09:25:00.000Z",
+        "rating": 1,
         "category": "Device Onboarding",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 124,
+        "reviewCount": 126,
         "symptoms": [
           {
             "label": "등록·추가 과정 언급",
-            "count": 109,
+            "count": 111,
             "share": 88
           },
           {
@@ -1080,12 +1080,12 @@
         "conditions": [
           {
             "label": "TV",
-            "count": 34,
-            "share": 27
+            "count": 36,
+            "share": 29
           },
           {
             "label": "로그인·계정",
-            "count": 26,
+            "count": 27,
             "share": 21
           },
           {
@@ -1097,13 +1097,13 @@
         "example": {
           "label": "등록·추가 과정 언급",
           "item": {
-            "id": "play_en_e0c7d5ba-8a2c-4288-811a-6f33ae0c5b96",
-            "source": "play",
-            "author": "Joe Brown",
-            "title": "",
-            "text": "all of my door locks stopped working and I cant add them back.",
-            "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-            "date": "2026-12-20T17:48:15.709Z",
+            "id": "appstore_gb_14980869543",
+            "source": "appstore",
+            "author": "James dallimore",
+            "title": "Smart things",
+            "text": "Smart things\nHate the fact I even had to download an app to watch tv, what’s wrong with just using the control?! What a waste of time and energy and frustration to set up",
+            "url": "https://apps.apple.com/gb/app/id1222822904",
+            "date": "2026-12-31T04:31:19.000Z",
             "rating": 1,
             "category": "Device Onboarding",
             "sentiment": "negative",
@@ -1115,20 +1115,20 @@
     },
     {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 932,
-      "recentCount": 405,
-      "priorCount": 527,
-      "growth": -13.026943130963286,
+      "totalFrequency": 934,
+      "recentCount": 404,
+      "priorCount": 530,
+      "growth": -12.639760313246951,
       "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "play_en_0969a22f-b0ab-44a3-af91-0de6633f4349",
-        "source": "play",
-        "author": "Anders Lejon",
-        "title": "",
-        "text": "Keeps disconnecting from my device, changed to Home Assistant integration that worked perfectly but Samsung started to charge monthly for access to SmartThings. Luckily my device supported local ip control so I could completely migrate without having to rely on a paid subscription to get the same functionality as the app/but more reliable.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-30T08:33:52.818Z",
+        "id": "appstore_us_14980160400",
+        "source": "appstore",
+        "author": "Tomland",
+        "title": "Worthless",
+        "text": "Worthless\nOne would expect the same people who produce hi-tech appliances would be able to make an app that works. Nope. App continuously can’t find the TV (“offline”), when in fact it is clearly connected to my internet. No amount of restarting, reconnecting, or tribal dancing will connect the app to its “smart” TV. Samsung should rename themselves to Samsucks and end the charade.",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T00:16:34.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -1145,19 +1145,19 @@
           },
           {
             "label": "연결 끊김·재연결 반복",
-            "count": 181,
-            "share": 29
+            "count": 182,
+            "share": 30
           },
           {
             "label": "오프라인·꺼짐으로 잘못 표시",
-            "count": 112,
+            "count": 113,
             "share": 18
           }
         ],
         "conditions": [
           {
             "label": "TV",
-            "count": 186,
+            "count": 187,
             "share": 30
           },
           {
@@ -1192,20 +1192,20 @@
     },
     {
       "category": "Automation & Routine",
-      "totalFrequency": 139,
-      "recentCount": 73,
+      "totalFrequency": 141,
+      "recentCount": 75,
       "priorCount": 66,
-      "growth": 15.941583553596761,
-      "growthLabel": "+16%, 뚜렷한 변화 아님",
+      "growth": 20.325076153962264,
+      "growthLabel": "+20%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_gb_14974666700",
+        "id": "appstore_us_14982102573",
         "source": "appstore",
-        "author": "David Cousins",
-        "title": "Beware",
-        "text": "Beware\nSamsung is now charging you to access your own devices if you want to use home automation software like Home Assistant. So if you’re thinking about buying an expensive Samsung appliance just think about what feature they’ll disable and put behind a paywall next before you make that purchase.",
-        "url": "https://apps.apple.com/gb/app/id1222822904",
-        "date": "2026-12-29T17:56:47.000Z",
+        "author": "Alex 0FL",
+        "title": "Ads in their apps",
+        "text": "Ads in their apps\nAny company putting ads in their automation apps app gets 1 star",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T12:11:06.000Z",
         "rating": 1,
         "category": "Automation & Routine",
         "sentiment": "negative",
@@ -1213,34 +1213,34 @@
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 69,
+        "reviewCount": 71,
         "symptoms": [
           {
             "label": "설정·편집 언급",
             "count": 17,
-            "share": 25
+            "share": 24
           },
           {
             "label": "루틴·예약 실행 문제",
             "count": 13,
-            "share": 19
+            "share": 18
           }
         ],
         "conditions": [
           {
             "label": "에어컨",
             "count": 11,
-            "share": 16
+            "share": 15
           },
           {
             "label": "앱 업데이트",
             "count": 8,
-            "share": 12
+            "share": 11
           },
           {
             "label": "조명·플러그",
             "count": 6,
-            "share": 9
+            "share": 8
           }
         ],
         "example": {
@@ -1264,37 +1264,37 @@
     },
     {
       "category": "UX/UI",
-      "totalFrequency": 381,
-      "recentCount": 207,
-      "priorCount": 174,
-      "growth": 42.45303856297329,
-      "growthLabel": "+42%",
+      "totalFrequency": 384,
+      "recentCount": 205,
+      "priorCount": 179,
+      "growth": 39.54112209332439,
+      "growthLabel": "+40%",
       "trend": "up",
       "representative": {
-        "id": "play_en_dc8f1bef-942d-4a26-8e74-e3b66de295e0",
-        "source": "play",
-        "author": "Phil",
-        "title": "",
-        "text": "You don't need my exact location to set up wifi on a new TV. Terrible UX",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-30T19:58:29.240Z",
-        "rating": 1,
+        "id": "appstore_us_14982242841",
+        "source": "appstore",
+        "author": "Caymanman",
+        "title": "Built to make you pay",
+        "text": "Built to make you pay\nIt is purposely designed to not work very well unless you pay for a subscription. It does most things if you work your way through the menu, but it is definitely no Apple product! Generally poorly designed and clunky.",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T12:50:18.000Z",
+        "rating": 2,
         "category": "UX/UI",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 366,
+        "reviewCount": 369,
         "symptoms": [
           {
             "label": "화면·디자인 언급",
-            "count": 154,
+            "count": 155,
             "share": 42
           },
           {
             "label": "사용이 어렵거나 복잡함",
-            "count": 143,
+            "count": 145,
             "share": 39
           },
           {
@@ -1306,13 +1306,13 @@
         "conditions": [
           {
             "label": "앱 업데이트",
-            "count": 79,
+            "count": 80,
             "share": 22
           },
           {
             "label": "TV",
-            "count": 60,
-            "share": 16
+            "count": 61,
+            "share": 17
           },
           {
             "label": "세탁기·건조기",
@@ -1323,14 +1323,14 @@
         "example": {
           "label": "화면·디자인 언급",
           "item": {
-            "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+            "id": "play_en_dc8f1bef-942d-4a26-8e74-e3b66de295e0",
             "source": "play",
-            "author": "Marko D (Marko)",
+            "author": "Phil",
             "title": "",
-            "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+            "text": "You don't need my exact location to set up wifi on a new TV. Terrible UX",
             "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-            "date": "2026-12-24T13:32:12.424Z",
-            "rating": 2,
+            "date": "2026-12-30T19:58:29.240Z",
+            "rating": 1,
             "category": "UX/UI",
             "sentiment": "negative",
             "pain": true,
@@ -1341,11 +1341,11 @@
     },
     {
       "category": "Multi-brand Integration",
-      "totalFrequency": 139,
-      "recentCount": 73,
+      "totalFrequency": 140,
+      "recentCount": 74,
       "priorCount": 66,
-      "growth": 7.851700158468078,
-      "growthLabel": "+8%, 뚜렷한 변화 아님",
+      "growth": 10.308007831994171,
+      "growthLabel": "+10%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_eb881d70-7f8b-40ee-9347-86f27fafd2f6",
@@ -1421,8 +1421,8 @@
       "totalFrequency": 160,
       "recentCount": 59,
       "priorCount": 101,
-      "growth": -25.766054120545512,
-      "growthLabel": "-26%, 뚜렷한 변화 아님",
+      "growth": -24.634321507066804,
+      "growthLabel": "-25%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_gb_14949806957",
@@ -1495,28 +1495,28 @@
     },
     {
       "category": "Performance",
-      "totalFrequency": 751,
-      "recentCount": 336,
-      "priorCount": 415,
-      "growth": 5.85590220607124,
-      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "totalFrequency": 752,
+      "recentCount": 331,
+      "priorCount": 421,
+      "growth": 4.720846265307688,
+      "growthLabel": "+5%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14978658137",
+        "id": "appstore_us_14981492001",
         "source": "appstore",
-        "author": "Camillis pizza",
-        "title": "A bit slow",
-        "text": "A bit slow\nThe app is slow and if I leave it temporarily to do something it does not pick up where it left off. Instead it goes back to the Home Screen almost immediately when you only briefly leave the app. It doesn’t make sense for the remote control to take so long to load.",
+        "author": "Adey",
+        "title": "Never loads",
+        "text": "Never loads\nApp is so glitchy - I can never load the devices.",
         "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-30T16:26:47.000Z",
-        "rating": 2,
+        "date": "2026-12-31T08:47:15.000Z",
+        "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 689,
+        "reviewCount": 690,
         "symptoms": [
           {
             "label": "느림",
@@ -1525,12 +1525,12 @@
           },
           {
             "label": "로딩이 끝나지 않음",
-            "count": 232,
+            "count": 233,
             "share": 34
           },
           {
             "label": "버그·오작동",
-            "count": 137,
+            "count": 138,
             "share": 20
           }
         ],
@@ -1575,8 +1575,8 @@
       "totalFrequency": 20,
       "recentCount": 13,
       "priorCount": 7,
-      "growth": 97.01519330952443,
-      "growthLabel": "+97%, 뚜렷한 변화 아님",
+      "growth": 100.88416402235904,
+      "growthLabel": "+101%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_442a7dd8-d959-40e1-94c0-c56c359d3a17",
@@ -1652,8 +1652,8 @@
       "totalFrequency": 141,
       "recentCount": 68,
       "priorCount": 73,
-      "growth": 5.7498813649213165,
-      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "growth": 7.1969091140855035,
+      "growthLabel": "+7%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_6653f35d-2c30-4f94-b207-47fc97e2f58c",
@@ -1729,8 +1729,8 @@
       "totalFrequency": 3,
       "recentCount": 2,
       "priorCount": 1,
-      "growth": 86.79026651216685,
-      "growthLabel": "+87%, 뚜렷한 변화 아님",
+      "growth": 87.74566473988439,
+      "growthLabel": "+88%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "appstore_us_14631191379",
@@ -1758,8 +1758,8 @@
       "totalFrequency": 19,
       "recentCount": 8,
       "priorCount": 11,
-      "growth": 1.773284228724492,
-      "growthLabel": "+2%, 뚜렷한 변화 아님",
+      "growth": 3.5391714163863552,
+      "growthLabel": "+4%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
         "id": "play_en_8ace49c7-f28d-4b62-a27c-44b49f141dc8",
@@ -1829,20 +1829,20 @@
   "insights": {
     "mostUrgent": {
       "category": "Connectivity & Reliability",
-      "totalFrequency": 932,
-      "recentCount": 405,
-      "priorCount": 527,
-      "growth": -13.026943130963286,
+      "totalFrequency": 934,
+      "recentCount": 404,
+      "priorCount": 530,
+      "growth": -12.639760313246951,
       "growthLabel": "-13%",
       "trend": "down",
       "representative": {
-        "id": "play_en_0969a22f-b0ab-44a3-af91-0de6633f4349",
-        "source": "play",
-        "author": "Anders Lejon",
-        "title": "",
-        "text": "Keeps disconnecting from my device, changed to Home Assistant integration that worked perfectly but Samsung started to charge monthly for access to SmartThings. Luckily my device supported local ip control so I could completely migrate without having to rely on a paid subscription to get the same functionality as the app/but more reliable.",
-        "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-        "date": "2026-12-30T08:33:52.818Z",
+        "id": "appstore_us_14980160400",
+        "source": "appstore",
+        "author": "Tomland",
+        "title": "Worthless",
+        "text": "Worthless\nOne would expect the same people who produce hi-tech appliances would be able to make an app that works. Nope. App continuously can’t find the TV (“offline”), when in fact it is clearly connected to my internet. No amount of restarting, reconnecting, or tribal dancing will connect the app to its “smart” TV. Samsung should rename themselves to Samsucks and end the charade.",
+        "url": "https://apps.apple.com/us/app/id1222822904",
+        "date": "2026-12-31T00:16:34.000Z",
         "rating": 1,
         "category": "Connectivity & Reliability",
         "sentiment": "negative",
@@ -1859,19 +1859,19 @@
           },
           {
             "label": "연결 끊김·재연결 반복",
-            "count": 181,
-            "share": 29
+            "count": 182,
+            "share": 30
           },
           {
             "label": "오프라인·꺼짐으로 잘못 표시",
-            "count": 112,
+            "count": 113,
             "share": 18
           }
         ],
         "conditions": [
           {
             "label": "TV",
-            "count": 186,
+            "count": 187,
             "share": 30
           },
           {
@@ -1907,28 +1907,28 @@
     },
     "second": {
       "category": "Performance",
-      "totalFrequency": 751,
-      "recentCount": 336,
-      "priorCount": 415,
-      "growth": 5.85590220607124,
-      "growthLabel": "+6%, 뚜렷한 변화 아님",
+      "totalFrequency": 752,
+      "recentCount": 331,
+      "priorCount": 421,
+      "growth": 4.720846265307688,
+      "growthLabel": "+5%, 뚜렷한 변화 아님",
       "trend": "flat",
       "representative": {
-        "id": "appstore_us_14978658137",
+        "id": "appstore_us_14981492001",
         "source": "appstore",
-        "author": "Camillis pizza",
-        "title": "A bit slow",
-        "text": "A bit slow\nThe app is slow and if I leave it temporarily to do something it does not pick up where it left off. Instead it goes back to the Home Screen almost immediately when you only briefly leave the app. It doesn’t make sense for the remote control to take so long to load.",
+        "author": "Adey",
+        "title": "Never loads",
+        "text": "Never loads\nApp is so glitchy - I can never load the devices.",
         "url": "https://apps.apple.com/us/app/id1222822904",
-        "date": "2026-12-30T16:26:47.000Z",
-        "rating": 2,
+        "date": "2026-12-31T08:47:15.000Z",
+        "rating": 1,
         "category": "Performance",
         "sentiment": "negative",
         "pain": true,
         "occurrences": 1
       },
       "symptomSummary": {
-        "reviewCount": 689,
+        "reviewCount": 690,
         "symptoms": [
           {
             "label": "느림",
@@ -1937,12 +1937,12 @@
           },
           {
             "label": "로딩이 끝나지 않음",
-            "count": 232,
+            "count": 233,
             "share": 34
           },
           {
             "label": "버그·오작동",
-            "count": 137,
+            "count": 138,
             "share": 20
           }
         ],
@@ -1984,7 +1984,7 @@
       "rank": 2
     },
     "urgentShare": 33,
-    "urgentGapToSecond": 69,
+    "urgentGapToSecond": 73,
     "churnHits": [
       {
         "item": {
@@ -2131,41 +2131,41 @@
       }
     ],
     "competitorLossCount": 4,
-    "competitorMentionCount": 55,
+    "competitorMentionCount": 57,
     "nextReleasePriority": [
       {
         "category": "UX/UI",
-        "totalFrequency": 381,
-        "recentCount": 207,
-        "priorCount": 174,
-        "growth": 42.45303856297329,
-        "growthLabel": "+42%",
+        "totalFrequency": 384,
+        "recentCount": 205,
+        "priorCount": 179,
+        "growth": 39.54112209332439,
+        "growthLabel": "+40%",
         "trend": "up",
         "representative": {
-          "id": "play_en_dc8f1bef-942d-4a26-8e74-e3b66de295e0",
-          "source": "play",
-          "author": "Phil",
-          "title": "",
-          "text": "You don't need my exact location to set up wifi on a new TV. Terrible UX",
-          "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-          "date": "2026-12-30T19:58:29.240Z",
-          "rating": 1,
+          "id": "appstore_us_14982242841",
+          "source": "appstore",
+          "author": "Caymanman",
+          "title": "Built to make you pay",
+          "text": "Built to make you pay\nIt is purposely designed to not work very well unless you pay for a subscription. It does most things if you work your way through the menu, but it is definitely no Apple product! Generally poorly designed and clunky.",
+          "url": "https://apps.apple.com/us/app/id1222822904",
+          "date": "2026-12-31T12:50:18.000Z",
+          "rating": 2,
           "category": "UX/UI",
           "sentiment": "negative",
           "pain": true,
           "occurrences": 1
         },
         "symptomSummary": {
-          "reviewCount": 366,
+          "reviewCount": 369,
           "symptoms": [
             {
               "label": "화면·디자인 언급",
-              "count": 154,
+              "count": 155,
               "share": 42
             },
             {
               "label": "사용이 어렵거나 복잡함",
-              "count": 143,
+              "count": 145,
               "share": 39
             },
             {
@@ -2177,13 +2177,13 @@
           "conditions": [
             {
               "label": "앱 업데이트",
-              "count": 79,
+              "count": 80,
               "share": 22
             },
             {
               "label": "TV",
-              "count": 60,
-              "share": 16
+              "count": 61,
+              "share": 17
             },
             {
               "label": "세탁기·건조기",
@@ -2194,14 +2194,14 @@
           "example": {
             "label": "화면·디자인 언급",
             "item": {
-              "id": "play_en_fa5fffa0-0721-4e2c-ac2c-9d400f4dbb2e",
+              "id": "play_en_dc8f1bef-942d-4a26-8e74-e3b66de295e0",
               "source": "play",
-              "author": "Marko D (Marko)",
+              "author": "Phil",
               "title": "",
-              "text": "terrible UI. very difficult to find things. I'm always using Google to find out how to find something",
+              "text": "You don't need my exact location to set up wifi on a new TV. Terrible UX",
               "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
-              "date": "2026-12-24T13:32:12.424Z",
-              "rating": 2,
+              "date": "2026-12-30T19:58:29.240Z",
+              "rating": 1,
               "category": "UX/UI",
               "sentiment": "negative",
               "pain": true,
@@ -2212,13 +2212,13 @@
         "rank": 3
       }
     ],
-    "totalPainItems": 2850
+    "totalPainItems": 2861
   },
   "executiveSummary": [
-    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2850건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 405건(수집량 보정 증감률 -13%)으로 나타났다.",
-    "2위는 \"Performance\"로 12개월 누적 751건, 최근 3개월 336건(수집량 보정 증감률 +6%, 뚜렷한 변화 아님)이다.",
+    "최근 12개월간 SmartThings 앱 관련 부정 VOC 2861건을 분석한 결과, 가장 시급한 Pain Point는 \"Connectivity & Reliability\"이며 최근 3개월 발생 빈도가 404건(수집량 보정 증감률 -13%)으로 나타났다.",
+    "2위는 \"Performance\"로 12개월 누적 752건, 최근 3개월 331건(수집량 보정 증감률 +5%, 뚜렷한 변화 아님)이다.",
     "일부 사용자는 대체 솔루션으로의 이탈 의사를 직접 언급(14건)하여 이탈 위험 신호가 관측된다.",
-    "경쟁/대체 플랫폼이 언급된 부정 VOC는 55건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.",
+    "경쟁/대체 플랫폼이 언급된 부정 VOC는 57건이며, 이 중 SmartThings의 열위나 해당 플랫폼으로의 전환을 직접 표현한 VOC는 4건이다.",
     "차기 릴리즈에서는 수집량을 보정해도 증가가 뚜렷한 UX/UI 항목을 우선 검토 대상으로 제안한다."
   ]
 }
